@@ -230,7 +230,7 @@ footer b{color:var(--ink)}
 
 <aside class="rail">
 <section class="card bd" aria-live="polite">
-<div class="ch"><h3>Backdrop at the last close</h3><span class="meta">DXY, 10Y, VIX</span></div>
+<div class="ch"><h3 id="bdTitle">Backdrop at the last close</h3><span class="meta">DXY, 10Y, VIX</span></div>
 <div class="big" id="bdState"></div>
 <ul class="sig" id="bdSig"></ul>
 <div class="kv" id="bdMeta"></div>
@@ -421,7 +421,7 @@ const _MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","De
 const _d=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(s||"");return m?`${+m[3]} ${_MN[+m[2]-1]} ${m[1]}`:String(s||"")};
 const _pub=(()=>{const m=/^(\d{4}-\d\d-\d\d) (\d\d:\d\d) SAST/.exec(_S.prepared||_S.generated||"");return m?`${_d(m[1])}, ${m[2]} SAST`:""})();
 const _n=v=>Math.abs(v)>=10?v.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}):String(+(+v).toPrecision(5));
-const SNAP={close:_d(_S.last_close||_S.asof)+(_W.some(r=>r.live)?" (live at US open, provisional)":""),published:_pub,backdrop:_S.backdrop||"",vix:_S.vix,usd:!!_S.dollar_up,y10:!!_S.yield10_up,dow:_S.dow||"",decision:_S.top_setup||"nothing to do",test:_S.test_phase||"practice",session:_S.test_session??null};
+const SNAP={read:_d(_S.asof||_S.last_close),close:_d(_S.last_close||_S.asof)+(_W.some(r=>r.live)?" (live at US open, provisional)":""),published:_pub,backdrop:_S.backdrop||"",vix:_S.vix,usd:!!_S.dollar_up,y10:!!_S.yield10_up,dow:_S.dow||"",decision:_S.top_setup||"nothing to do",test:_S.test_phase||"practice",session:_S.test_session??null};
 const G=[];_W.forEach(r=>{let g=G.find(x=>x[0]===r.group);if(!g)G.push(g=[r.group,[]]);
  const line=r.level_state==="support_broken"&&r.support!=null?"Support broken "+_n(r.support):r.level_state==="breakout"&&r.resistance!=null?"Breakout over "+_n(r.resistance):"";
  g[1].push([r.symbol,r.close,r.status==="N/A"&&!r.primary?"":r.primary||"N/A",r.secondary||"N/A",r.status||"",r.level_state||"",line,r.chg_pct??null])});
@@ -453,10 +453,11 @@ const span3=sym=>{const h=(typeof H!=="undefined"&&H[sym])||[];return h.length>1
 // watchlist
 const rows=G.flatMap(([g,l])=>l.map(r=>({g,r})));
 const cnt=k=>rows.filter(x=>x.r[4]===k).length, lv=k=>rows.filter(x=>x.r[5]===k).length;
-document.getElementById("boardTitle").textContent=`Close ${SNAP.close}: ${cnt("CONSTRUCTIVE")} constructive, ${cnt("WEAK")} weak, ${lv("support_broken")} supports broken, ${lv("breakout")} breakouts`;
+document.getElementById("boardTitle").textContent=`${prov?"Live read "+SNAP.read+" (provisional until the close)":"Close "+SNAP.close}: ${cnt("CONSTRUCTIVE")} constructive, ${cnt("WEAK")} weak, ${lv("support_broken")} supports broken, ${lv("breakout")} breakouts`;
 const TODAY=(()=>{try{return new Intl.DateTimeFormat("en-CA",{timeZone:"Africa/Johannesburg"}).format(new Date())}catch(e){return new Date().toISOString().slice(0,10)}})();
 const testTxt=SNAP.test==="live"&&SNAP.session?`2027 test · session ${SNAP.session} of 251`:SNAP.test==="ended"||TODAY>"2027-12-31"?"2027 test complete":TODAY<"2027-01-01"?`Practice · ${Math.round((Date.parse("2027-01-01")-Date.parse(TODAY))/864e5)} days to the 2027 test`:"UAP 2027 time test";
-document.getElementById("kick").innerHTML=`<span class="tbadge">${esc(testTxt)}</span>UAP Watchlist · ${prov?"Desk read":"Close"} ${esc(SNAP.close.split(" (")[0])} · Published ${esc(SNAP.published)}`;
+document.getElementById("kick").innerHTML=`<span class="tbadge">${esc(testTxt)}</span>UAP Watchlist · ${prov?"Live read "+esc(SNAP.read)+" · last close "+esc(SNAP.close.split(" (")[0]):"Close "+esc(SNAP.close.split(" (")[0])} · Published ${esc(SNAP.published)}`;
+document.getElementById("bdTitle").textContent=prov?"Backdrop at the live desk read":"Backdrop at the last close";
 const rowH=({r})=>{const [sym,px,p,s,st,ls,line,ch]=r;
  const lvl=ls==="support_broken"?`<span class="lvl dn">▼ ${esc(line)}</span>`:ls==="breakout"?`<span class="lvl">▲ ${esc(line)}</span>`:"";
  const L=LABEL[st];
@@ -595,7 +596,7 @@ const lvls=rows.filter(x=>x.r[5]==="support_broken"||x.r[5]==="breakout");
 document.getElementById("levels").innerHTML=lvls.length?lvls.map(({r})=>`<li><span><b>${esc(r[0])}</b>${esc(r[6])}</span>${chip(r[7])}</li>`).join(""):`<li>No support broken or breakout on this read.</li>`;
 
 // moving price tape from the last desk read
-document.getElementById("asof").textContent=prov?"Desk read":"Close "+SNAP.close.split(" (")[0];
+document.getElementById("asof").textContent=prov?"Live "+SNAP.read:"Close "+SNAP.close.split(" (")[0];
 const t1=rows.map(({r})=>`<span class="ti"><b>${esc(r[0])}</b> <span class="num">${num(r[1])}</span> <span class="${dir(r[7])}">${arw(r[7])} ${pct(r[7])}</span></span>`).join("");
 const tp=document.getElementById("tape");tp.innerHTML=t1+t1;
 function speed(){const w=tp.scrollWidth/2;tp.style.setProperty("--dur",Math.max(20,w/(+tp.dataset.v||60)).toFixed(1)+"s")}
