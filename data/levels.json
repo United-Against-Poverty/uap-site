@@ -1,14 +1,14 @@
 [
 {
-"symbol": "USD",
-"level": "Wed 21:00 SAST",
-"meaning": "FOMC decision (forecast 4.25% vs 4.00%), press conference 21:30",
+"symbol": "FOMC",
+"level": "21:00 SAST",
+"meaning": "Rate decision and projections (forecast 4.25%, previous 4.00%); press conference 21:30",
 "step": "Macro"
 },
 {
 "symbol": "DIA",
 "level": "508.55",
-"meaning": "30 Sep closing low; a close back above repairs the Industrials",
+"meaning": "30 Sep closing low; a close above repairs the Industrials' two-day break",
 "step": "Dow"
 },
 {
@@ -20,31 +20,25 @@
 {
 "symbol": "NAS100",
 "level": "26,617",
-"meaning": "Reclaimed on the close; a close back below is a second failed test",
-"step": "Wyckoff"
-},
-{
-"symbol": "META",
-"level": "648.45",
-"meaning": "Broken resistance; holding it on a back-up confirms the breakout",
+"meaning": "Reclaimed level and the logged test's trigger; the close after the Fed decides",
 "step": "Wyckoff"
 },
 {
 "symbol": "US30",
-"level": "50,908",
-"meaning": "Repair line; the logged test needs closes above it",
+"level": "51,429.33",
+"meaning": "Resistance 0.6 ATR above the live price",
 "step": "Wyckoff"
 },
 {
-"symbol": "NVDA",
-"level": "124.50",
-"meaning": "Support 0.41 ATR below the close",
+"symbol": "BTCUSD",
+"level": "55,149.57",
+"meaning": "Broken support; today's +6.64% is still below it",
 "step": "Wyckoff"
 },
 {
-"symbol": "USD",
-"level": "Thu 15:30 SAST",
-"meaning": "US CPI (y/y forecast 3.7%, core 2.9%)",
+"symbol": "US CPI",
+"level": "10 Dec 15:30 SAST",
+"meaning": "y/y forecast 3.7% (previous 3.7%); core y/y forecast 2.9% (previous 2.6%)",
 "step": "Macro"
 }
 ]

@@ -1,58 +1,26 @@
 [
 {
 "kind": "Ask yourself",
-"text": "META cleared 648.45 by 0.46 ATR on the day before a Fed decision. Would you treat that close the same way if it had come in a calm week? What would a back-up to 648.45 on light volume tell you?"
+"text": "GBPJPY is +1.00% but GBPUSD only +0.43%, so more than half the move is yen weakness, and no headline explains it. Do you read the GBPJPY row as a pound view or a yen view today, and does that change how you would use it?"
 },
 {
 "kind": "Ask yourself",
-"text": "Payrolls fell 6,000 yet the forecast is a hike. If the Fed hikes and the VIX still falls, which of the three backdrop signals would you expect to change first?"
+"text": "Nasdaq futures were -1.12% at 12:31 SAST and NAS100 is +0.38% now. Was the premarket selling real supply or thin overnight trade? What would tonight's close have to look like for you to call it absorption?"
+},
+{
+"kind": "Ask yourself",
+"text": "DIA is above 508.55 live after two closes below it. If it closes above tonight, is that a failed break (bullish) or just noise around a line? How many closes would you want?"
 },
 {
 "kind": "Review",
-"text": "The NAS100 SC test went from -0.31R to -0.06R and the US30 repair test from -0.25R to -0.10R on Tuesday's close. Neither is a win yet: both are still below entry, and both face the FOMC tonight. The USDZAR pullback test (close below 16.98) has not triggered; price closed 17.3855."
-},
-{
-"kind": "News",
-"text": "8 Dec \u00b7 Microsoft (+~4%) leads a tech rebound before the Fed (Longbridge/Guojin; Eurasia Business News). Attributed: most of NAS100 +0.90%, SPX500 +0.48% and US30 +0.63%, and META +1.54%. Breadth was narrow: NVDA, GOOGL and TSLA fell the same day."
-},
-{
-"kind": "News",
-"text": "Weekend to 8 Dec \u00b7 Tesla\u2013SpaceX merger talks end; brokers downgrade Tesla (Longbridge; EBN citing WSJ, ~$223bn of Tesla value lost this week). Attributed: TSLA -0.93% Tuesday after Monday's drop; SPCX +5.41% recovering Monday's loss."
-},
-{
-"kind": "News",
-"text": "4-9 Dec \u00b7 Nvidia files a late notice for its Q3 10-Q and says three past internal-control sign-offs should no longer be relied on; extension runs to about 9 Dec (247 Wall St). Attributed: NVDA -7.81% on 4 Dec and -0.77% on 8 Dec. Today's filing is event risk."
-},
-{
-"kind": "News",
-"text": "8-9 Dec \u00b7 Fed meeting begins; a 25bp hike to 4.00-4.25% is about 94% priced; Trump says he would be unhappy with a hike (ANC Stock Investments). Attributed: spot gold -0.56% as the dollar firmed; DXY +0.10%, holding near Friday's 105.31 high; GBPUSD pinned near 1.30 (Finscans)."
-},
-{
-"kind": "News",
-"text": "8 Dec \u00b7 US Q3 productivity revised up to 4.9% from 3.6% (BLS, confirmed); October trade deficit widens to $120.3bn from $104.5bn (as reported by EBN, not checked against Census/BEA). Attributed: market yields 2-5bp higher across the curve (EBN)."
-},
-{
-"kind": "News",
-"text": "9 Dec \u00b7 Yen weakens before the Fed; intervention risk raised after BoJ Governor Ueda's remarks (Finscans; Bloomberg headline). Attributed: GBPJPY +0.77% to 209.985 since the close, about three quarters of it yen weakness (GBPUSD only +0.21%)."
-},
-{
-"kind": "News",
-"text": "8 Dec \u00b7 Oil snaps a three-day slide, up about 0.9% on Gulf tension; IEA says Gulf exports remain ~20% below pre-war (EBN). Attributed: part of XOM +0.36%. Bitcoin slipped on AI/quantum cryptography fears (EBN): BTCUSD -0.22%."
-},
-{
-"kind": "Ask yourself",
-"text": "A headline is a hypothesis, not a cause. Microsoft rose 4% and NAS100 rose 0.90%: how would you check how much of the index move Microsoft explains (its weight times its move) before you believe the story?"
+"text": "NAS100 test (logged 21 Nov, triggered 23 Nov at 26,746.10, invalid 25,800): -0.06R on the 8 Dec close, alive. US30 repair test (logged 27 Nov, triggered 1 Dec at 50,935.33, invalid 48,876): -0.10R on the 8 Dec close; live it is above entry, but scoring waits for tonight's close. USDZAR pullback test is still waiting for a close below 16.98. No new scenario: nothing is genuinely new versus this morning's London-open read, and new scenarios are logged from closes only."
 },
 {
 "kind": "Data note",
-"text": "News sources: Longbridge/Guojin, Eurasia Business News, ANC Stock Investments, Finscans, 247 Wall St, BLS. Forex Factory's news page and FXStreet refused automated reads, so only the Forex Factory calendar is used. No specific headline found for USDZAR, UNP, GOOGL, AUDUSD, EURUSD, GBPAUD, NKE, GS or ANT; their moves are left unexplained rather than guessed. The Treasury 10Y reads 5.01% for 4, 7 and 8 Dec while news quotes 5.00-5.03% for Tuesday."
+"text": "Live read: rows are as of 16:50-16:51 SAST and provisional until the close. 10Y and other yields for 9 Dec are Cboe fills (the Treasury has not published). Spot gold: no Twelve Data key; history from Stooq to 8 Dec (319 days); Stooq was not re-read because no new completed day exists since this morning's import; live spot 3,794.12 from gold-api.com agrees with Swissquote (3,796.58) and TradingView (3,795.35). No FRED key (credit spread, broad dollar, breakevens skipped). 8 Dec cash closes cited and matching for US30 (50,738.80), SPX500 (7,257.08), DXY (104.74) and VIX (21.83) (portfolio-terminal.com); NAS100's 8 Dec cash close is not web-cited. Index futures roll to March contracts tomorrow, 10 Dec."
 },
 {
 "kind": "Data note",
-"text": "Close-based read of 8 Dec, run by hand at 11:27 SAST. US30 (50,738.80) and SPX500 (7,257.08) closes cited by Longbridge and match the engine; NAS100 and DXY closes are Yahoo only, not web-cited. TradingView's US30/NAS100/SPX500 rows are CFDs and differ after the cash close. TradingView watchlist checked: same 23 symbols and order as the engine."
-},
-{
-"kind": "Data note",
-"text": "Spot gold from the Stooq XAU/USD daily table (40 rows read, SHA-256 checked; history stored through 8 Dec). Stooq's close is taken at its own cut-off and can differ from TradingView's 17:00 New York close by a few dollars. No FRED key, so credit spread and broad dollar are missing. Index futures roll to the March 2027 contracts tomorrow (10 Dec)."
+"text": "TradingView watchlist check: the same 23 symbols, but the first group is now titled 'GOLD, DOLLAR & INDEX' (desk: 'Index, bond & alternative') and lists XAUUSD, DXY, US10Y (desk: XAUUSD, US10Y, DXY). The desk publishes on the engine's list. News sources: investing.com was rate-limited by the fetch service, and BNN Bloomberg, Invezz and Anadolu could not be fetched; headlines from those are cited by title only or left out."
 }
 ]

@@ -3,37 +3,37 @@
 "step": 1,
 "lens": "Dow theory",
 "question": "Do the averages agree on the trend?",
-"verdict": "NOT CONFIRMED",
+"verdict": "Not confirmed",
 "tone": "warn",
-"what_happened": "At Tuesday's close DIA was 507.52, 0.20% below its 30 Sep closing low of 508.55: the second close below. IYT closed 81.06, 3.23% above its 78.52 low, with its secondary trend DOWN. UNP fell 1.75% while the Dow rose 0.63%.",
-"what_it_means": "The Industrials are under their line; the Transports are not. Two averages telling different stories is a warning, not a signal. The gap between them is narrowing from the Transports side, so the confirming break, if it comes, would come from IYT.",
-"lesson": "Confirmation is about both averages, not about how far one of them falls. DIA two closes below its low means as much as one close below until IYT follows.",
-"watch": "A DIA close back above 508.55 repairs the break. An IYT close below 78.52 confirms the downtrend.",
-"asof": "2026-12-08"
+"what_happened": "DIA is 509.66 live, back above its 30 Sep closing low of 508.55 after closing below it on 7 Dec (504.42) and 8 Dec (507.52). IYT is 81.72 live, 3.20 above its 30 Sep low of 78.52. The engine's secondary trend is DOWN on both. Dow futures were -0.45% before the open (TipRanks) and the cash Dow is now +0.41%.",
+"what_it_means": "The Industrials have broken, the Transports have not, so there is no confirmed downturn. If DIA closes above 508.55 tonight, the two-day break becomes a failed break, which is a point for the bulls, but only the close counts.",
+"lesson": "Closes, not prints. Dow theory ignores intraday moves because a morning recovery is often undone by the close, and today the close comes after a Fed decision.",
+"watch": "A DIA close above 508.55 repairs the Industrials' break; an IYT close below 78.52 would confirm the downturn.",
+"asof": "2026-12-09"
 },
 {
 "step": 2,
 "lens": "Wyckoff",
 "question": "Who is in control, and in which phase?",
-"verdict": "Tests back on, unproven",
+"verdict": "Testing, not proven",
 "tone": "warn",
-"what_happened": "NAS100 closed 26,691.38 (+0.90%), back above 26,617 one day after failing there. META closed 660.62 (+1.54%), 0.46 ATR over 648.45 (on Monday it was 0.08 ATR). US30 closed 50,738.80, still under 50,908. TSLA closed 364.70 (-0.93%), above 344.33; NVDA 129.86, just 0.41 ATR above 124.50. This morning NQZ2026 trades 0.89% below its close. Headlines behind it: a Microsoft-led megacap rebound (+~4%) carried NAS100 and META; Tesla fell on the end of SpaceX merger talks while SpaceX rose 5.41% on the same news; Nvidia slipped with its delayed 10-Q due about today.",
-"what_it_means": "Demand came back into the Nasdaq leaders on the close, which keeps the secondary-test idea alive. But the rally was narrow (META up, TSLA, NVDA and GOOGL down) and the Dow is still below its repair line. Futures giving back the gain before the Fed shows how thin the move is.",
-"lesson": "After a breakout, Wyckoff looks for the back-up: price returns to the old resistance and holds it on light volume. A breakout that never gets tested has not yet shown that supply is gone.",
-"watch": "NAS100 close vs 26,617; META close vs 648.45; US30 vs 50,908; NVDA vs 124.50.",
-"asof": "2026-12-08"
+"what_happened": "NAS100 is 26,793.32 live, above the 26,617 level it reclaimed on Tuesday, after Nasdaq futures were -1.12% at 12:31 SAST (TipRanks). NVDA is +1.47% as it is expected to file its delayed 10-Q (as reported). META holds 0.38 ATR over 648.45 after three upthrusts there. BTCUSD is +6.64% but still 1.22 ATR below its broken support 55,149.57.",
+"what_it_means": "Demand is showing up at the open, and the premarket supply was absorbed. That is what a secondary test that holds looks like, but it happens on a day when volume and price can swing on the Fed, so it is weak evidence until a quiet close confirms it.",
+"lesson": "Effort versus result: a big premarket drop (effort by sellers) that leaves no damage by mid-morning (no result) hints that supply is drying up. Wyckoff wants to see the same thing again on lower volume before calling it.",
+"watch": "A NAS100 close above 26,617 after the Fed keeps the test alive; a close back below it would make the reclaim another failure.",
+"asof": "2026-12-09"
 },
 {
 "step": 3,
 "lens": "Macro",
 "question": "Is the backdrop a headwind or a tailwind?",
-"verdict": "RISK-OFF (2/3)",
+"verdict": "RISK-OFF, event day",
 "tone": "bad",
-"what_happened": "VIX closed 21.83 (above 20) and DXY 104.74 above a rising 50-day: two of three signals on. The 10Y closed 5.01% (Treasury), not rising, so the rates signal is off. The 10Y real yield was 2.88% on 8 Dec, up 25bp in 20 days; breakeven about 2.13%; 2s10s +18bp (US Treasury). BLS: payrolls -6,000 in November, unemployment 4.0%, hourly earnings +3.0% y/y; CPI +0.4% m/m in October. Headlines: the Fed's two-day meeting began with a 25bp hike about 94% priced (ANC); Q3 productivity revised up to 4.9% (BLS); October trade deficit $120.3bn (as reported); oil +~0.9% on Gulf tension; the yen weakened on intervention-risk talk.",
-"what_it_means": "Fear eased again (VIX 23.26 Monday, 21.83 Tuesday) but stays above 20, and rising real yields under a flat nominal 10Y keep pressure on growth stocks and gold. Tonight: FOMC rate decision, statement and projections at 21:00 SAST (forecast 4.25% vs 4.00%, a hike), press conference 21:30; this moves every row. Thu 10 Dec 15:30 SAST US CPI: m/m -0.1% (prev 0.4%), y/y 3.7% (prev 3.7%); core m/m 0.2% (prev 0.3%), y/y 2.9% (prev 2.6%). Fri 11 Dec 09:00 SAST UK GDP m/m 0.1% (prev 0.2%) for the sterling pairs; Fed's Waller speaks Fri 21:00 SAST.",
-"lesson": "Weak payrolls (-6,000) with a forecast hike is an unusual mix: the market is pricing inflation over jobs. When the data and the expected policy point in different directions, the statement and the press conference matter more than the number.",
-"watch": "The Fed's actual decision from its own statement at 21:00 SAST. VIX close vs 20. The 10Y vs its 50-day.",
-"asof": "2026-12-08"
+"what_happened": "Two of three signals are on: the dollar trend is up (DXY 104.599) and the VIX is 21.39, above 20; the 10Y yield trend is not (4.987%, about 2bp lower). The 10Y real yield is 2.88% (8 Dec), up 25bp in 20 days; the 2s10s curve is +18bp. BLS: November payrolls -6k, unemployment 4.0%, October CPI +0.4% m/m, hourly earnings +3.0% y/y. The FOMC decides at 21:00 SAST (Forex Factory forecast 4.25%, previous 4.00%), press conference 21:30 SAST; FedWatch shows about 95% for a 25bp hike (TipRanks, as reported). Before the open Trump criticised the Fed and an aide emailed Fed officials urging lower rates (Yahoo Finance, citing the NYT, as reported).",
+"what_it_means": "A hike into falling payrolls is a policy squeeze, and rising real yields are what has kept the dollar up and stocks capped. Today's dip in yields and the dollar is positioning before the event, not a change of trend.",
+"lesson": "Real yields are the price of money after inflation. When they rise 25bp in a month, everything priced off the future (tech, gold, bitcoin) carries a headwind even on green days.",
+"watch": "FOMC 21:00 SAST (US30, NAS100, SPX500, DXY, US10Y, XAUUSD, every USD pair). US CPI tomorrow 15:30 SAST (y/y forecast 3.7%, previous 3.7%; core y/y forecast 2.9%, previous 2.6%). UK GDP Friday 09:00 SAST (forecast 0.1%, previous 0.2%) for GBPUSD, GBPJPY, GBPAUD.",
+"asof": "2026-12-09"
 },
 {
 "step": 4,
@@ -41,10 +41,10 @@
 "question": "Do the layers line up enough to act?",
 "verdict": "Nothing to do",
 "tone": "ok",
-"what_happened": "No symbol has three independent layers in agreement. META has two (primary UP and a close over resistance) against a RISK-OFF backdrop; USDZAR has two but its pullback trigger (16.98) is far away. Open tests scored on the 8 Dec close: NAS100 SC test -0.06R (from -0.31R; entry 26,746.10, invalidation 25,800); US30 repair test -0.10R (from -0.25R; entry 50,935.33, invalidation 48,876); USDZAR pullback not triggered. No new scenario: nothing is genuinely new.",
-"what_it_means": "Tuesday's close helped both open tests, but a Fed decision tonight can gap any level. Standing aside until the post-Fed close costs one session; acting now risks another gap like TSLA's -2.81R.",
-"lesson": "Know the R of a test before the event, not after: a stop sized for an ordinary day does not cover a rate decision.",
-"watch": "Tonight's 23:00 SAST close after the 21:00 FOMC, then Thursday's CPI.",
-"asof": "2026-12-08"
+"what_happened": "No symbol has the backdrop, the primary trend and risk lining up. USDZAR is the only CONSTRUCTIVE row, but it has a RISK-OFF backdrop working for it and a stop only 0.66 ATR away just before a Fed decision. US30 has 0.16 reward to risk against resistance. Index futures roll tomorrow.",
+"what_it_means": "Standing aside before a binary event is a decision. The logged NAS100 and US30 tests (both triggered, -0.06R and -0.10R on the 8 Dec close) are scored on tonight's close, not on the live price.",
+"lesson": "Event risk is a gap risk: a stop placed 0.6 ATR away can be jumped in one candle at 21:00. Position size, not the stop, is what limits the damage.",
+"watch": "Re-read after the 9 Dec close: DIA vs 508.55, NAS100 vs 26,617, DXY's reaction to the Fed.",
+"asof": "2026-12-09"
 }
 ]

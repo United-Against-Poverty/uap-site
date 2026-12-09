@@ -1,50 +1,44 @@
 [
-{
-"when": "8 Dec",
-"source": "Longbridge/Guojin; Eurasia Business News",
-"headline": "Microsoft (+~4%) leads a tech rebound before the Fed",
-"moves": "Most of NAS100 +0.90%, SPX500 +0.48%, US30 +0.63%, and META +1.54%. Narrow: NVDA, GOOGL and TSLA fell the same day."
-},
-{
-"when": "Weekend to 8 Dec",
-"source": "Longbridge; EBN citing WSJ",
-"headline": "Tesla\u2013SpaceX merger talks end; brokers downgrade Tesla",
-"moves": "TSLA -0.93% after Monday's drop (~$223bn of value lost this week). SPCX +5.41%, recovering Monday's loss: one headline, opposite moves."
-},
-{
-"when": "4\u20139 Dec",
-"source": "247 Wall St",
-"headline": "Nvidia files late for its Q3 10-Q; past control sign-offs withdrawn; extension runs to about 9 Dec",
-"moves": "NVDA -7.81% on 4 Dec, -0.77% on 8 Dec, now 0.41 ATR above 124.50. Today's filing is event risk."
-},
-{
-"when": "8\u20139 Dec",
-"source": "ANC Stock Investments; Finscans",
-"headline": "Fed meeting begins; a 25bp hike to 4.00\u20134.25% is ~94% priced",
-"moves": "Spot gold -0.56% as the dollar firmed; DXY +0.10% near Friday's 105.31 high; GBPUSD pinned near 1.30."
-},
-{
-"when": "8 Dec",
-"source": "BLS (confirmed); EBN (trade, as reported)",
-"headline": "US Q3 productivity revised up to 4.9% from 3.6%; October trade deficit widens to $120.3bn",
-"moves": "Market yields 2\u20135bp higher across the curve (10Y about 5.03% per EBN); Treasury par 10Y 5.01%."
-},
-{
-"when": "9 Dec",
-"source": "Finscans; Bloomberg headline",
-"headline": "Yen weakens before the Fed; intervention risk after BoJ Governor Ueda's remarks",
-"moves": "GBPJPY +0.77% to 209.985 since the close; GBPUSD only +0.21%, so about three quarters of it is the yen falling."
-},
-{
-"when": "8 Dec",
-"source": "Eurasia Business News",
-"headline": "Oil snaps a three-day slide (+~0.9%) on Gulf supply tension; bitcoin slips on AI/quantum cryptography fears",
-"moves": "XOM +0.36%, a fraction of oil's move. BTCUSD -0.22%; +2.02% overnight with no single headline found."
-},
-{
-"when": "8\u20139 Dec",
-"source": "\u2014",
-"headline": "No specific headline found",
-"moves": "USDZAR, UNP (-1.75%), GOOGL (-1.11%), AUDUSD, EURUSD, GBPAUD, NKE, GS, ANT: left unexplained rather than guessed. Forex Factory's news page and FXStreet refused automated reads."
-}
+ {
+  "when": "9 Dec, US open (time not read)",
+  "source": "Invezz (headline only; page not readable) / Yahoo Finance ^NDX, NVDA",
+  "headline": "Dow Jones opens lower as Wall Street awaits Fed decision; Nvidia, crypto stocks rise",
+  "moves": "NVDA +1.47% live (129.86 to 131.78) and NAS100 +0.38% live (26,793.32): the 12:31 SAST futures drop has reversed. NQZ2026 is +0.36%. Live, provisional until the close; a likely cause, not a proven one."
+ },
+ {
+  "when": "9 Dec 14:29 SAST",
+  "source": "Yahoo Finance live blog, citing the New York Times (as reported)",
+  "headline": "Trump aide emails Fed officials, pushing for lower interest rates",
+  "moves": "US10Y 4.987% live, about 2bp below 5.01%; DXY -0.13% (104.599). Consistent with pre-Fed positioning; the email is not shown to have moved either."
+ },
+ {
+  "when": "9 Dec 12:32 SAST",
+  "source": "TipRanks (CME FedWatch, as reported)",
+  "headline": "Futures waver ahead of the Fed: about 95% chance of a 25bp hike",
+  "moves": "At 12:31 SAST Nasdaq-100 futures -1.12%, S&P 500 -0.61%, Dow -0.45%; by 16:51 SAST cash US30 is +0.41%, SPX500 +0.29%, NAS100 +0.38%. The premarket selling did not hold."
+ },
+ {
+  "when": "9 Dec 12:32 SAST",
+  "source": "TipRanks (as reported)",
+  "headline": "Nvidia expected to file its delayed 10-Q after a board investigation",
+  "moves": "NVDA +1.47% live after weakness before the open; the filing has not been confirmed here. Likely cause of the reversal in chips, not a proven one."
+ },
+ {
+  "when": "9 Dec 12:00 SAST",
+  "source": "Yahoo Finance live blog",
+  "headline": "Trump scolds US Federal Reserve on eve of expected rate hike",
+  "moves": "No clear move attributable: DXY -0.13%, US10Y about -2bp, XAUUSD +0.92% live (3,794.12 vs 3,759.375). Read as background to the 21:00 SAST decision."
+ },
+ {
+  "when": "9 Dec (morning)",
+  "source": "Yahoo Finance market snapshot (as reported)",
+  "headline": "Market snapshot: Bitcoin +6.51% on the day (no story attached)",
+  "moves": "BTCUSD +6.64% (47,297.52 to 50,438.66), still below broken support 55,149.57. No specific cause found in the sources read."
+ },
+ {
+  "when": "—",
+  "source": "—",
+  "headline": "No specific headline found",
+  "moves": "GBPJPY +1.00% vs GBPUSD +0.43%, so about 0.57% (more than half) is yen weakness with no cause found; XAUUSD +0.92% live; GS +1.77%; NKE +1.50%; TSLA -1.19% (continuing the slide after the SpaceX merger talks ended on 7 Dec, Morningstar)."
+ }
 ]
