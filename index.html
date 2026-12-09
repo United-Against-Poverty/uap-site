@@ -172,8 +172,8 @@ code{font:13.5px ui-monospace,Consolas,monospace;background:var(--soft);padding:
 .notice{margin:0 16px 12px;padding:9px 12px;border-radius:8px;font-size:13.5px;background:color-mix(in srgb,var(--sun) 12%,transparent);border:1px solid color-mix(in srgb,var(--sun) 40%,transparent)}
 .tbadge{display:flex;width:fit-content;align-items:center;gap:6px;font:600 12.5px Inter,sans-serif;padding:3px 10px;border-radius:999px;background:var(--aqua);color:var(--brand);margin:0 0 6px}
 .tbadge::before{content:"";width:7px;height:7px;border-radius:50%;background:light-dark(#2a9d93,#a1e6e1)}
-.lib{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:32px;align-items:start}
-.lib img{width:100%;height:auto;border-radius:6px;display:block;box-shadow:0 12px 30px rgba(0,0,0,.22)}
+.lib{display:grid;grid-template-columns:auto minmax(0,1fr);gap:32px;align-items:start}
+.lib img{width:240px;max-width:100%;height:auto;aspect-ratio:440/660;object-fit:cover;border-radius:6px;display:block;box-shadow:0 12px 30px rgba(0,0,0,.22)}
 .series{font:600 12px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:light-dark(#2a9d93,#a1e6e1);margin:0 0 6px}
 .quote{margin:22px 0 0;padding:16px 20px;border-left:4px solid light-dark(#2a9d93,#a1e6e1);background:var(--card);border-radius:0 10px 10px 0;font:600 clamp(17px,1.8vw,20px)/1.45 Montserrat,sans-serif;max-width:60ch}
 .quote cite{display:block;margin-top:8px;font:500 13px Inter,sans-serif;color:var(--mute);font-style:normal}
@@ -192,7 +192,7 @@ footer .wrap{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))
 footer b{color:var(--ink)}
 @media(prefers-reduced-motion:reduce){.track{animation:none}.tape .vp{overflow-x:auto}}
 @media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.links{display:none}}
-@media(max-width:900px){.lib{grid-template-columns:minmax(0,1fr)}.lib img{max-width:220px}.rules10{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.lib{grid-template-columns:minmax(0,1fr)}.lib img{width:100%!important;max-width:220px}.rules10{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.layout{display:flex;flex-direction:column;align-items:stretch}.colm,.rail{display:contents}.head{order:1}.bd{order:2}.idx{order:3}.wcard{order:4}.fcard{order:5}.read{order:5}.cal{order:6}.hrs{order:6}.lv{order:7}.two{grid-template-columns:minmax(0,1fr)}.about{grid-template-columns:minmax(0,1fr)}.about img{max-width:320px}footer .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.idx{grid-template-columns:repeat(2,minmax(0,1fr))}.r{grid-template-columns:minmax(0,1fr) 64px auto 62px;gap:0 10px;padding:9px 12px}.r .ps{display:none}.st .full{display:none}.st .short{display:inline}.steps{grid-template-columns:minmax(0,1fr)}.bar .pill{display:none}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-weight:400}.stack td.k{white-space:normal}}
 @media(max-width:400px){.r{grid-template-columns:minmax(min-content,1fr) 54px auto 62px;gap:0 8px}}
@@ -278,33 +278,6 @@ footer b{color:var(--ink)}
 <div class="card scroll" style="margin-top:16px"><table class="stack">
 <thead><tr><th>Rule</th><th>TradingView input</th><th>Desk engine</th><th>What you see</th></tr></thead>
 <tbody id="rulesBody"></tbody></table></div>
-<div class="two" style="margin-top:34px">
-<div>
-<h2>Check a level the way the engine does</h2>
-<p>Load any symbol from the last desk read, or type your own close and swing levels. The panel prints the Levels and Reward:risk rows exactly as the UAP table on TradingView would.</p>
-<label for="lsym" style="max-width:360px">Load from the last desk read<select id="lsym"></select></label>
-</div>
-<div class="card calc">
-<div class="inputs">
-<label for="c">Close<input id="c" type="number" step="any"></label>
-<label for="atr">ATR (14)<input id="atr" type="number" step="any"></label>
-<label for="s">Support (last swing low)<input id="s" type="number" step="any"></label>
-<label for="r">Resistance (last swing high)<input id="r" type="number" step="any"></label>
-<label for="s2">Prior swing low<input id="s2" type="number" step="any"></label>
-<label for="r2">Prior swing high<input id="r2" type="number" step="any"></label>
-</div>
-<div class="pine" id="pine" aria-live="polite"></div>
-</div>
-</div>
-<div class="two" style="margin-top:34px">
-<div>
-<h2>Score the backdrop</h2>
-<p>Pine counts the signals that are on. It prints RISK-ON only when all three are known and none is on; anything else short of two is MIXED.</p>
-<div class="toggles"><label><input type="checkbox" id="bUsd">Dollar above a rising 50-day average</label><label><input type="checkbox" id="bY10">10Y above a rising 50-day average</label></div>
-<label for="bVix" style="max-width:220px">VIX close<input id="bVix" type="number" step="any"></label>
-</div>
-<div class="card calc"><div class="pine" id="pineB" aria-live="polite" style="margin-top:0"></div></div>
-</div>
 </div></section>
 
 <section class="band soft gut" id="newsletter"><div class="wrap two">
@@ -314,14 +287,15 @@ footer b{color:var(--ink)}
 <p>Two scheduled runs build the read on weekdays, publish it to the UAP Terminal Desk Newsletter and send a short notification. This page copies each read as soon as it is published.</p>
 <p>When the US cash session is open, rows are stamped LIVE and levels are called provisional until the close. When it is closed (a holiday, an early run), the last cash close carries the weight and a "now" line shows what moved since. Scenarios are scored on closes only.</p>
 <p>Want a read at another time? Ask Claude to "run the daily brief". It is stamped with the time it was made.</p>
-</div>
-<div class="card scroll"><table class="stack">
+<div class="card scroll" style="margin-top:16px"><table class="stack">
 <thead><tr><th>Run</th><th>Market time</th><th>SAST now</th><th>SAST in summer</th></tr></thead>
 <tbody>
 <tr><td class="k" data-l="Run">Morning read, last close</td><td data-l="Market time">08:00 London</td><td data-l="SAST now">10:00</td><td data-l="SAST in summer">09:00 from 28 Mar 2027</td></tr>
 <tr><td class="k" data-l="Run">Live read, US open</td><td data-l="Market time">09:30 New York</td><td data-l="SAST now">16:30</td><td data-l="SAST in summer">15:30 from 14 Mar 2027</td></tr>
 </tbody></table>
-<table class="stack hol" style="border-top:1px solid var(--rule)">
+</div>
+</div>
+<div class="card scroll"><table class="stack hol">
 <thead><tr><th>US market holiday</th><th>US cash session</th></tr></thead>
 <tbody id="holBody"></tbody></table>
 <p class="foot">NYSE Group holiday calendar. On these days the desk publishes a close-based read and says why in the headline.</p></div>
@@ -542,37 +516,6 @@ const R=[["Swing size","Swing bars each side = 5","PIVOT 5","Support = last swin
 ["Dow check","AMEX:DIA vs BATS:IYT","DIA vs IYT closes","DOWN / UP CONFIRMED, NOT CONFIRMED or NO SIGNAL"]];
 document.getElementById("rulesBody").innerHTML=R.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${["Rule","TradingView input","Desk engine","What you see"][i]}"${i===0?' class="k"':""}>${esc(c)}</td>`).join("")}</tr>`).join("");
 
-// level calculator: same logic as UAP_Desk_Engine.pine (supBroken, nextSup, brokeAtr, rr, stopAtr)
-const ids=["c","atr","s","r","s2","r2"],el=Object.fromEntries(ids.map(i=>[i,document.getElementById(i)]));
-const sel=document.getElementById("lsym");
-sel.innerHTML=`<option value="">Choose a symbol</option>`+Object.keys(LV).map(k=>`<option value="${esc(k)}">${esc(k)} · ${esc(nameOf(k))}</option>`).join("");
-function load(k){if(!LV[k])return;LV[k].forEach((v,i)=>el[ids[i]].value=v==null?"":(i===1&&ok(v)?(Math.abs(v)>=100?+v.toFixed(2):+v.toPrecision(5)):v));sel.value=k;calc()}
-sel.addEventListener("change",()=>load(sel.value));
-const f2=(x,d)=>x==null||!isFinite(x)?"—":x.toFixed(d);
-function calc(){
- const v=Object.fromEntries(ids.map(i=>[i,el[i].value===""?NaN:+el[i].value]));
- const {c,atr,s,r,s2,r2}=v;
- if(isNaN(c)){document.getElementById("pine").innerHTML=`<span class="k">Levels</span><span class="w">Load a symbol or enter a close</span>`;return}
- const supB=!isNaN(s)&&c<s, resB=!isNaN(r)&&c>r;
- const nextS=supB?(s2<c?s2:NaN):s, nextR=resB?(r2>c?r2:NaN):r;
- const brk=atr>0?(supB?(s-c)/atr:resB?(c-r)/atr:NaN):NaN;
- const rr=!supB&&!resB&&!isNaN(s)&&!isNaN(r)?(r-c)/(c-s):NaN;
- const stop=!supB&&!isNaN(s)&&atr>0?(c-s)/atr:NaN;
- let lvl,cls,risk;
- if(supB){lvl=`SUPPORT BROKEN ${num(s)} (${f2(brk,1)} ATR below) · next S ${isNaN(nextS)?"none (new low)":num(nextS)}`;cls="r";risk=`n/a: support broken, reclaim ${num(s)}`}
- else if(resB){lvl=`BREAKOUT over ${num(r)} (+${f2(brk,1)} ATR) · next R ${isNaN(nextR)?"none (new high)":num(nextR)}`;cls="g";risk=`n/a: above resistance · stop ${f2(stop,2)} ATR`}
- else{lvl=`${num(s)} / ${num(r)}`;cls="w";risk=`${f2(rr,2)}  |  ${f2(stop,2)} ATR`}
- document.getElementById("pine").innerHTML=`<span class="k">${supB||resB?"Levels":"Support / resistance"}</span><span class="${cls}">${esc(lvl)}</span><span class="k">Reward:risk | stop</span><span class="w">${esc(risk)}</span><span class="k">lvl code</span><span class="w">${supB?-1:resB?1:0}</span>`;
-}
-ids.forEach(i=>el[i].addEventListener("input",()=>{sel.value="";calc()}));
-if(LV.US30)load("US30");else calc();
-
-// backdrop calculator
-const bU=document.getElementById("bUsd"),bY=document.getElementById("bY10"),bV=document.getElementById("bVix");
-bU.checked=SNAP.usd;bY.checked=SNAP.y10;bV.value=SNAP.vix;
-function bcalc(){const vix=bV.value===""?NaN:+bV.value,b=backdrop(bU.checked,bY.checked,vix),cls=b.state==="RISK-OFF"?"r":b.state==="RISK-ON"?"g":"o";
- document.getElementById("pineB").innerHTML=`<span class="k">Backdrop</span><span class="${cls}">${esc(`${b.state} ${b.on}/3 ($${bU.checked?"↑":"–"} 10Y${bY.checked?"↑":"–"} VIX ${isNaN(vix)?"—":vix.toFixed(1)})`)}</span><span class="k">riskOff</span><span class="w">${b.on}</span>`}
-[bU,bY,bV].forEach(x=>x.addEventListener("input",bcalc));bcalc();
 
 // today's read: the lines the notification sends
 const LINES=[`Backdrop ${b0.state} ${b0.on}/3: dollar ${SNAP.usd?"rising":"not rising"}, VIX ${num(SNAP.vix)}; Dow ${SNAP.dow}.`,"Lesson: "+(_S.lesson||""),`Top setup: ${SNAP.decision}.`,"Biggest risk: "+(_S.biggest_risk||""),"Open the UAP Terminal Desk Newsletter"];
@@ -646,6 +589,13 @@ function tick(){const d=new Date();
  const ag=document.getElementById("bdAge");if(ag&&!isNaN(pubT))ag.textContent=dur(Math.max(0,d-pubT)/6e4)+" ago"}
 tick();
 const clockTimer=setInterval(tick,20000);
+
+// book cover: as tall as the text beside it, 2:3, never stretched (two-column layout only)
+{const lib=document.querySelector(".lib"),cv=lib&&lib.querySelector("img"),tx=lib&&lib.children[1];
+ const fit=()=>{if(!cv)return;if(innerWidth<=900){cv.style.width="";return}
+  const cap=Math.min(420,lib.clientWidth*.45);let w=240;
+  for(let i=0;i<4;i++){cv.style.width=w+"px";const nw=Math.max(200,Math.min(cap,Math.round(tx.getBoundingClientRect().height*440/660)));if(Math.abs(nw-w)<2)break;w=nw}};
+ fit();addEventListener("resize",fit);addEventListener("load",fit);if(document.fonts)document.fonts.ready.then(fit)}
 }
 </script>
 
