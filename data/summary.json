@@ -1,0 +1,28 @@
+[
+{
+"asof": "2026-12-08",
+"headline": "As of 11:27 SAST, before the US open, read of the Tuesday 8 Dec close: NAS100 closed back above 26,617 and META closed 0.46 ATR over 648.45, but DIA closed below its September low for a second day and the backdrop is still RISK-OFF with the Fed deciding at 21:00 SAST tonight, so there is nothing to do.",
+"backdrop": "RISK-OFF",
+"vix": 21.83,
+"dollar_up": true,
+"yield10_up": false,
+"vix_above_20": true,
+"dow": "NOT CONFIRMED",
+"prepared": "2026-12-09 11:27 SAST",
+"generated": "2026-12-09 11:27 SAST",
+"us_cash": "closed",
+"last_close": "2026-12-08",
+"basis": "last cash close 2026-12-08 (biggest weight); 'now' shows moves since, as of 2026-12-09 11:27 SAST",
+"lesson": "A breakout earns trust by margin and by what follows: META's close 0.46 ATR over 648.45 is a real margin, but after three upthrusts and on the day of a Fed decision it only becomes a sign of strength if price comes back to the line and holds it (a back-up).",
+"top_setup": "nothing to do (closest: META, primary UP and a close over 648.45, still only two layers against a RISK-OFF backdrop before the FOMC)",
+"biggest_risk": "The FOMC decision at 21:00 SAST tonight (Forex Factory forecast 4.25% vs 4.00% now, a hike, about 94% priced) lands while the 10Y real yield is 2.88%, up 25bp in 20 days, and Nvidia's delayed 10-Q is due about today, so NVDA (0.41 ATR above 124.50) carries two event risks at once.",
+"us_holiday": "",
+"us_early_close": "",
+"us_next_holiday": "2026-12-25",
+"us_next_holiday_name": "Christmas Day",
+"test_phase": "practice",
+"test_session": null,
+"test_sessions": 251,
+"test_days_to_start": 23
+}
+]

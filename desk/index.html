@@ -1,0 +1,1045 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UAP Terminal Desk Newsletter</title>
+<meta name="description" content="United Against Poverty: the daily UAP Terminal desk read of the UAP Watchlist. Learning and review, not financial advice.">
+<meta name="theme-color" content="#0a0f10">
+<link rel="icon" href="../assets/uap-mark.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* tokens the dashboard shell used to provide, in the UAP night palette */
+:root { color-scheme: dark; --font-anthropic-sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; --font-anthropic-serif: Georgia, serif;
+  --cds-font-size-caption: 13px; --cds-font-size-body: 15px; --cds-font-size-heading: 18px; --cds-font-size-title: 26px; --cds-font-weight-medium: 500;
+  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 12px; --cds-gap-lg: 16px; --cds-gap-xl: 24px;
+  --cds-pad-xs: 4px; --cds-pad-sm: 8px; --cds-pad-md: 12px; --cds-pad-lg: 16px; --cds-pad-xl: 24px; --cds-radius: 12px;
+  --cds-shadow-popover: 0 8px 24px rgba(0,0,0,.45); --cds-dur-slow: 400ms; --cds-ease-out: cubic-bezier(.2,.8,.2,1); }
+html, body { margin: 0; background: #0a0f10; color: #e6eeee; }
+body { font: 15px/1.5 var(--font-anthropic-sans); -webkit-text-size-adjust: 100%; }
+#dash-root { padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); max-width: 1400px; margin: 0 auto; }
+.nl .tip { position: absolute; pointer-events: none; background: #131c1e; border: 1px solid #243134; border-radius: 8px; padding: 6px 8px; font-size: 12.5px; box-shadow: var(--cds-shadow-popover); z-index: 5; }
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="dash-shim.js"></script>
+</head><body><div id="dash-root">
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+/* Layout: the UAP Terminal app for the 2027 time test. One page set, two shells: on a PC a sidebar of ten screens beside
+   the open screen; on a phone the open screen with a bottom tab bar (Home, Read, Watchlist, Calendar, More).
+   Finance-portal look in UAP colours; prose capped near 68 characters a line and wrapped with text-wrap: pretty. */
+@font-face { font-family: "UAP Montserrat"; src: url(../assets/montserrat-600.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "UAP Montserrat"; src: url(../assets/montserrat-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+.nl { --brand: #0b5e5a; --brand2: #2a9d93; --aqua: #dff5f2; --sun: #c2620f; --up: var(--color-ok); --dn: var(--color-bad);
+  --head: "UAP Montserrat", var(--font-anthropic-sans); container-type: inline-size; font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.nl.dk { --brand: #5fe0d0; --brand2: #a1e6e1; --aqua: #0f3533; --sun: #f29a4a; }
+/* always dark: the UAP Website's night palette (logo slate, aqua lettering, teal arrow, sunset), whatever the viewer's theme */
+#dash-root { background: #0a0f10; color-scheme: dark; }
+.nl { color-scheme: dark; background: #0a0f10; color: #e6eeee;
+  --color-bg: #0a0f10; --color-panel: #131c1e; --color-fg: #e6eeee; --color-fg-muted: #93a4a6; --color-border-line: #243134;
+  --color-ok: #3ddc9c; --color-bad: #ff6a5f; --color-warn: #f29a4a;
+  --cds-text-secondary: #93a4a6; --cds-surface-popover: #131c1e; --cds-border: #243134;
+  --cds-chart-grid: #243134; --cds-chart-axis: #3a4a4d; --cds-chart-muted: #6f7f82; --cds-chart-reference: #5a6b6e;
+  --brand: #5fe0d0; --brand2: #a1e6e1; --aqua: #0f3533; --sun: #f29a4a; }
+.nl, .nl *, .nl *::before, .nl *::after { box-sizing: border-box; }
+.nl .probe { position: absolute; width: 0; height: 0; overflow: hidden; color: var(--color-bg); }
+.nl h1, .nl h2, .nl h3 { font-family: var(--head); letter-spacing: -.01em; margin: 0; text-wrap: balance; }
+.nl h1 { font-weight: 600; font-size: clamp(18px, 2cqi, 23px); line-height: 1.4; max-width: 62ch; }
+.nl h2 { font-weight: 700; font-size: 20px; }
+.nl h3 { font-weight: 600; font-size: 16px; }
+.nl p { margin: 0; line-height: 1.6; max-width: 68ch; }
+.nl p, .nl dd, .nl li, .nl td, .nl .read, .nl blockquote { text-wrap-style: pretty; overflow-wrap: break-word; }
+.nl .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.nl .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.nl .up { color: var(--up); } .nl .down { color: var(--dn); } .nl .flat { color: var(--color-fg-muted); }
+.nl a { color: var(--brand); }
+.nl a.pill { color: var(--color-bg); } .nl a.pill.ghost { color: var(--brand); }
+/* shell */
+.app { display: flex; flex-direction: column; min-height: 85vh; }
+.side { order: 2; position: sticky; bottom: 0; z-index: 3; background: var(--color-panel); border-top: 1px solid var(--color-border-line);
+  display: flex; justify-content: space-around; padding: 4px 2px calc(4px + env(safe-area-inset-bottom, 0px)); margin-top: var(--cds-gap-lg); }
+.side .brand, .side .full { display: none; }
+.screen { order: 1; flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--cds-gap-lg); }
+.nav { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 56px; min-height: 48px; justify-content: center; padding: 4px 6px;
+  border: 0; background: none; color: var(--color-fg-muted); font: 500 11.5px var(--font-anthropic-sans); cursor: pointer; border-radius: 10px; }
+.nav svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.nav[aria-current="page"] { color: var(--brand); }
+.nav:hover { color: var(--color-fg); }
+@container (min-width: 900px) {
+  .app { flex-direction: row; gap: var(--cds-gap-xl); align-items: flex-start; }
+  .side { order: 0; position: sticky; top: 0; bottom: auto; flex: none; width: 220px; flex-direction: column; justify-content: flex-start; gap: 2px;
+    border: 1px solid var(--color-border-line); border-radius: 14px; padding: 14px 10px; margin: 0; }
+  .side .brand { display: flex; padding: 2px 6px 14px; margin-bottom: 6px; border-bottom: 1px solid var(--color-border-line); }
+  .side .full { display: flex; }
+  .side .ph { display: none; }
+  .nav { flex-direction: row; justify-content: flex-start; gap: 10px; min-height: 40px; width: 100%; padding: 8px 10px; font-size: 14.5px; }
+  .nav[aria-current="page"] { background: var(--aqua); }
+  .screen { flex: 1; }
+}
+.brand { align-items: center; gap: 10px; }
+.brand img { width: 40px; height: 40px; border-radius: 8px; display: block; flex: none; }
+.wm { font: 700 16px/1.1 var(--head); }
+.wm .a { color: var(--brand2); } .wm .p { color: var(--brand); font-weight: 600; }
+.wm-sub { font-size: 12px; color: var(--color-fg-muted); margin-top: 2px; }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; padding-bottom: 10px; border-bottom: 1px solid var(--color-border-line); }
+.top .tb { display: flex; }
+@container (min-width: 900px) { .top .tb { display: none; } }
+.top .meta { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.5; max-width: 70ch; }
+.tbadge { display: inline-flex; align-items: center; gap: 6px; font: 600 12.5px var(--font-anthropic-sans); padding: 3px 10px; border-radius: 999px;
+  background: var(--aqua); color: var(--brand); white-space: nowrap; }
+.tbadge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--brand2); }
+.tbadge.live::before { background: var(--up); }
+.notice { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; border-radius: 10px; font-size: 14px; line-height: 1.5;
+  background: color-mix(in srgb, var(--sun) 12%, transparent); border: 1px solid color-mix(in srgb, var(--sun) 40%, transparent); }
+.notice b { color: var(--sun); }
+.tri { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); }
+@container (min-width: 760px) { .tri { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tri li + li { border-left: 1px solid var(--color-border-line); } }
+.tri li { padding: 14px 16px; font-size: 14.5px; line-height: 1.55; border-top: 1px solid var(--color-border-line); }
+@container (min-width: 760px) { .tri li { border-top: 0; } }
+.tri li:first-child { border-top: 0; }
+.tri .k { display: block; font: 600 12.5px var(--head); letter-spacing: .04em; text-transform: uppercase; color: var(--brand2); margin-bottom: 4px; }
+.pg { display: flex; flex-direction: column; gap: var(--cds-gap-lg); }
+.nl .pg[hidden], .nl [hidden] { display: none !important; }
+.col { display: flex; flex-direction: column; gap: var(--cds-gap-lg); min-width: 0; }
+.pg-title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; }
+/* cards */
+.card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 12px; min-width: 0; }
+.ch { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; padding: 14px 16px 10px; }
+.pad { padding: 0 16px 16px; }
+.foot { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); padding: 10px 16px 14px; border-top: 1px solid var(--color-border-line); margin: 0; }
+.grid2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cds-gap-lg); align-items: start; }
+@container (min-width: 1100px) { .grid2 { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); } }
+.idx { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@container (min-width: 600px) { .idx { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@container (min-width: 1200px) { .idx { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.ix { display: flex; flex-direction: column; justify-content: flex-start; padding: 10px 12px 8px; text-decoration: none; color: inherit; cursor: pointer; text-align: left; font: inherit; }
+.ix:hover { border-color: var(--brand); }
+.ix .nm { font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ix .px { font-size: 17px; font-weight: 600; margin: 2px 0 4px; }
+.chip { display: inline-flex; gap: 3px; font-size: 13px; font-weight: 600; padding: 1px 7px; border-radius: 6px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.chip.up { background: color-mix(in srgb, var(--up) 14%, transparent); }
+.chip.down { background: color-mix(in srgb, var(--dn) 14%, transparent); }
+.chip.flat { background: var(--color-bg); }
+.spk { display: block; width: 100%; height: 34px; margin-top: 6px; }
+.big { font: 700 32px/1 var(--head); padding: 0 16px; letter-spacing: -.02em; }
+.big small { font: 600 14px var(--font-anthropic-sans); color: var(--color-fg-muted); margin-left: 6px; letter-spacing: 0; }
+.sig { list-style: none; margin: 12px 0 0; padding: 0; }
+.sig li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 16px; border-top: 1px solid var(--color-border-line); font-size: 14px; }
+.sig li b { font-weight: 600; } .sig li b.on { color: var(--dn); }
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { padding: 10px 16px; border-top: 1px solid var(--color-border-line); font-size: 14px; line-height: 1.5; }
+.list li .k { display: block; font: 600 13px var(--head); color: var(--brand); margin-bottom: 2px; }
+.news .h { display: block; font-weight: 600; }
+.news .m { display: block; color: var(--color-fg-muted); }
+#news { margin-bottom: 16px; }
+.btnrow { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 16px 16px; border-top: 1px solid var(--color-border-line); }
+.pill { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; min-height: 40px; border-radius: 999px; border: 1px solid var(--brand); background: var(--brand);
+  color: var(--color-bg); font: 600 14px var(--font-anthropic-sans); text-decoration: none; cursor: pointer; }
+.pill.ghost { background: none; color: var(--brand); }
+/* steps */
+.steps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 0 16px 16px; }
+@container (min-width: 760px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.step { border: 1px solid var(--color-border-line); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0;
+  border-top: 3px solid var(--color-border-line); background: var(--color-bg); }
+.step.tone-ok { border-top-color: var(--up); } .step.tone-warn { border-top-color: var(--sun); } .step.tone-bad { border-top-color: var(--dn); }
+.step .k { font: 600 13px var(--head); color: var(--brand); }
+.step .q { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.verdict { font: 700 17px/1.3 var(--head); }
+.step dl { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.step dt { font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); }
+.step dd { margin: 2px 0 0; line-height: 1.5; font-size: 14px; }
+.step dd.lesson { border-left: 3px solid var(--brand2); padding-left: 10px; }
+/* tables */
+.tabs { display: flex; gap: 6px; overflow-x: auto; padding: 0 16px 12px; }
+.tabs button { flex: none; font: inherit; font-size: 14px; padding: 6px 13px; min-height: 36px; border-radius: 999px; border: 1px solid var(--color-border-line);
+  background: var(--color-panel); color: var(--color-fg); cursor: pointer; }
+.tabs button:hover { border-color: var(--brand); }
+.tabs button[aria-pressed="true"] { background: var(--aqua); border-color: var(--brand); color: var(--brand); }
+.scroll { overflow-x: auto; }
+.nl table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.nl th { text-align: left; font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted);
+  padding: 7px 10px; background: var(--color-bg); border-top: 1px solid var(--color-border-line); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.nl td { padding: 9px 10px; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.nl tr:last-child td { border-bottom: 0; }
+.nl td.r, .nl th.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.nl tr.grp td { font: 600 13px var(--head); color: var(--brand); padding: 12px 10px 4px; border-bottom: 0; }
+.sym { font-weight: 600; color: var(--brand); white-space: nowrap; }
+.sym small { display: block; font-weight: 400; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.lvl { display: block; font-size: var(--cds-font-size-caption); font-weight: 500; color: var(--up); white-space: normal; }
+.lvl.down { color: var(--dn); }
+.wl td.spark { width: 92px; padding-top: 12px; }
+.wl td.read { min-width: 240px; max-width: 520px; line-height: 1.5; font-size: 13.5px; }
+.wl td.read .muted { margin-top: 3px; }
+.wl tr.has-th td { border-bottom: 0; }
+.wl tr.thesis td { padding: 0 10px 12px; border-top: 0; font-size: 13px; line-height: 1.5; color: var(--color-fg-muted); white-space: normal; overflow-wrap: anywhere; max-width: 0; }
+.wl td.read { vertical-align: top; }
+.wl tr.thesis .rd-sm { display: none; margin-top: 6px; color: var(--color-fg); }
+@container (max-width: 560px) { .wl td.read, .wl th[data-field="read"] { display: none; } .wl tr.thesis .rd-sm { display: block; } .wl td.sym { white-space: normal; } .wl th, .wl td { padding-left: 6px; padding-right: 6px; } .wl .badge { padding-left: 7px; padding-right: 7px; } }
+.wl tr.thesis .k { font: 600 12px var(--head); color: var(--brand); margin-right: 8px; text-transform: uppercase; letter-spacing: .04em; }
+@container (max-width: 560px) { .wl .hide-sm { display: none; } }
+.badge { display: inline-block; font-size: 12.5px; font-weight: 600; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
+.b-CONSTRUCTIVE { color: var(--up); background: color-mix(in srgb, var(--up) 13%, transparent); }
+.b-MIXED { color: var(--sun); background: color-mix(in srgb, var(--sun) 14%, transparent); }
+.b-WEAK { color: var(--dn); background: color-mix(in srgb, var(--dn) 13%, transparent); }
+.b-Q, .b-NA, .b-open, .b-stopped, .b-cancelled, .b-withdrawn { color: var(--color-fg-muted); background: var(--color-bg); }
+.b-triggered { color: var(--brand); background: var(--aqua); }
+.trend { font-size: 13px; white-space: nowrap; }
+.trend.UP { color: var(--up); } .trend.DOWN { color: var(--dn); } .trend.MIXED { color: var(--sun); }
+.cal { list-style: none; margin: 0; padding: 0; }
+.cal li { display: grid; grid-template-columns: 6.6em minmax(0, 1fr); gap: 1px 10px; padding: 9px 16px; border-top: 1px solid var(--color-border-line); font-size: 14px; }
+.cal li .t { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); white-space: nowrap; grid-row: span 2; padding-top: 2px; }
+.cal li .e { font-weight: 500; } .cal li .f { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cal li.past { opacity: .55; }
+.cal li.hol .e { color: var(--sun); }
+.hols td.now { font-weight: 600; color: var(--brand); }
+.dowbox { position: relative; min-height: 250px; margin: 0 16px 6px; }
+.dowbox svg text { fill: var(--cds-text-secondary); font-size: 11px; }
+.tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover);
+  border-radius: 6px; padding: 6px 8px; font-size: var(--cds-font-size-caption); white-space: nowrap; }
+.legend { display: flex; gap: var(--cds-gap-md); flex-wrap: wrap; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); padding: 0 16px 14px; }
+.legend i { display: inline-block; width: 14px; height: 3px; vertical-align: middle; margin-right: 6px; }
+.review { list-style: none; margin: 0; padding: 0; }
+.review li { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 10px; padding: 10px 16px; border-top: 1px solid var(--color-border-line); line-height: 1.5; font-size: 14px; }
+.review .k { font: 600 13px var(--head); color: var(--brand); padding-top: 2px; }
+@container (max-width: 520px) { .review li { grid-template-columns: minmax(0, 1fr); } }
+/* tools */
+.inputs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; padding: 0 16px; }
+.nl label { font-size: 13px; color: var(--color-fg-muted); display: grid; gap: 4px; }
+.nl input[type=number], .nl select { font: 16px var(--font-anthropic-sans); padding: 9px 10px; border: 1px solid var(--color-border-line); border-radius: 8px;
+  background: var(--color-bg); color: var(--color-fg); width: 100%; }
+.presets { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 16px 12px; }
+.presets button { font: 500 14px var(--font-anthropic-sans); padding: 8px 14px; min-height: 40px; border-radius: 999px; border: 1px solid var(--color-border-line);
+  background: var(--color-panel); color: var(--color-fg); cursor: pointer; }
+.presets button[aria-pressed="true"] { background: var(--aqua); border-color: var(--brand); color: var(--brand); }
+.pine { margin: 14px 16px 16px; background: #131722; color: #d1d4dc; border-radius: 8px; padding: 10px 12px; font: 14px/1.45 ui-monospace, Consolas, monospace;
+  display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 14px; overflow-wrap: anywhere; }
+.pine .k { color: #9aa0ad; } .pine .g { color: #26a69a; } .pine .r { color: #ef5350; } .pine .o { color: #ff9800; } .pine .w { color: #fff; }
+.toggles { display: flex; flex-direction: column; gap: 10px; padding: 0 16px 10px; }
+.toggles label { display: flex; gap: 10px; align-items: center; color: var(--color-fg); font-size: 14px; }
+.toggles input[type=checkbox] { width: 20px; height: 20px; accent-color: var(--brand); }
+/* learn + about */
+.mstep { padding: 12px 16px; border-top: 1px solid var(--color-border-line); }
+.mstep h3 { margin-bottom: 4px; color: var(--brand); }
+.mstep p { font-size: 14px; }
+.nl details summary { cursor: pointer; font: 600 15px var(--head); padding: 14px 16px; }
+.nl details dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 14px; margin: 0; padding: 0 16px 16px; font-size: var(--cds-font-size-caption); }
+.nl details dt { font-weight: var(--cds-font-weight-medium); } .nl details dd { margin: 0; line-height: 1.45; }
+.how { margin: 0; padding: 0 16px 16px 36px; font-size: 14px; } .how li { margin-bottom: 8px; line-height: 1.5; }
+.nl code { font: 13px ui-monospace, Consolas, monospace; background: var(--color-bg); padding: 1px 5px; border-radius: 4px; }
+.about { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 16px; align-items: center; }
+@container (min-width: 760px) { .about { grid-template-columns: 260px minmax(0, 1fr); } }
+.about img { width: 100%; max-width: 300px; border-radius: 12px; display: block; }
+.motto { font: 600 12px var(--head); letter-spacing: .2em; color: var(--brand2); }
+.contact { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 6px; }
+.contact li { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 10px; font-size: 15px; }
+.contact span { color: var(--color-fg-muted); } .contact a, .contact b { font-weight: 600; overflow-wrap: anywhere; }
+.more { display: grid; grid-template-columns: minmax(0, 1fr); }
+.more button { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 0; border-top: 1px solid var(--color-border-line); background: none;
+  color: var(--color-fg); font: 500 15px var(--font-anthropic-sans); text-align: left; cursor: pointer; min-height: 52px; }
+.more button svg { width: 22px; height: 22px; fill: none; stroke: var(--brand); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.more button small { display: block; color: var(--color-fg-muted); font-size: 13px; font-weight: 400; }
+.failed { color: var(--dn); font-size: var(--cds-font-size-caption); }
+/* futures beside cash */
+.pairs { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cds-gap-lg); }
+@container (min-width: 900px) { .pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pair .ch h3 { font-size: 15.5px; }
+.pair table td { font-size: 14px; }
+.pair .pc { position: relative; height: 130px; margin: 4px 16px 0; }
+.pair .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 8px; padding: 12px 16px; border-top: 1px solid var(--color-border-line); }
+.pair .facts div { min-width: 0; } .pair .facts b { display: block; font-size: 15px; font-variant-numeric: tabular-nums; }
+.pair .facts span { font-size: 12.5px; color: var(--color-fg-muted); }
+.pair .rd { padding: 0 16px 14px; font-size: 14px; line-height: 1.55; }
+.pair .warn { color: var(--sun); font-weight: 600; }
+.mini td { padding: 8px 10px; }
+/* library */
+.book { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 18px; align-items: start; }
+@container (min-width: 700px) { .book { grid-template-columns: 220px minmax(0, 1fr); } }
+.book img { width: 100%; height: auto; max-width: 240px; border-radius: 6px; display: block; box-shadow: 0 10px 28px rgba(0,0,0,.22); }
+.book .series { font: 600 12px var(--head); letter-spacing: .16em; text-transform: uppercase; color: var(--brand2); }
+.book h2 { font-size: clamp(24px, 3.4cqi, 32px); line-height: 1.1; margin: 6px 0 4px; }
+.book .by { color: var(--color-fg-muted); font-size: 14px; margin-bottom: 12px; }
+.book p + p { margin-top: 10px; }
+.quote { margin: 0; padding: 18px 20px; font: 600 clamp(17px, 2.2cqi, 21px)/1.45 var(--head); color: var(--color-fg); border-left: 4px solid var(--brand2); max-width: 60ch; }
+.quote cite { display: block; margin-top: 8px; font: 500 13px var(--font-anthropic-sans); color: var(--color-fg-muted); font-style: normal; }
+.rules { margin: 0; padding: 4px 16px 16px; list-style: none; counter-reset: r; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 24px; }
+@container (min-width: 900px) { .rules { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.rules li { counter-increment: r; display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 8px; padding: 9px 0; border-top: 1px solid var(--color-border-line); font-size: 14.5px; line-height: 1.5; }
+.rules li::before { content: counter(r); font: 700 15px var(--head); color: var(--brand); }
+.shelf { list-style: none; margin: 0; padding: 0; }
+.shelf li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; padding: 11px 16px; border-top: 1px solid var(--color-border-line); }
+.shelf .t { font-weight: 600; } .shelf .y { color: var(--color-fg-muted); font-size: 13px; text-align: right; }
+.shelf .d { grid-column: 1 / -1; font-size: 14px; color: var(--color-fg-muted); line-height: 1.5; }
+@media print { .nl .app .pg[hidden] { display: flex !important; } .side { display: none !important; } .pg { break-before: page; } }
+</style>
+
+<div class="nl" id="nl">
+<span class="probe" aria-hidden="true"></span>
+<div class="app">
+  <nav class="side" aria-label="UAP Terminal">
+    <div class="brand"><img src="../assets/uap-mark.jpg" alt="" width="40" height="40"><div><div class="wm"><span>United</span> <span class="a">Against</span> <span class="p">Poverty</span></div><div class="wm-sub">UAP Terminal</div></div></div>
+    <button class="nav" type="button" data-go="home" aria-current="page"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg><span>Home</span></button>
+    <button class="nav" type="button" data-go="read"><svg viewBox="0 0 24 24"><path d="M4 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4zM20 5h-4a2 2 0 0 0-2 2"/></svg><span>Read</span></button>
+    <button class="nav" type="button" data-go="watch"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-8M15 7h5v5"/></svg><span>Watchlist</span></button>
+    <button class="nav full" type="button" data-go="fut"><svg viewBox="0 0 24 24"><path d="M3 18l5-6 4 3 5-7 4 4M3 21h18"/></svg><span>Futures</span></button>
+    <button class="nav" type="button" data-go="cal"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Calendar</span></button>
+    <button class="nav full" type="button" data-go="scen"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/></svg><span>Scenarios</span></button>
+    <button class="nav full" type="button" data-go="tools"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M8 15h2M12 15h2M16 11v6"/></svg><span>Tools</span></button>
+    <button class="nav full" type="button" data-go="lib"><svg viewBox="0 0 24 24"><path d="M5 4h4v16H5zM10 4h4v16h-4zM15.5 5l3.6-.9 3 15.4-3.6.8z"/></svg><span>Library</span></button>
+    <button class="nav full" type="button" data-go="learn"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z M6 11v5c3 2 9 2 12 0v-5"/></svg><span>Learn</span></button>
+    <button class="nav full" type="button" data-go="about"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span>About UAP</span></button>
+    <button class="nav ph" type="button" data-go="more"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/></svg><span>More</span></button>
+  </nav>
+
+  <main class="screen">
+    <header class="top">
+      <div class="brand tb"><img src="../assets/uap-mark.jpg" alt="United Against Poverty logo" width="40" height="40"><div><div class="wm"><span>United</span> <span class="a">Against</span> <span class="p">Poverty</span></div><div class="wm-sub">UAP Terminal</div></div></div>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;min-width:0">
+        <span class="tbadge" data-draw="testbadge" data-source="summary" data-field="test_phase" data-row="0">UAP 2027 time test</span>
+        <p class="meta">Data as of <span data-draw="asof" data-source="summary" data-field="asof" data-row="0">—</span> · prepared <span data-draw="prepared" data-source="summary" data-field="prepared" data-row="0">—</span> · learning and review, not financial advice</p>
+      </div>
+    </header>
+    <div class="notice" data-draw="holiday" data-source="summary" data-field="us_holiday" data-row="0" hidden></div>
+
+    <section class="pg" id="home" aria-label="Home">
+      <h1 data-draw="headline" data-source="summary" data-field="headline" data-row="0">—</h1>
+      <section class="card" aria-label="Today in three lines" data-draw="tricard" data-source="summary">
+        <ul class="tri">
+          <li><span class="k">Lesson of the day</span><span data-draw="t_lesson" data-source="summary" data-field="lesson" data-row="0">—</span></li>
+          <li><span class="k">Top setup</span><span data-draw="t_setup" data-source="summary" data-field="top_setup" data-row="0">—</span></li>
+          <li><span class="k">Biggest risk</span><span data-draw="t_risk" data-source="summary" data-field="biggest_risk" data-row="0">—</span></li>
+        </ul>
+      </section>
+      <section class="card" id="news" aria-label="News behind the moves">
+        <div class="ch"><h3>News behind the moves</h3><span class="muted">Headlines since the last read, and the part of each move they explain</span></div>
+        <ul class="list news" data-draw="news" data-source="news"></ul>
+      </section>
+      <div class="idx" aria-label="Key markets">
+        <button class="card ix" type="button" data-go="watch"><div class="nm">Dow Jones 30</div><div class="px num" data-draw="kpx" data-sym="US30" data-source="watchlist" data-field="close" data-where="symbol=US30">—</div><div data-draw="kch" data-sym="US30"></div><div data-draw="ksp" data-sym="US30" data-source="prices"></div></button>
+        <button class="card ix" type="button" data-go="watch"><div class="nm">Nasdaq 100</div><div class="px num" data-draw="kpx" data-sym="NAS100" data-source="watchlist" data-field="close" data-where="symbol=NAS100">—</div><div data-draw="kch" data-sym="NAS100"></div><div data-draw="ksp" data-sym="NAS100" data-source="prices"></div></button>
+        <button class="card ix" type="button" data-go="watch"><div class="nm">S&amp;P 500</div><div class="px num" data-draw="kpx" data-sym="SPX500" data-source="watchlist" data-field="close" data-where="symbol=SPX500">—</div><div data-draw="kch" data-sym="SPX500"></div><div data-draw="ksp" data-sym="SPX500" data-source="prices"></div></button>
+        <button class="card ix" type="button" data-go="watch"><div class="nm">US Dollar Index</div><div class="px num" data-draw="kpx" data-sym="DXY" data-source="watchlist" data-field="close" data-where="symbol=DXY">—</div><div data-draw="kch" data-sym="DXY"></div><div data-draw="ksp" data-sym="DXY" data-source="prices"></div></button>
+        <button class="card ix" type="button" data-go="watch"><div class="nm">Gold spot</div><div class="px num" data-draw="kpx" data-sym="XAUUSD" data-source="watchlist" data-field="close" data-where="symbol=XAUUSD">—</div><div data-draw="kch" data-sym="XAUUSD"></div><div data-draw="ksp" data-sym="XAUUSD" data-source="prices"></div></button>
+        <button class="card ix" type="button" data-go="watch"><div class="nm">Bitcoin</div><div class="px num" data-draw="kpx" data-sym="BTCUSD" data-source="watchlist" data-field="close" data-where="symbol=BTCUSD">—</div><div data-draw="kch" data-sym="BTCUSD"></div><div data-draw="ksp" data-sym="BTCUSD" data-source="prices"></div></button>
+      </div>
+      <div class="grid2">
+        <div class="col">
+        <section class="card" aria-label="Backdrop">
+          <div class="ch"><h3>Backdrop</h3><span class="muted">Dollar, 10Y, VIX</span></div>
+          <div class="big"><span data-draw="bstate" data-source="summary" data-field="backdrop" data-row="0">—</span><small><span data-draw="bon" data-source="signals_on">—</span> of 3 signals on</small></div>
+          <ul class="sig">
+            <li><span>Dollar above a rising 50-day</span><b data-draw="sigusd" data-source="summary" data-field="dollar_up" data-row="0">—</b></li>
+            <li><span>10Y above a rising 50-day</span><b data-draw="sigy10" data-source="summary" data-field="yield10_up" data-row="0">—</b></li>
+            <li><span>VIX (above 20 is on)</span><b class="num" data-draw="sigvix" data-source="summary" data-field="vix" data-row="0">—</b></li>
+            <li><span>Dow theory</span><b data-draw="sigdow" data-source="summary" data-field="dow" data-row="0">—</b></li>
+          </ul>
+        </section>
+        <section class="card" aria-label="Futures against cash">
+          <div class="ch"><h3>Futures against cash</h3><button class="pill ghost" type="button" data-go="fut">Open futures</button></div>
+          <div class="scroll"><table class="mini" data-source="watchlist" data-row-key="symbol">
+            <thead><tr><th data-field="symbol">Contract</th><th class="r" data-field="close">Last</th><th class="r" data-field="basis">Basis</th><th data-field="status">Status vs cash</th></tr></thead>
+            <tbody data-draw="futmini"></tbody></table></div>
+        </section>
+        <section class="card" aria-label="Next events">
+          <div class="ch"><h3>Next on the calendar</h3><button class="pill ghost" type="button" data-go="cal">Full week</button></div>
+          <ol class="cal" data-draw="calnext" data-source="calendar"></ol>
+        </section>
+        </div>
+        <div class="col">
+        <section class="card" aria-label="Today's verdicts">
+          <div class="ch"><h3>Today's read in four verdicts</h3><button class="pill ghost" type="button" data-go="read">Open the read</button></div>
+          <ul class="list">
+            <li><span class="k">1. Dow theory</span><span data-draw="v1" data-source="steps" data-field="verdict" data-where="step=1">—</span></li>
+            <li><span class="k">2. Wyckoff</span><span data-draw="v2" data-source="steps" data-field="verdict" data-where="step=2">—</span></li>
+            <li><span class="k">3. Macro</span><span data-draw="v3" data-source="steps" data-field="verdict" data-where="step=3">—</span></li>
+            <li><span class="k">4. Decision</span><span data-draw="v4" data-source="steps" data-field="verdict" data-where="step=4">—</span></li>
+          </ul>
+        </section>
+        <section class="card" aria-label="Levels">
+          <div class="ch"><h3>Levels that decide the next move</h3></div>
+          <div class="scroll"><table data-source="levels" data-row-key="symbol,level">
+            <thead><tr><th data-field="symbol">Symbol</th><th class="r" data-field="level">Level</th><th data-field="meaning">Why it matters</th></tr></thead>
+            <tbody data-draw="levels"></tbody></table></div>
+        </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="pg" id="read" aria-label="Today's read" hidden>
+      <div class="pg-title"><h2>Today's read, one lens at a time</h2><span class="muted">Dow theory, Wyckoff, macro, then a decision</span></div>
+      <div class="card"><div class="steps" style="padding-top:16px">
+        <article class="step" id="step-dow"><span class="k">1. Dow theory</span><span class="q">Do the averages agree on the trend?</span>
+          <div class="verdict" data-draw="verdict1" data-source="steps" data-field="verdict" data-where="step=1">—</div>
+          <dl><div><dt>What happened</dt><dd data-draw="happened1" data-source="steps" data-field="what_happened" data-where="step=1">—</dd></div>
+          <div><dt>What it means</dt><dd data-draw="means1" data-source="steps" data-field="what_it_means" data-where="step=1">—</dd></div>
+          <div><dt>Lesson</dt><dd class="lesson" data-draw="lesson1" data-source="steps" data-field="lesson" data-where="step=1">—</dd></div>
+          <div><dt>Watch next</dt><dd data-draw="watch1" data-source="steps" data-field="watch" data-where="step=1">—</dd></div></dl></article>
+        <article class="step" id="step-wyckoff"><span class="k">2. Wyckoff</span><span class="q">Who is in control, and in which phase?</span>
+          <div class="verdict" data-draw="verdict2" data-source="steps" data-field="verdict" data-where="step=2">—</div>
+          <dl><div><dt>What happened</dt><dd data-draw="happened2" data-source="steps" data-field="what_happened" data-where="step=2">—</dd></div>
+          <div><dt>What it means</dt><dd data-draw="means2" data-source="steps" data-field="what_it_means" data-where="step=2">—</dd></div>
+          <div><dt>Lesson</dt><dd class="lesson" data-draw="lesson2" data-source="steps" data-field="lesson" data-where="step=2">—</dd></div>
+          <div><dt>Watch next</dt><dd data-draw="watch2" data-source="steps" data-field="watch" data-where="step=2">—</dd></div></dl></article>
+        <article class="step" id="step-macro"><span class="k">3. Macro</span><span class="q">Is the backdrop a headwind or a tailwind?</span>
+          <div class="verdict" data-draw="verdict3" data-source="steps" data-field="verdict" data-where="step=3">—</div>
+          <dl><div><dt>What happened</dt><dd data-draw="happened3" data-source="steps" data-field="what_happened" data-where="step=3">—</dd></div>
+          <div><dt>What it means</dt><dd data-draw="means3" data-source="steps" data-field="what_it_means" data-where="step=3">—</dd></div>
+          <div><dt>Lesson</dt><dd class="lesson" data-draw="lesson3" data-source="steps" data-field="lesson" data-where="step=3">—</dd></div>
+          <div><dt>Watch next</dt><dd data-draw="watch3" data-source="steps" data-field="watch" data-where="step=3">—</dd></div></dl></article>
+        <article class="step" id="step-decision"><span class="k">4. Decision</span><span class="q">Do the layers line up enough to act?</span>
+          <div class="verdict" data-draw="verdict4" data-source="steps" data-field="verdict" data-where="step=4">—</div>
+          <dl><div><dt>What happened</dt><dd data-draw="happened4" data-source="steps" data-field="what_happened" data-where="step=4">—</dd></div>
+          <div><dt>What it means</dt><dd data-draw="means4" data-source="steps" data-field="what_it_means" data-where="step=4">—</dd></div>
+          <div><dt>Lesson</dt><dd class="lesson" data-draw="lesson4" data-source="steps" data-field="lesson" data-where="step=4">—</dd></div>
+          <div><dt>Watch next</dt><dd data-draw="watch4" data-source="steps" data-field="watch" data-where="step=4">—</dd></div></dl></article>
+      </div></div>
+    </section>
+
+    <section class="pg" id="watch" aria-label="Watchlist" hidden>
+      <div class="pg-title"><h2>UAP Watchlist</h2><span class="muted">Charts: the last 60 daily closes (about three months)</span></div>
+      <div class="card" data-source="prices">
+        <div class="tabs" role="toolbar" aria-label="Filter by group" style="padding-top:14px">
+          <button type="button" data-g="" aria-pressed="true">All</button><button type="button" data-g="Index, bond &amp; alternative" aria-pressed="false">Index, bond &amp; alt.</button><button type="button" data-g="US indices" aria-pressed="false">US indices</button><button type="button" data-g="Crypto" aria-pressed="false">Crypto</button><button type="button" data-g="UAP10 (2027)" aria-pressed="false">UAP10</button><button type="button" data-g="Currencies" aria-pressed="false">Currencies</button><button type="button" data-g="Reference futures" aria-pressed="false">Futures</button>
+        </div>
+        <div class="scroll">
+          <table class="wl" data-source="watchlist thesis" data-row-key="symbol">
+            <thead><tr><th data-field="symbol">Symbol</th><th class="hide-sm">3 months</th><th class="r" data-field="close">Last</th><th class="r" data-field="chg_pct">Chg %</th><th class="hide-sm" data-field="primary">Primary</th><th class="hide-sm" data-field="secondary">Secondary</th><th data-field="status">Status</th><th data-field="read">Read</th></tr></thead>
+            <tbody data-draw="watchlist"></tbody>
+          </table>
+        </div>
+        <p class="foot">Primary trend from weekly swings, secondary from daily swings ("approx" marks a primary built from too few weeks). Status is Constructive or Weak only when both agree, and N/A until a symbol has enough history. Spot gold is read from Twelve Data's XAU/USD when the desk has its series; Dangote Refinery from the Nigerian Exchange's official close. Reference futures are not on the TradingView list: the active gold, E-mini Dow, S&amp;P 500 and Nasdaq 100 contracts, each on its own prices.</p>
+      </div>
+    </section>
+
+    <section class="pg" id="fut" aria-label="Futures" hidden>
+      <div class="pg-title"><h2>Index and gold futures</h2><span class="muted">Each contract on its own levels, beside the cash market it tracks</span></div>
+      <div class="pairs" data-draw="pairs" data-source="watchlist"></div>
+      <section class="card"><div class="ch"><h3>How to read a contract beside its cash market</h3></div>
+        <ul class="list">
+          <li><span class="k">Basis</span>Futures minus cash. Index futures usually sit a little above cash because holding the contract costs financing, less the dividends the index pays; gold futures sit above spot by the cost of carry. The gap shrinks to nothing at expiry.</li>
+          <li><span class="k">Own levels only</span>A contract is read on its own swings and closes. The desk never turns a futures level into a cash level, or the reverse.</li>
+          <li><span class="k">Overnight picture</span>Futures trade almost around the clock, so before the US open they show where cash is likely to open. The cash close still decides the read.</li>
+          <li><span class="k">The roll</span>Index futures move to the next quarter on the Thursday eight days before expiry; gold moves a few sessions before first notice. The desk follows the roll table in the engine and keeps scoring a logged scenario on the old contract until it expires.</li>
+          <li><span class="k">When they disagree</span>If the contract and its cash market show a different status, the decision step says which one it trusts and why. Usually it is the cash close.</li>
+        </ul></section>
+    </section>
+
+    <section class="pg" id="lib" aria-label="Library" hidden>
+      <div class="pg-title"><h2>Library</h2><span class="muted">Self-help and motivation for learners</span></div>
+      <section class="card"><div class="book">
+        <img src="../assets/win-big-cover.jpg" alt="Cover of Win Big – Betting Small: a Basotho herder plants a glowing seedling on a green hillside, a river winding to a city at sunrise" width="440" height="660">
+        <div>
+          <div class="series">UAP Market Desk Series · Volume One</div>
+          <h2>Win Big – Betting Small</h2>
+          <p class="by">Moshate Letlela · Maseru, Lesotho · 2026 · 37 pages</p>
+          <p>A Charles Dow, Richard Wyckoff and Warren Buffett-inspired playbook for value investors. Start with a small stake, add only when the market proves you right, keep losses small, and let winners compound.</p>
+          <p>It walks through the desk's six daily steps on real numbers from the desk, with a lesson and a short exercise at the end of each chapter. No maths beyond division.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><a class="pill" href="../assets/win-big-betting-small.pdf" target="_blank" rel="noopener">Read the book (PDF)</a></div>
+        </div>
+      </div></section>
+      <section class="card" aria-label="Today's lesson from the book">
+        <div class="ch"><h3>Today's lesson from the book</h3><span class="muted">A new one each day</span></div>
+        <blockquote class="quote" data-draw="booklesson"></blockquote>
+      </section>
+      <section class="card"><div class="ch"><h3>The desk's rules on one page</h3><span class="muted">From the closing chapter</span></div>
+        <ol class="rules">
+          <li>Stay inside your circle: the watchlist, nothing else.</li>
+          <li>Check the weather first: dollar, 10-year, VIX. Two or more on means RISK-OFF.</li>
+          <li>Trust a trend only when the Industrials and the Transports confirm it.</li>
+          <li>Read the tide on weekly swings and the waves on daily swings.</li>
+          <li>Ask who is buying: price and volume together.</li>
+          <li>A level counts only on a close.</li>
+          <li>No trigger, no invalidation, no trade.</li>
+          <li>Reward-to-risk below 1 is a pass. Expect no more than two new positions a week.</li>
+          <li>Size from the exit, and never move the exit further away. Risk at most 5% per trade below R100,000, and 1–2% from R100,000 up.</li>
+          <li>"Nothing to do" is a position. Score yourself in R, and grade the process before the profit.</li>
+        </ol></section>
+      <div class="grid2">
+        <section class="card"><div class="ch"><h3>Further reading from the book</h3><span class="muted">Six modern voices</span></div>
+          <ul class="shelf">
+            <li><span class="t">Dow Theory for the 21st Century</span><span class="y">Jack Schannep · 2008</span><span class="d">Dow's averages and confirmation rules brought into modern markets.</span></li>
+            <li><span class="t">Trades About to Happen</span><span class="y">David H. Weis · 2013</span><span class="d">A modern Wyckoff: read price and volume together, without indicators.</span></li>
+            <li><span class="t">The Three Skills of Top Trading</span><span class="y">Hank Pruden · 2007</span><span class="d">Rules, pattern recognition with Wyckoff at the centre, and managing your own mind.</span></li>
+            <li><span class="t">The Dhandho Investor</span><span class="y">Mohnish Pabrai · 2007</span><span class="d">Value investing in the line of Graham and Buffett: heads I win, tails I don't lose much.</span></li>
+            <li><span class="t">Mastering the Market Cycle</span><span class="y">Howard Marks · 2018</span><span class="d">Markets move in cycles of fear and greed; knowing where you are tells you how bold to be.</span></li>
+            <li><span class="t">The Psychology of Money</span><span class="y">Morgan Housel · 2020</span><span class="d">Behaviour and patience matter more than technical skill.</span></li>
+          </ul></section>
+        <section class="card"><div class="ch"><h3>The classics behind the method</h3><span class="muted">The book's sources</span></div>
+          <ul class="shelf">
+            <li><span class="t">The Dow Theory</span><span class="y">Robert Rhea · 1932</span><span class="d">Dow's editorials organised into rules: confirmation, the three trends, lines.</span></li>
+            <li><span class="t">The Stock Market Barometer</span><span class="y">William P. Hamilton · 1922</span><span class="d">Dow's successor at The Wall Street Journal on reading the averages.</span></li>
+            <li><span class="t">Studies in Tape Reading</span><span class="y">Richard D. Wyckoff · 1910</span><span class="d">Written as Rollo Tape: how big operators leave footprints in price and volume.</span></li>
+            <li><span class="t">The Intelligent Investor</span><span class="y">Benjamin Graham · 1949</span><span class="d">Buffett's teacher on the margin of safety.</span></li>
+            <li><span class="t">Berkshire Hathaway shareholder letters</span><span class="y">Warren Buffett · free online</span><span class="d">The 1986 letter has "fearful when others are greedy". <a href="https://www.berkshirehathaway.com/letters/letters.html" target="_blank" rel="noopener">Read the letters</a></span></li>
+          </ul></section>
+      </div>
+    </section>
+
+    <section class="pg" id="cal" aria-label="Calendar and macro" hidden>
+      <div class="pg-title"><h2>This week and the macro picture</h2><span class="muted">Times in SAST</span></div>
+      <div class="grid2">
+        <div class="col">
+        <section class="card"><div class="ch"><h3>This week's calendar</h3><span class="muted">High impact and bank holidays</span></div>
+          <ol class="cal" data-draw="calendar" data-source="calendar"></ol>
+          <p class="foot">Forex Factory weekly feed: forecast and previous only, plus bank holidays for the watchlist's currencies (thin trading in their pairs). Actual results come from the official release.</p></section>
+        </div>
+        <div class="col">
+        <section class="card"><div class="ch"><h3>Macro context</h3><span class="muted">US Treasury, BLS</span></div>
+          <div class="scroll"><table data-source="macro" data-row-key="key">
+            <thead><tr><th data-field="label">Measure</th><th class="r" data-field="value">Value</th><th data-field="date">As of</th></tr></thead>
+            <tbody data-draw="macro"></tbody></table></div></section>
+        <section class="card"><div class="ch"><h3>US market holidays</h3><span class="muted">NYSE, through the 2027 test</span></div>
+          <div class="scroll"><table class="hols"><thead><tr><th>Date</th><th>US cash session</th></tr></thead>
+            <tbody data-draw="hols">
+              <tr data-d="2026-12-24"><td class="num">Thu 24 Dec 2026</td><td>Early close, 13:00 New York (20:00 SAST)</td></tr>
+              <tr data-d="2026-12-25"><td class="num">Fri 25 Dec 2026</td><td>Closed: Christmas Day</td></tr>
+              <tr data-d="2027-01-01"><td class="num">Fri 1 Jan 2027</td><td>Closed: New Year's Day (the test starts with no session)</td></tr>
+              <tr data-d="2027-01-18"><td class="num">Mon 18 Jan 2027</td><td>Closed: Martin Luther King Jr. Day</td></tr>
+              <tr data-d="2027-02-15"><td class="num">Mon 15 Feb 2027</td><td>Closed: Washington's Birthday</td></tr>
+              <tr data-d="2027-03-26"><td class="num">Fri 26 Mar 2027</td><td>Closed: Good Friday</td></tr>
+              <tr data-d="2027-05-31"><td class="num">Mon 31 May 2027</td><td>Closed: Memorial Day</td></tr>
+              <tr data-d="2027-06-18"><td class="num">Fri 18 Jun 2027</td><td>Closed: Juneteenth (observed)</td></tr>
+              <tr data-d="2027-07-05"><td class="num">Mon 5 Jul 2027</td><td>Closed: Independence Day (observed)</td></tr>
+              <tr data-d="2027-09-06"><td class="num">Mon 6 Sep 2027</td><td>Closed: Labor Day</td></tr>
+              <tr data-d="2027-11-25"><td class="num">Thu 25 Nov 2027</td><td>Closed: Thanksgiving Day</td></tr>
+              <tr data-d="2027-11-26"><td class="num">Fri 26 Nov 2027</td><td>Early close, 13:00 New York (20:00 SAST)</td></tr>
+              <tr data-d="2027-12-24"><td class="num">Fri 24 Dec 2027</td><td>Closed: Christmas Day (observed)</td></tr>
+            </tbody></table></div>
+          <p class="foot">NYSE Group holiday calendar. On these days the desk publishes a close-based read and says why in the headline. 251 US sessions make up the 2027 test.</p></section>
+        </div>
+      </div>
+    </section>
+
+    <section class="pg" id="scen" aria-label="Scenarios and review" hidden>
+      <div class="pg-title"><h2>Scenarios, Dow check and review</h2><span class="muted">Close-based tests, not trades: practice until 31 Dec 2026, the test from 1 Jan 2027</span></div>
+      <div class="grid2">
+        <section class="card"><div class="ch"><h3>Scenario log</h3></div>
+          <div class="scroll"><table data-source="scenarios" data-row-key="id">
+            <thead><tr><th data-field="symbol">Symbol</th><th data-field="direction">Dir</th><th data-field="trigger">Trigger</th><th data-field="status">Status</th><th class="r" data-field="r">R</th><th data-field="since">Since</th><th data-field="phase">Phase</th></tr></thead>
+            <tbody data-draw="scenarios"></tbody></table></div></section>
+        <section class="card"><div class="ch"><h3>Dow check: Industrials vs Transports</h3></div>
+          <p class="muted pad" style="padding-bottom:10px">Daily closes rebased to 100. Dotted lines are each average's 30 Sep closing low; a downturn is confirmed only when both close below theirs. IYT is an ETF stand-in for the Transports.</p>
+          <div class="dowbox" data-draw="dow" data-source="dow"></div>
+          <div class="legend"><span><i style="background: var(--uap-c0)"></i>Industrials (DIA)</span><span><i style="background: var(--uap-c1)"></i>Transports (IYT)</span></div></section>
+      </div>
+      <section class="card"><div class="ch"><h3>Review and questions</h3></div><ul class="review" data-draw="review" data-source="review"></ul></section>
+    </section>
+
+    <section class="pg" id="tools" aria-label="Tools" hidden>
+      <div class="pg-title"><h2>Tools</h2><span class="muted">The engine's rules, by hand</span></div>
+      <div class="grid2">
+        <section class="card"><div class="ch"><h3>Check a level the way the engine does</h3></div>
+          <p class="pad" style="font-size:14px">Load any symbol from today's desk read, or type your own numbers. The panel prints the Levels and Reward:risk rows as the UAP table on TradingView would.</p>
+          <div class="inputs" style="padding-bottom:12px"><label for="lsym" style="grid-column:1 / -1">Load from today's desk<select id="lsym" data-draw="lsym" data-source="watchlist"></select></label></div>
+          <div class="inputs">
+            <label for="c">Close<input id="c" type="number" step="any"></label>
+            <label for="atr">ATR (14)<input id="atr" type="number" step="any"></label>
+            <label for="s">Support (last swing low)<input id="s" type="number" step="any"></label>
+            <label for="r">Resistance (last swing high)<input id="r" type="number" step="any"></label>
+            <label for="s2">Prior swing low<input id="s2" type="number" step="any"></label>
+            <label for="r2">Prior swing high<input id="r2" type="number" step="any"></label>
+          </div>
+          <div class="pine" data-draw="lvlout" aria-live="polite"></div></section>
+        <section class="card"><div class="ch"><h3>Score the backdrop</h3></div>
+          <p class="pad" style="font-size:14px">Pine counts the signals that are on. It prints RISK-ON only when all three are known and none is on; anything else short of two is MIXED. It opens on today's desk values.</p>
+          <div class="toggles"><label><input type="checkbox" id="bUsd">Dollar above a rising 50-day average</label><label><input type="checkbox" id="bY10">10Y above a rising 50-day average</label>
+          <label for="bVix" style="max-width:220px;display:grid">VIX close<input id="bVix" type="number" step="any"></label></div>
+          <div class="pine" data-draw="bdout" aria-live="polite"></div></section>
+      </div>
+    </section>
+
+    <section class="pg" id="learn" aria-label="Learn" hidden>
+      <div class="pg-title"><h2>How the desk reads</h2><span class="muted">The same rules as the UAP Desk Engine on TradingView</span></div>
+      <section class="card">
+        <div class="mstep" style="border-top:0"><h3>1. Dow theory</h3><p>Industrials (DIA) and transports (IYT) must agree. Both through their closing lows reads DOWN CONFIRMED; one alone is NOT CONFIRMED.</p></div>
+        <div class="mstep"><h3>2. Wyckoff</h3><p>Heavy volume (2.0× the 50-bar average) on a wide bar (1.5× ATR) marks a climax, SC or BC. Springs and upthrusts test the last confirmed swing. Markets without volume (FX, spot gold, cash indices) get Dow structure only.</p></div>
+        <div class="mstep"><h3>3. Macro</h3><p>Three signals: the dollar and the 10-year yield above a rising 50-day average, and the VIX above 20. Two or three on is RISK-OFF. Real yields, the curve, jobs and inflation add context.</p></div>
+        <div class="mstep"><h3>4. Decision</h3><p>A scenario needs a trigger and an invalidation on the symbol's own levels, scored only on closes. "Nothing to do" is a valid answer.</p></div>
+      </section>
+      <section class="card"><div class="ch"><h3>One rulebook for the chart and the desk</h3></div>
+        <div class="scroll"><table>
+          <thead><tr><th>Rule</th><th>TradingView input</th><th>Desk engine</th><th>What you see</th></tr></thead>
+          <tbody>
+            <tr><td class="sym">Swing size</td><td>Swing bars each side = 5</td><td>PIVOT 5</td><td>Support = last swing low, resistance = last swing high</td></tr>
+            <tr><td class="sym">Trend</td><td>Mode: Engine (W/D)</td><td>Weekly primary, daily secondary</td><td>UP, DOWN or MIXED; a close through a live level flips it early</td></tr>
+            <tr><td class="sym">Status</td><td>pri = sec</td><td>Same</td><td>CONSTRUCTIVE / MIXED / WEAK</td></tr>
+            <tr><td class="sym">Support broken</td><td>close &lt; support</td><td>level_state = support_broken</td><td>Distance in ATRs, next support or none (new low)</td></tr>
+            <tr><td class="sym">Breakout</td><td>close &gt; resistance</td><td>level_state = breakout</td><td>Distance in ATRs, next resistance or none (new high)</td></tr>
+            <tr><td class="sym">Reward:risk</td><td>Only inside the range</td><td>Same</td><td>(resistance − close) ÷ (close − support); stop in ATRs</td></tr>
+            <tr><td class="sym">Heavy volume</td><td>2.0× average</td><td>2.0× 50-bar average</td><td>Needed for SC, BC, demand and supply marks</td></tr>
+            <tr><td class="sym">Backdrop</td><td>VIX risk-off above 20; Dollar TVC:DXY</td><td>DXY, 10Y, VIX</td><td>2–3 on = RISK-OFF, 0 of 3 known = RISK-ON, else MIXED</td></tr>
+            <tr><td class="sym">Dow check</td><td>AMEX:DIA vs BATS:IYT</td><td>DIA vs IYT closes</td><td>DOWN / UP CONFIRMED, NOT CONFIRMED or NO SIGNAL</td></tr>
+          </tbody></table></div></section>
+      <section class="card"><div class="ch"><h3>Put the engine on your chart</h3></div>
+        <ol class="how">
+          <li>Open the Pine Editor in TradingView and paste <code>UAP_Desk_Engine.pine</code> from <code>UAP\engine</code>.</li>
+          <li>Keep Mode on Engine (W/D): weekly primary, daily secondary, as the desk uses.</li>
+          <li>Leave the thresholds at their defaults. Set Dollar to <code>TVC:DXY</code>.</li>
+          <li>For alerts, choose "Any alert() function call": it reports support broken, breakout, status, climax, spring or upthrust, and Dow changes on bar close.</li>
+        </ol></section>
+      <details class="card"><summary>Glossary: the terms this desk uses</summary>
+        <dl>
+          <dt>Primary trend</dt><dd>The main tide, lasting months to years. Read from weekly swing highs and lows.</dd>
+          <dt>Secondary trend</dt><dd>A correction against the primary, lasting weeks to months. Read from daily swings.</dd>
+          <dt>Confirmation</dt><dd>Dow theory's rule that the Industrials and Transports must both make the move, on closes.</dd>
+          <dt>PS / SC</dt><dd>Preliminary support and selling climax: the first buying into a decline, then the panic low on wide range and heavy volume.</dd>
+          <dt>AR / ST</dt><dd>Automatic rally after an SC, then a secondary test back toward the low on lighter volume.</dd>
+          <dt>Spring / UT</dt><dd>A false break below (spring) or above (upthrust) a range that quickly reverses.</dd>
+          <dt>Real yield</dt><dd>The 10-year Treasury yield after inflation (TIPS). Rising real yields raise the cost of holding gold.</dd>
+          <dt>2s10s</dt><dd>The 10-year yield minus the 2-year. Below zero (inverted) has often come before recessions.</dd>
+          <dt>COT crowding</dt><dd>Speculators' net position from the CFTC report against its three-year range.</dd>
+          <dt>Basis</dt><dd>A futures price minus its cash market. It reflects financing and dividends (or storage for gold) and shrinks to zero at expiry.</dd>
+          <dt>Roll</dt><dd>Moving from an expiring contract to the next one. The desk rolls on a fixed table, so the test never depends on a judgement call.</dd>
+          <dt>Bank holiday</dt><dd>A day a country's banks and often its exchange close. Pairs in that currency trade thinly, so moves can be erratic.</dd>
+          <dt>R</dt><dd>One unit of planned risk. A planned stop-out is −1R; a gain of twice the risk is +2R.</dd>
+        </dl></details>
+    </section>
+
+    <section class="pg" id="about" aria-label="About UAP" hidden>
+      <section class="card"><div class="about">
+        <img src="../assets/uap-logo.jpg" alt="United Against Poverty logo: a teal arrow rising over mountains at sunset" width="720" height="720">
+        <div>
+          <h2>United Against Poverty</h2>
+          <p style="margin-top:6px">Empowering Lesotho through Quality Education and Financial Literacy.</p>
+          <p class="motto" style="margin-top:12px">LEARN · INVEST · COMPOUND</p>
+          <ul class="contact">
+            <li><span>Name</span><b>Moshate Letlela</b></li>
+            <li><span>Phone</span><a href="tel:+26659043996">+266 5904 3996</a></li>
+            <li><span>Email</span><a href="mailto:moshatewerk266@gmail.com">moshatewerk266@gmail.com</a></li>
+            <li><span>Instagram</span><a href="https://www.instagram.com/moshate_wyckoff/">@moshate_wyckoff</a></li>
+            <li><span>Elsewhere</span><b>@moshate</b></li>
+          </ul>
+        </div>
+      </div>
+      <div class="btnrow"><a class="pill" href="../">Open the public UAP Website</a><a class="pill ghost" href="https://www.tradingview.com/watchlists/29080883/">UAP Watchlist on TradingView</a></div></section>
+      <section class="card"><div class="ch"><h3>Use UAP Terminal as an app</h3></div>
+        <ul class="list">
+          <li><span class="k">Phone</span>Open this page in your phone's browser, then use the browser's Share or menu button and choose Add to Home Screen. It opens full screen with the tabs at the bottom.</li>
+          <li><span class="k">PC</span>Open it in Chrome or Edge and use the browser menu to install the page as an app, or to create a shortcut that opens in its own window. Pin that to your taskbar.</li>
+          <li><span class="k">Updates</span>The London-open and US-open runs refresh it on weekdays; your existing Claude notifications tell you when each read lands.</li>
+        </ul></section>
+      <p class="muted">A learning and review tool for the UAP 2027 time test, 1 January to 31 December 2027. The weeks before it are practice, to make the system and the journal robust. It explains structure; it does not call trades. Not financial advice.</p>
+    </section>
+
+    <section class="pg" id="more" aria-label="More" hidden>
+      <section class="card more">
+        <button type="button" data-go="fut" style="border-top:0"><svg viewBox="0 0 24 24"><path d="M3 18l5-6 4 3 5-7 4 4M3 21h18"/></svg><span>Futures<small>Gold, Dow, S&amp;P and Nasdaq contracts against cash</small></span></button>
+        <button type="button" data-go="lib"><svg viewBox="0 0 24 24"><path d="M5 4h4v16H5zM10 4h4v16h-4zM15.5 5l3.6-.9 3 15.4-3.6.8z"/></svg><span>Library<small>Win Big – Betting Small, rules and reading list</small></span></button>
+        <button type="button" data-go="scen"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/></svg><span>Scenarios and review<small>Logged tests, Dow check, questions</small></span></button>
+        <button type="button" data-go="tools"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M8 15h2M12 15h2M16 11v6"/></svg><span>Tools<small>Level checker and backdrop scorer</small></span></button>
+        <button type="button" data-go="learn"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z M6 11v5c3 2 9 2 12 0v-5"/></svg><span>Learn<small>Method, rulebook, glossary</small></span></button>
+        <button type="button" data-go="about"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span>About UAP<small>Contact details and installing the app</small></span></button>
+      </section>
+    </section>
+  </main>
+</div>
+</div>
+
+<script>
+dash.calc('signals_on', { inputs: ['summary'], title: 'Backdrop signals on',
+  description: 'How many of the three backdrop signals are on: dollar trend up, 10Y trend up, VIX above 20.',
+  fn: (summary) => summary.length ? [summary[0].dollar_up, summary[0].yield10_up, summary[0].vix_above_20].filter(Boolean).length : null });
+</script>
+<script>
+(function () {
+  const root = document.querySelector('.nl');
+  if (root && dash.colors) { root.style.setProperty('--uap-c0', dash.colors[0]); root.style.setProperty('--uap-c1', dash.colors[1] || dash.colors[0]); }
+  const theme = () => { document.querySelectorAll('.nl').forEach((n) => { const p = n.querySelector('.probe'); if (!p) return;
+    const m = getComputedStyle(p).color.match(/\d+(\.\d+)?/g); if (!m) return; const [r, g, b] = m.map(Number);
+    n.classList.toggle('dk', (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255 < 0.45); }); };
+  theme();
+  try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', theme); } catch (e) {}
+  try { new MutationObserver(theme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme', 'class', 'style'] }); } catch (e) {}
+
+  // screens: one open at a time, kept in the link
+  const PAGES = ['home', 'read', 'watch', 'fut', 'cal', 'scen', 'tools', 'lib', 'learn', 'about', 'more'], UNDER_MORE = ['fut', 'scen', 'tools', 'lib', 'learn', 'about', 'more'];
+  const show = (id) => {
+    if (!PAGES.includes(id)) id = 'home';
+    document.querySelectorAll('.nl .pg').forEach((s) => { s.hidden = s.id !== id; });
+    document.querySelectorAll('.nl .side [data-go]').forEach((b) => {
+      const on = b.dataset.go === id || (b.dataset.go === 'more' && UNDER_MORE.includes(id) && !b.closest('.side').querySelector('.full:not([hidden])')?.offsetParent);
+      if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
+    try { dash.setLink(id); } catch (e) {}
+  };
+  document.querySelectorAll('.nl [data-go]').forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); show(b.dataset.go);
+    const t = document.querySelector('.nl .screen'); if (t && t.scrollIntoView) t.scrollIntoView({ block: 'start' }); }));
+  show((location.hash || '').replace('#', ''));
+
+  const one = (id) => { const d = dash.data(id); return d.status === 'ok' && d.data.length ? d.data[0] : null; };
+  const fmtDate = d3.utcFormat('%a %d %b %Y'), parse = d3.utcParse('%Y-%m-%d');
+  const fmt = (x) => x == null || x === '' ? '—' : Math.abs(x) >= 10 ? d3.format(',.2f')(x) : d3.format(',.4~f')(x);
+  const dir = (v) => v == null || v === 0 ? 'flat' : v > 0 ? 'up' : 'down';
+  const isYield = (s) => /^US\d\dY$/.test(s);
+  let group = '', scorerTouched = false, levelTouched = false;
+
+  const text = (name, src, field, map) => dash.draw(name, (el) => { const r = one(src); el.textContent = r && r[field] != null ? (map ? map(r[field], r) : r[field]) : '—'; });
+  text('asof', 'summary', 'asof', (v) => fmtDate(parse(v)));
+  text('prepared', 'summary', 'prepared');
+  text('headline', 'summary', 'headline');
+  text('bstate', 'summary', 'backdrop');
+  text('sigusd', 'summary', 'dollar_up', (v) => v ? 'Yes' : 'No');
+  text('sigy10', 'summary', 'yield10_up', (v) => v ? 'Yes' : 'No');
+  text('sigvix', 'summary', 'vix', (v) => d3.format('.2f')(v));
+  text('sigdow', 'summary', 'dow');
+  // the 2027 time test: practice before 1 Jan 2027, then session N of 251, from the desk's own stamp
+  const TEST_START = Date.UTC(2027, 0, 1), TEST_END = Date.UTC(2027, 11, 31);
+  const sastToday = () => { try { return new Date(new Date().toLocaleString('en-US', { timeZone: 'Africa/Johannesburg' })); } catch (e) { return new Date(); } };
+  dash.draw('testbadge', (el) => {
+    const r = one('summary'), ph = r && r.test_phase;
+    const t = sastToday(), today = Date.UTC(t.getFullYear(), t.getMonth(), t.getDate());
+    el.classList.remove('live');
+    if (ph === 'live' && r.test_session) { el.textContent = `2027 test · session ${r.test_session} of ${r.test_sessions || 251}`; el.classList.add('live'); }
+    else if (ph === 'ended' || today > TEST_END) el.textContent = '2027 test complete';
+    else if (today < TEST_START) { const n = Math.round((TEST_START - today) / 864e5); el.textContent = `Practice · ${n} day${n === 1 ? '' : 's'} to the 2027 test`; }
+    else el.textContent = 'UAP 2027 time test';
+  });
+  dash.draw('holiday', (el) => {
+    const r = one('summary'); el.replaceChildren();
+    const msg = !r ? '' : r.us_holiday ? `US markets are closed today for ${r.us_holiday}. This read is built on the last completed close.`
+      : r.us_early_close ? r.us_early_close + '. The close comes early today.' : '';
+    el.hidden = !msg; if (!msg) return;
+    const b = document.createElement('b'); b.textContent = 'Holiday'; const t = document.createElement('span'); t.textContent = msg; el.append(b, t);
+  });
+  [['t_lesson', 'lesson'], ['t_setup', 'top_setup'], ['t_risk', 'biggest_risk']].forEach(([n, f]) =>
+    dash.draw(n, (el) => { const r = one('summary'); el.textContent = r && r[f] ? r[f] : '—'; }));
+  dash.draw('tricard', (el) => { const r = one('summary'); el.hidden = !(r && (r.lesson || r.top_setup || r.biggest_risk)); });
+  dash.draw('bon', (el) => { const c = dash.data('signals_on'); el.textContent = c.status === 'ok' && c.data != null ? c.data : '—'; });
+  dash.onData(() => {
+    const r = one('summary');
+    document.querySelectorAll('.nl .big').forEach((b) => { b.style.color = !r ? '' : r.backdrop === 'RISK-OFF' ? 'var(--dn)' : r.backdrop === 'RISK-ON' ? 'var(--up)' : 'var(--sun)'; });
+    if (r) [['sigusd', r.dollar_up], ['sigy10', r.yield10_up], ['sigvix', r.vix_above_20]].forEach(([n, on]) =>
+      document.querySelectorAll(`[data-draw="${n}"]`).forEach((b) => b.classList.toggle('on', !!on)));
+  });
+
+  // key markets
+  const row = (sym) => { const d = dash.data('watchlist'); return d.status === 'ok' ? d.data.find((r) => r.symbol === sym) : null; };
+  const spark = (el, sym, w, h) => {
+    const p = dash.data('prices'); el.replaceChildren();
+    const pts = p.status === 'ok' ? p.data.filter((x) => x.symbol === sym).map((x) => [parse(x.date), +x.close]) : [];
+    if (pts.length < 2) return false;
+    const W = w || Math.max(80, el.clientWidth || 120), H = h || 34;
+    const x = d3.scaleUtc(d3.extent(pts, (q) => q[0]), [1, W - 2]), y = d3.scaleLinear(d3.extent(pts, (q) => q[1]), [H - 3, 3]);
+    const col = pts[pts.length - 1][1] >= pts[0][1] ? 'var(--up)' : 'var(--dn)';
+    const svg = d3.select(el).append('svg').attr('class', 'spk').attr('viewBox', `0 0 ${W} ${H}`).attr('preserveAspectRatio', 'none').attr('role', 'img')
+      .attr('aria-label', `${sym}: last ${pts.length} daily closes`);
+    svg.append('path').attr('d', d3.area((q) => x(q[0]), H, (q) => y(q[1]))(pts)).style('fill', col).attr('opacity', 0.1);
+    svg.append('path').attr('d', d3.line((q) => x(q[0]), (q) => y(q[1]))(pts)).attr('fill', 'none').style('stroke', col).attr('stroke-width', 1.5).attr('vector-effect', 'non-scaling-stroke');
+    return true;
+  };
+  dash.draw('kpx', (el) => { const r = row(el.dataset.sym); el.textContent = r && r.close != null ? fmt(r.close) + (isYield(r.symbol) ? '%' : '') : '—'; });
+  dash.draw('kch', (el) => { const r = row(el.dataset.sym); el.replaceChildren();
+    const c = document.createElement('span'); const v = r ? r.chg_pct : null; c.className = 'chip ' + dir(v);
+    c.textContent = v == null ? (r && /live spot|quote/i.test(String(r.source)) ? 'Live quote' : '—') : (v > 0 ? '▲ +' : v < 0 ? '▼ ' : '') + d3.format('.2f')(v) + '%';
+    if (v != null) { c.dataset.source = 'watchlist'; c.dataset.field = 'chg_pct'; c.dataset.where = 'symbol=' + encodeURIComponent(r.symbol); }
+    el.append(c); });
+  dash.draw('ksp', (el) => { if (!spark(el, el.dataset.sym)) el.textContent = ''; });
+
+  // reference futures against their cash markets
+  const futRows = () => { const d = dash.data('watchlist'); return d.status === 'ok' ? d.data.filter((r) => r.group === 'Reference futures').sort((a, b) => a.order - b.order) : []; };
+  const sgn = (v, f) => v == null ? '—' : (v > 0 ? '+' : '') + f(v);
+  const stName = (s) => ['CONSTRUCTIVE', 'MIXED', 'WEAK'].includes(s) ? s.charAt(0) + s.slice(1).toLowerCase() : s === 'N/A' ? 'N/A' : s ? s : 'Quote';
+  const badge = (s) => { const b = document.createElement('span'); const k = ['CONSTRUCTIVE', 'MIXED', 'WEAK'].includes(s) ? s : s === 'N/A' ? 'NA' : 'Q';
+    b.className = 'badge b-' + k; b.textContent = stName(s); return b; };
+  const dayFmt = (d) => { const t = parse(d); return t ? d3.utcFormat('%a %d %b %Y')(t) : d; };
+  dash.draw('futmini', (tb) => {
+    const d = dash.data('watchlist'); tb.replaceChildren();
+    if (d.status !== 'ok') { if (d.status === 'error') { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 4; td.className = 'failed'; td.textContent = 'The futures failed to load.'; } return; }
+    const rows = futRows();
+    if (!rows.length) { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 4; td.className = 'muted'; td.textContent = 'No reference futures in this read yet.'; return; }
+    rows.forEach((r) => { const cash = row(r.cash) || {}; const tr = tb.insertRow(); tr.dataset.key = encodeURIComponent(r.symbol);
+      const s = tr.insertCell(); s.className = 'sym'; s.append(document.createTextNode(r.symbol)); const n = document.createElement('small'); n.textContent = (r.name || '') + ' · vs ' + (r.cash || ''); s.append(n);
+      const c = tr.insertCell(); c.className = 'r'; c.textContent = r.close == null ? '—' : fmt(r.close);
+      const b = tr.insertCell(); b.className = 'r'; b.textContent = sgn(r.basis, (v) => d3.format(',.2f')(v));
+      if (r.basis_pct != null) { const m = document.createElement('div'); m.className = 'muted'; m.textContent = sgn(r.basis_pct, (v) => d3.format('.2f')(v)) + '%'; b.append(m); }
+      const st = tr.insertCell(); st.append(badge(r.status)); const m2 = document.createElement('div'); m2.className = 'muted';
+      m2.textContent = 'cash ' + stName(cash.status).toLowerCase(); if (r.status && cash.status && r.status !== cash.status) m2.classList.add('warn'); st.append(m2); });
+  });
+  const pairChart = (el, a, b) => {
+    const p = dash.data('prices'); el.replaceChildren();
+    const ser = (sym) => p.status === 'ok' ? p.data.filter((x) => x.symbol === sym).map((x) => [parse(x.date), +x.close]) : [];
+    const A = ser(a), B = ser(b);
+    if (A.length < 2 && B.length < 2) { el.textContent = 'No price history for this pair yet.'; el.className = 'pc muted'; return; }
+    const all = A.concat(B), W = Math.max(240, el.clientWidth || 300), H = 130, m = { t: 6, r: 6, b: 18, l: 6 };
+    const x = d3.scaleUtc(d3.extent(all, (q) => q[0]), [m.l, W - m.r]), y = d3.scaleLinear(d3.extent(all, (q) => q[1]), [H - m.b, m.t]).nice();
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `${a} and ${b}: daily closes`);
+    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(W / 120))).tickFormat(d3.utcFormat('%d %b')).tickSizeOuter(0))
+      .call((g) => g.select('.domain').style('stroke', 'var(--cds-chart-axis)')).call((g) => g.selectAll('line').remove()).call((g) => g.selectAll('text').style('fill', 'var(--cds-text-secondary)').style('font-size', '10.5px'));
+    [[A, 0, 2], [B, 1, 1.4]].forEach(([S, i, w]) => { if (S.length > 1) svg.append('path').attr('d', d3.line((q) => x(q[0]), (q) => y(q[1]))(S)).attr('fill', 'none')
+      .style('stroke', dash.colors[i] || dash.colors[0]).attr('stroke-width', w).attr('stroke-dasharray', i ? '4 2' : null); });
+  };
+  dash.draw('pairs', (box) => {
+    const d = dash.data('watchlist'); box.replaceChildren();
+    if (d.status !== 'ok') { if (d.status === 'error') { const p = document.createElement('p'); p.className = 'failed'; p.textContent = 'The futures failed to load.'; box.append(p); } return; }
+    const rows = futRows();
+    if (!rows.length) { const p = document.createElement('p'); p.className = 'muted'; p.textContent = 'No reference futures in this read yet. They arrive with the next desk run.'; box.append(p); return; }
+    rows.forEach((f) => {
+      const c = row(f.cash) || { symbol: f.cash };
+      const card = document.createElement('section'); card.className = 'card pair';
+      const h = document.createElement('div'); h.className = 'ch'; const h3 = document.createElement('h3'); h3.textContent = (c.name || f.cash) + ' and ' + (f.name || f.symbol);
+      const sp = document.createElement('span'); sp.className = 'muted'; sp.textContent = f.live ? 'Live' : f.asof ? 'Close ' + f.asof : ''; h.append(h3, sp); card.append(h);
+      const wrap = document.createElement('div'); wrap.className = 'scroll'; const t = document.createElement('table'); t.dataset.source = 'watchlist'; t.dataset.rowKey = 'symbol';
+      const th = t.createTHead().insertRow(); [['Market', ''], ['Last', 'r'], ['Chg %', 'r'], ['Status', '']].forEach(([k, cl]) => { const e = document.createElement('th'); e.textContent = k; if (cl) e.className = cl; th.append(e); });
+      const tb = t.createTBody();
+      [[c, 0], [f, 1]].forEach(([r, i]) => { const tr = tb.insertRow(); tr.dataset.key = encodeURIComponent(r.symbol || '');
+        const s = tr.insertCell(); s.className = 'sym'; const dot = document.createElement('i'); dot.style.cssText = `display:inline-block;width:12px;height:3px;margin-right:6px;vertical-align:middle;background:${dash.colors[i] || dash.colors[0]}`;
+        s.append(dot, document.createTextNode(r.symbol || '—'));
+        const v = tr.insertCell(); v.className = 'r'; v.textContent = r.close == null ? '—' : fmt(r.close);
+        const ch = tr.insertCell(); ch.className = 'r ' + dir(r.chg_pct); ch.textContent = r.chg_pct == null ? '—' : d3.format('+.2f')(r.chg_pct) + '%';
+        const st = tr.insertCell(); st.append(badge(r.status)); });
+      wrap.append(t); card.append(wrap);
+      const pc = document.createElement('div'); pc.className = 'pc'; card.append(pc);
+      const facts = document.createElement('div'); facts.className = 'facts';
+      const fact = (val, lab) => { const dv = document.createElement('div'); const b = document.createElement('b'); b.textContent = val; const l = document.createElement('span'); l.textContent = lab; dv.append(b, l); facts.append(dv); };
+      fact(f.basis == null ? '—' : sgn(f.basis, (v) => d3.format(',.2f')(v)) + (f.basis_pct == null ? '' : ` (${sgn(f.basis_pct, (v) => d3.format('.2f')(v))}%)`), 'Basis vs cash');
+      fact(f.expires ? dayFmt(f.expires).replace(/^\w+ /, '') : '—', f.days_to_expiry != null ? `Expires in ${f.days_to_expiry} days` : 'Expiry');
+      fact(f.next || '—', f.roll_from ? `Desk rolls ${dayFmt(f.roll_from).replace(/^\w+ /, '')}` : 'Next contract');
+      card.append(facts);
+      const rd = document.createElement('p'); rd.className = 'rd';
+      if (f.disagree) { const w = document.createElement('span'); w.className = 'warn'; w.textContent = 'Futures and cash disagree. '; rd.append(w); }
+      rd.append(document.createTextNode(f.read || f.basis_note || ''));
+      if (f.basis_note && f.read) { const n = document.createElement('span'); n.className = 'muted'; n.style.display = 'block'; n.style.marginTop = '4px'; n.textContent = 'Basis: ' + f.basis_note; rd.append(n); }
+      card.append(rd); box.append(card);
+      pairChart(pc, c.symbol, f.symbol);
+    });
+  });
+
+  // library: one chapter lesson from Win Big – Betting Small each day
+  const LESSONS = [
+    ['Aim small, miss small, win big', 'Start with a small stake. Add only when the market proves you right. Keep losses small, and let winners compound.', 'Before you begin'],
+    ['', 'Ask three questions before every trade: where is the trend, who is in control, and how much can I afford to be wrong?', 'Why these three mentors'],
+    ['', 'Trust a trend only when two independent witnesses agree. Dow is slow on purpose, and that keeps you out of false starts.', 'Charles Dow: the forefather'],
+    ['', 'Volume tells you who did it. On every big move, ask whether the Composite Man or the crowd was behind it.', 'Richard Wyckoff: the tape reader'],
+    ['', 'Dow gives the direction, Wyckoff gives the moment, and Buffett gives the discipline. Without the third, the first two are just opinions.', 'Warren Buffett: the owner'],
+    ['', 'The backdrop does not tell you what to buy. It tells you how much proof to demand before you buy anything.', 'Chapter 1 · The backdrop'],
+    ['', 'Dow theory is slow on purpose. It will never catch the exact bottom. In return it gives you a trend you can trust, and a reason to ignore the noise.', 'Chapter 2 · Dow theory'],
+    ['', 'Price tells you what happened; volume tells you who did it.', 'Chapter 3 · Wyckoff'],
+    ['', 'A trader acts because the market moved. An owner acts because the price, the structure and the risk finally line up.', 'Chapter 4 · Buffett'],
+    ['', 'The decision is a filter, not a forecast. Its job is to say no to almost everything, so that the rare yes is worth your money.', 'Chapter 5 · The decision'],
+    ['', 'You cannot control the outcome of any one trade. You can control the size of your mistakes.', 'Chapter 6 · Execution and review'],
+    ['', 'The newsletter is short because the work behind it is long. Four lines, six steps, one decision, and most days the decision is to wait.', 'Chapter 7 · A day at the desk'],
+    ['', 'Temperament matters more than intelligence.', 'Chapter 8 · 21st-century voices'],
+    ['', '"Nothing to do" is a position. Score yourself in R, and grade the process before the profit.', 'The desk\'s rules on one page']];
+  dash.draw('booklesson', (el) => {
+    const t = sastToday(), n = Math.floor(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) / 864e5);
+    const [, text, ch] = LESSONS[((n % LESSONS.length) + LESSONS.length) % LESSONS.length];
+    el.replaceChildren(document.createTextNode(text)); const c = document.createElement('cite'); c.textContent = 'Win Big – Betting Small · ' + ch; el.append(c);
+  });
+  // US holidays table: mark the next one, fade the past
+  dash.draw('hols', (tb) => {
+    const t = sastToday(), today = d3.utcFormat('%Y-%m-%d')(new Date(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())));
+    let marked = false;
+    tb.querySelectorAll('tr').forEach((tr) => { const d = tr.dataset.d; tr.style.opacity = d < today ? '.5' : '';
+      tr.querySelectorAll('td').forEach((td) => td.classList.remove('now'));
+      if (!marked && d >= today) { tr.querySelectorAll('td').forEach((td) => td.classList.add('now')); marked = true; } });
+  });
+
+  // the four lenses (home verdicts + the read screen)
+  const step = (n) => { const d = dash.data('steps'); return d.status === 'ok' ? d.data.find((r) => +r.step === n) : null; };
+  [1, 2, 3, 4].forEach((n) => {
+    dash.draw('v' + n, (el) => { const r = step(n); el.textContent = r ? r.verdict : '—'; });
+    [['verdict', 'verdict'], ['happened', 'what_happened'], ['means', 'what_it_means'], ['lesson', 'lesson'], ['watch', 'watch']].forEach(([k, f]) =>
+      dash.draw(k + n, (el) => { const r = step(n); el.textContent = r ? r[f] : (dash.data('steps').status === 'error' ? 'This part failed to load.' : '—'); }));
+  });
+  const ids = { 1: 'step-dow', 2: 'step-wyckoff', 3: 'step-macro', 4: 'step-decision' };
+  dash.onData(() => {
+    const d = dash.data('steps'); if (d.status !== 'ok') return;
+    d.data.forEach((r) => { document.querySelectorAll('#' + ids[+r.step]).forEach((el) => {
+      el.classList.remove('tone-ok', 'tone-warn', 'tone-bad'); if (['ok', 'warn', 'bad'].includes(r.tone)) el.classList.add('tone-' + r.tone); }); });
+  });
+
+  // watchlist with group tabs
+  document.querySelectorAll('#watch .tabs button').forEach((b) => b.addEventListener('click', () => {
+    group = b.dataset.g || '';
+    document.querySelectorAll('#watch .tabs button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    dash.draw('watchlist');
+  }));
+  dash.draw('watchlist', (tb) => {
+    const d = dash.data('watchlist'); tb.replaceChildren();
+    if (d.status !== 'ok') { if (d.status === 'error') { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 8; td.className = 'failed'; td.textContent = 'The watchlist failed to load.'; } return; }
+    const tdat = dash.data('thesis'); const thesis = {}; if (tdat.status === 'ok') tdat.data.forEach((x) => { thesis[x.symbol] = x.thesis; });
+    let grp = null;
+    d.data.slice().sort((a, b) => a.order - b.order).filter((r) => !group || r.group === group).forEach((r) => {
+      if (r.group !== grp) { grp = r.group; const g = tb.insertRow(); g.className = 'grp'; const c = g.insertCell(); c.colSpan = 8; c.textContent = grp; }
+      const tr = tb.insertRow(); tr.dataset.key = encodeURIComponent(r.symbol);
+      const s = tr.insertCell(); s.className = 'sym'; s.append(document.createTextNode(r.symbol));
+      const nm = document.createElement('small'); nm.textContent = r.name || ''; s.append(nm);
+      if (r.level_state === 'support_broken' || r.level_state === 'breakout') { const l = document.createElement('span'); l.className = 'lvl' + (r.level_state === 'support_broken' ? ' down' : '');
+        l.textContent = r.level_state === 'support_broken' ? '▼ Support broken' : '▲ Breakout'; s.append(l); }
+      const sp = tr.insertCell(); sp.className = 'spark hide-sm'; if (!spark(sp, r.symbol, 92, 30)) { sp.textContent = '—'; sp.classList.add('muted'); }
+      const c = tr.insertCell(); c.className = 'r'; c.textContent = r.close == null ? '—' : fmt(r.close) + (isYield(r.symbol) ? '%' : '');
+      const ch = tr.insertCell(); ch.className = 'r ' + dir(r.chg_pct); ch.textContent = r.chg_pct == null ? '—' : d3.format('+.2f')(r.chg_pct) + '%';
+      [r.primary, r.secondary].forEach((t, i) => { const td = tr.insertCell(); td.className = 'hide-sm'; if (!t) { td.textContent = '—'; td.classList.add('muted'); return; }
+        const b = document.createElement('span'); b.className = 'trend ' + t; b.textContent = t === 'UP' ? 'Up' : t === 'DOWN' ? 'Down' : t === 'MIXED' ? 'Mixed' : t; td.append(b);
+        if (i === 0 && String(r.basis).startsWith('approx')) { const a = document.createElement('div'); a.className = 'muted'; a.textContent = 'approx'; td.append(a); } });
+      const st = tr.insertCell(); const bd = document.createElement('span');
+      const known = ['CONSTRUCTIVE', 'MIXED', 'WEAK'].includes(r.status);
+      bd.className = 'badge b-' + (known ? r.status : r.status === 'N/A' ? 'NA' : 'Q');
+      bd.textContent = known ? r.status.charAt(0) + r.status.slice(1).toLowerCase() : r.status === 'N/A' ? 'N/A' : 'Quote'; st.append(bd);
+      const rd = tr.insertCell(); rd.className = 'read'; rd.textContent = r.read || '—';
+      const src = [r.source, r.asof].filter(Boolean).join(' · ');
+      if (src) { const sdiv = document.createElement('div'); sdiv.className = 'muted'; sdiv.textContent = src; rd.append(sdiv); }
+      const th = thesis[r.symbol] || thesis[String(r.symbol).replace(/[FGHJKMNQUVXZ]\d{4}$/, '')];
+      if (th) { tr.classList.add('has-th'); rd.rowSpan = 2; const tt = tb.insertRow(); tt.className = 'thesis'; const td = tt.insertCell(); td.colSpan = 7;
+        td.dataset.source = 'thesis'; td.dataset.field = 'thesis'; td.dataset.where = 'symbol=' + encodeURIComponent(r.symbol);
+        const k = document.createElement('span'); k.className = 'k'; k.textContent = 'Thesis'; const x = document.createElement('span'); x.textContent = th; td.append(k, x);
+        if (r.read) { const rs = document.createElement('div'); rs.className = 'rd-sm'; const k2 = document.createElement('span'); k2.className = 'k'; k2.textContent = 'Read'; const x2 = document.createElement('span'); x2.textContent = r.read; rs.append(k2, x2); td.append(rs); } }
+    });
+  });
+
+  // calendar
+  const calTime = (u) => { try { return new Date(u).toLocaleString('en-GB', { weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Africa/Johannesburg' }).replace(',', ''); } catch (e) { return u; } };
+  const isHol = (e) => e.impact === 'Holiday';
+  const holPast = (e) => e.status === 'past';
+  const calItems = (ol, list) => { list.forEach((e) => { const li = document.createElement('li'); const hol = isHol(e);
+    li.className = [(hol ? holPast(e) : Date.parse(e.utc) < Date.now()) ? 'past' : '', hol ? 'hol' : ''].filter(Boolean).join(' ');
+    const t = document.createElement('span'); t.className = 't num';
+    t.textContent = hol ? (() => { const d = parse(String(e.time).slice(0, 10)); return d ? d3.utcFormat('%a %d %b')(d) : e.time; })() : calTime(e.utc);
+    const n = document.createElement('span'); n.className = 'e'; n.textContent = e.ccy + ' · ' + e.event;
+    const f = document.createElement('span'); f.className = 'f'; f.textContent = hol ? 'All day · bank holiday, thin trading in ' + e.ccy + ' pairs'
+      : [e.forecast && 'Forecast ' + e.forecast, e.previous && 'Previous ' + e.previous].filter(Boolean).join(' · ');
+    li.append(t, n, f); ol.append(li); }); };
+  const calDraw = (ol, max, pastN) => {
+    const d = dash.data('calendar'); ol.replaceChildren();
+    if (d.status !== 'ok') { if (d.status === 'error') { const li = document.createElement('li'); li.className = 'failed'; li.textContent = 'The calendar failed to load.'; ol.append(li); } return; }
+    const now = Date.now(), ev = d.data.filter((e) => e.impact === 'High' || isHol(e));
+    const gone = (e) => isHol(e) ? holPast(e) : Date.parse(e.utc) < now;
+    const list = [...ev.filter(gone).slice(-pastN), ...ev.filter((e) => !gone(e))].slice(0, max);
+    if (!list.length) { const li = document.createElement('li'); li.textContent = 'No high-impact events or holidays left this week.'; ol.append(li); return; }
+    calItems(ol, list);
+  };
+  dash.draw('calendar', (ol) => calDraw(ol, 40, 40));
+  dash.draw('calnext', (ol) => calDraw(ol, 5, 0));
+
+  dash.draw('macro', (tb) => {
+    const d = dash.data('macro'); tb.replaceChildren();
+    if (d.status !== 'ok') { if (d.status === 'error') { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 3; td.className = 'failed'; td.textContent = 'The macro context failed to load.'; } return; }
+    d.data.forEach((r) => { const tr = tb.insertRow(); tr.dataset.key = encodeURIComponent(r.key);
+      const a = tr.insertCell(); a.textContent = r.label + (r.unit ? ` (${r.unit === 'k' ? 'thousands' : r.unit})` : '');
+      if (r.change != null) { const m = document.createElement('div'); m.className = 'muted'; m.textContent = (r.change > 0 ? '+' : '') + r.change + ' ' + r.change_unit; a.append(m); }
+      const v = tr.insertCell(); v.className = 'r'; v.textContent = typeof r.value === 'number' && r.unit === '%' ? r.value.toFixed(r.key === 'breakeven' || r.key === 'real10' ? 2 : 1) : r.value;
+      const dt = tr.insertCell(); dt.className = 'muted'; dt.textContent = r.date; });
+  });
+
+  dash.draw('levels', (tb) => {
+    const d = dash.data('levels'); tb.replaceChildren();
+    if (d.status !== 'ok') { if (d.status === 'error') { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 3; td.className = 'failed'; td.textContent = 'The levels failed to load.'; } return; }
+    d.data.forEach((r) => { const tr = tb.insertRow(); tr.dataset.key = encodeURIComponent(r.symbol) + ',' + encodeURIComponent(r.level);
+      const s = tr.insertCell(); s.className = 'sym'; s.textContent = r.symbol; const st = document.createElement('small'); st.textContent = r.step || ''; s.append(st);
+      const l = tr.insertCell(); l.className = 'r'; l.textContent = r.level;
+      const m = tr.insertCell(); m.textContent = r.meaning; });
+  });
+
+  dash.draw('news', (ul) => {
+    const d = dash.data('news'); ul.replaceChildren();
+    if (d.status !== 'ok') { const li = document.createElement('li'); li.className = d.status === 'error' ? 'failed' : 'muted'; li.textContent = d.status === 'error' ? 'The news failed to load.' : '—'; ul.append(li); return; }
+    d.data.forEach((r, i) => { const li = document.createElement('li'); li.dataset.row = String(i);
+      const k = document.createElement('span'); k.className = 'k'; k.textContent = [r.when, r.source].filter((x) => x && x !== '—').join(' · ');
+      const h = document.createElement('span'); h.className = 'h'; h.textContent = r.headline;
+      const m = document.createElement('span'); m.className = 'm'; m.textContent = r.moves;
+      li.append(k, h, m); ul.append(li); });
+  });
+
+  dash.draw('review', (ul) => {
+    const d = dash.data('review'); ul.replaceChildren();
+    if (d.status !== 'ok') { if (d.status === 'error') { const li = document.createElement('li'); li.className = 'failed'; li.textContent = 'The review failed to load.'; ul.append(li); } return; }
+    d.data.forEach((r) => { const li = document.createElement('li'); const k = document.createElement('span'); k.className = 'k'; k.textContent = r.kind;
+      const t = document.createElement('span'); t.textContent = r.text; li.append(k, t); ul.append(li); });
+  });
+
+  dash.draw('scenarios', (tb) => {
+    const d = dash.data('scenarios'); tb.replaceChildren();
+    if (d.status !== 'ok') { if (d.status === 'error') { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 7; td.className = 'failed'; td.textContent = 'The scenario log failed to load.'; } return; }
+    d.data.slice().sort((a, b) => String(b.since).localeCompare(String(a.since))).forEach((r) => { const tr = tb.insertRow(); tr.dataset.key = encodeURIComponent(r.id); tr.title = r.label || '';
+      [r.symbol, r.direction, r.trigger, r.status, r.r === '' || r.r == null ? '—' : (+r.r > 0 ? '+' : '') + r.r, r.since, r.phase === 'test' ? '2027 test' : r.phase === 'practice' ? 'Practice' : (String(r.id) >= '2027' ? '2027 test' : 'Practice')].forEach((v, i) => { const td = tr.insertCell();
+        if (i === 3) { const s = document.createElement('span'); s.className = 'badge b-' + String(v).replace(/[^a-z]/gi, ''); s.textContent = v; td.append(s); }
+        else td.textContent = v; if (i === 0) td.className = 'sym'; if (i === 4) td.className = 'r ' + (v === '—' ? 'flat' : dir(+v)); }); });
+  });
+
+  dash.draw('dow', {
+    mount(el) { const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true; el.append(tip); return { tip }; },
+    update(el, made) {
+      d3.select(el).selectAll('svg').remove();
+      const d = dash.data('dow');
+      if (d.status !== 'ok' || !d.data.length) return;
+      const rows = d.data.map((r) => ({ t: parse(r.date), a: +r.dia_idx, b: +r.iyt_idx, da: +r.dia, db: +r.iyt }));
+      const ra = +d.data[0].dia_ref_idx, rb = +d.data[0].iyt_ref_idx;
+      const W = Math.max(260, el.clientWidth), H = 240, m = { t: 10, r: 12, b: 24, l: 34 };
+      const x = d3.scaleUtc(d3.extent(rows, (r) => r.t), [m.l, W - m.r]);
+      const lo = d3.min(rows, (r) => Math.min(r.a, r.b, ra, rb)), hi = d3.max(rows, (r) => Math.max(r.a, r.b));
+      const y = d3.scaleLinear([lo - 1, hi + 1], [H - m.b, m.t]).nice();
+      const svg = d3.select(el).insert('svg', ':first-child').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+        .attr('aria-label', 'Industrials (DIA) and Transports (IYT) closes rebased to 100, with their 30 September closing lows');
+      svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(W / 110))).tickFormat(d3.utcFormat('%d %b')).tickSizeOuter(0))
+        .call((g) => g.select('.domain').style('stroke', 'var(--cds-chart-axis)')).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-axis)'));
+      svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)))
+        .call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
+      [[ra, 0], [rb, 1]].forEach(([v, i]) => svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(v)).attr('y2', y(v))
+        .style('stroke', dash.colors[i] || dash.colors[0]).attr('stroke-dasharray', '3 3').attr('stroke-width', 1));
+      [['a', 0], ['b', 1]].forEach(([k, i]) => svg.append('path').attr('d', d3.line((r) => x(r.t), (r) => y(r[k]))(rows)).attr('fill', 'none')
+        .style('stroke', dash.colors[i] || dash.colors[0]).attr('stroke-width', 1.8));
+      const last = rows[rows.length - 1];
+      [['a', 0], ['b', 1]].forEach(([k, i]) => svg.append('circle').attr('cx', x(last.t)).attr('cy', y(last[k])).attr('r', 3).style('fill', dash.colors[i] || dash.colors[0]));
+      const guide = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('opacity', 0);
+      const bis = d3.bisector((r) => r.t).center, tip = made.tip;
+      svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+        .on('pointermove', (ev) => { const [px] = d3.pointer(ev); const r = rows[bis(rows, x.invert(px))]; const sx = x(r.t) * el.clientWidth / W;
+          guide.attr('x1', x(r.t)).attr('x2', x(r.t)).attr('opacity', 1); tip.hidden = false;
+          tip.textContent = `${d3.utcFormat('%d %b %Y')(r.t)} · DIA ${d3.format('.2f')(r.da)} · IYT ${d3.format('.2f')(r.db)}`;
+          tip.style.left = Math.min(Math.max(0, sx - 90), el.clientWidth - 220) + 'px'; tip.style.top = '4px'; })
+        .on('pointerleave', () => { guide.attr('opacity', 0); tip.hidden = true; });
+    }
+  });
+
+  // tools: level checker (same logic as UAP_Desk_Engine.pine) and backdrop scorer
+  // the level checker loads any symbol's engine numbers from today's desk (close, ATR, support, resistance, prior swings)
+  const IDS = ['c', 'atr', 's', 'r', 's2', 'r2'];
+  const inp = (id) => document.getElementById(id);
+  const usable = () => { const d = dash.data('watchlist'); return d.status === 'ok' ? d.data.filter((r) => r.close != null && r.support != null && r.resistance != null).sort((a, b) => a.order - b.order) : []; };
+  const loadSym = (sym) => { const r = usable().find((x) => x.symbol === sym); if (!r) return;
+    [r.close, r.atr14 == null ? null : Math.abs(r.atr14) >= 100 ? +r.atr14.toFixed(2) : +r.atr14.toPrecision(5), r.support, r.resistance, r.next_support, r.next_resistance]
+      .forEach((v, i) => { const e = inp(IDS[i]); if (e) e.value = v == null ? '' : v; });
+    dash.draw('lvlout'); };
+  dash.draw('lsym', (sel) => {
+    const rows = usable(), keep = sel.value; sel.replaceChildren();
+    const o0 = document.createElement('option'); o0.value = ''; o0.textContent = rows.length ? 'Choose a symbol' : 'No levels in this read'; sel.append(o0);
+    rows.forEach((r) => { const o = document.createElement('option'); o.value = r.symbol; o.textContent = `${r.symbol} · ${r.name || ''}`; sel.append(o); });
+    if (keep && rows.some((r) => r.symbol === keep)) sel.value = keep;
+    else if (!levelTouched && rows.some((r) => r.symbol === 'US30')) { sel.value = 'US30'; loadSym('US30'); }
+  });
+  const lsel = inp('lsym'); if (lsel) lsel.addEventListener('change', () => { levelTouched = true; loadSym(lsel.value); });
+  IDS.forEach((id) => { const e = inp(id); if (e) e.addEventListener('input', () => { levelTouched = true; dash.draw('lvlout'); }); });
+  const f2 = (x, d) => x == null || !isFinite(x) ? '—' : x.toFixed(d);
+  const kv = (el, pairs) => { el.replaceChildren(); pairs.forEach(([k, v, cls]) => { const a = document.createElement('span'); a.className = 'k'; a.textContent = k;
+    const b = document.createElement('span'); b.className = cls || 'w'; b.textContent = v; el.append(a, b); }); };
+  dash.draw('lvlout', (el) => {
+    const v = Object.fromEntries(IDS.map((i) => { const e = inp(i); return [i, !e || e.value === '' ? NaN : +e.value]; }));
+    const { c, atr, s, r, s2, r2 } = v;
+    if (isNaN(c)) { kv(el, [['Levels', 'Load a symbol or enter a close', 'k']]); return; }
+    const supB = !isNaN(s) && c < s, resB = !isNaN(r) && c > r;
+    const nextS = supB ? (s2 < c ? s2 : NaN) : s, nextR = resB ? (r2 > c ? r2 : NaN) : r;
+    const brk = atr > 0 ? (supB ? (s - c) / atr : resB ? (c - r) / atr : NaN) : NaN;
+    const rr = !supB && !resB && !isNaN(s) && !isNaN(r) ? (r - c) / (c - s) : NaN;
+    const stop = !supB && !isNaN(s) && atr > 0 ? (c - s) / atr : NaN;
+    let lvl, cls, risk;
+    if (supB) { lvl = `SUPPORT BROKEN ${fmt(s)} (${f2(brk, 1)} ATR below) · next S ${isNaN(nextS) ? 'none (new low)' : fmt(nextS)}`; cls = 'r'; risk = `n/a: support broken, reclaim ${fmt(s)}`; }
+    else if (resB) { lvl = `BREAKOUT over ${fmt(r)} (+${f2(brk, 1)} ATR) · next R ${isNaN(nextR) ? 'none (new high)' : fmt(nextR)}`; cls = 'g'; risk = `n/a: above resistance · stop ${f2(stop, 2)} ATR`; }
+    else { lvl = `${fmt(s)} / ${fmt(r)}`; cls = 'w'; risk = `${f2(rr, 2)}  |  ${f2(stop, 2)} ATR`; }
+    kv(el, [[supB || resB ? 'Levels' : 'Support / resistance', lvl, cls], ['Reward:risk | stop', risk], ['lvl code', String(supB ? -1 : resB ? 1 : 0)]]);
+  });
+  ['bUsd', 'bY10', 'bVix'].forEach((id) => { const e = inp(id); if (e) e.addEventListener('input', () => { scorerTouched = true; dash.draw('bdout'); }); });
+  dash.draw('bdout', (el) => {
+    const u = inp('bUsd'), y = inp('bY10'), vv = inp('bVix');
+    const vix = !vv || vv.value === '' ? NaN : +vv.value, on = (u && u.checked ? 1 : 0) + (y && y.checked ? 1 : 0) + (vix > 20 ? 1 : 0), known = 2 + (isNaN(vix) ? 0 : 1);
+    const state = on >= 2 ? 'RISK-OFF' : on === 0 && known === 3 ? 'RISK-ON' : 'MIXED';
+    kv(el, [['Backdrop', `${state} ${on}/3 ($${u && u.checked ? '↑' : '–'} 10Y${y && y.checked ? '↑' : '–'} VIX ${isNaN(vix) ? '—' : vix.toFixed(1)})`, state === 'RISK-OFF' ? 'r' : state === 'RISK-ON' ? 'g' : 'o'], ['riskOff', String(on)]]);
+  });
+  // the backdrop scorer opens on today's desk values, until the reader changes it
+  dash.onData(() => {
+    const r = one('summary'); if (!r || scorerTouched) return;
+    document.querySelectorAll('#bUsd').forEach((x) => { x.checked = !!r.dollar_up; });
+    document.querySelectorAll('#bY10').forEach((x) => { x.checked = !!r.yield10_up; });
+    document.querySelectorAll('#bVix').forEach((x) => { x.value = r.vix; });
+    dash.draw('bdout');
+  });
+})();
+</script>
+
+</div></body></html>

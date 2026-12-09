@@ -1,0 +1,58 @@
+[
+{
+"kind": "Ask yourself",
+"text": "META cleared 648.45 by 0.46 ATR on the day before a Fed decision. Would you treat that close the same way if it had come in a calm week? What would a back-up to 648.45 on light volume tell you?"
+},
+{
+"kind": "Ask yourself",
+"text": "Payrolls fell 6,000 yet the forecast is a hike. If the Fed hikes and the VIX still falls, which of the three backdrop signals would you expect to change first?"
+},
+{
+"kind": "Review",
+"text": "The NAS100 SC test went from -0.31R to -0.06R and the US30 repair test from -0.25R to -0.10R on Tuesday's close. Neither is a win yet: both are still below entry, and both face the FOMC tonight. The USDZAR pullback test (close below 16.98) has not triggered; price closed 17.3855."
+},
+{
+"kind": "News",
+"text": "8 Dec \u00b7 Microsoft (+~4%) leads a tech rebound before the Fed (Longbridge/Guojin; Eurasia Business News). Attributed: most of NAS100 +0.90%, SPX500 +0.48% and US30 +0.63%, and META +1.54%. Breadth was narrow: NVDA, GOOGL and TSLA fell the same day."
+},
+{
+"kind": "News",
+"text": "Weekend to 8 Dec \u00b7 Tesla\u2013SpaceX merger talks end; brokers downgrade Tesla (Longbridge; EBN citing WSJ, ~$223bn of Tesla value lost this week). Attributed: TSLA -0.93% Tuesday after Monday's drop; SPCX +5.41% recovering Monday's loss."
+},
+{
+"kind": "News",
+"text": "4-9 Dec \u00b7 Nvidia files a late notice for its Q3 10-Q and says three past internal-control sign-offs should no longer be relied on; extension runs to about 9 Dec (247 Wall St). Attributed: NVDA -7.81% on 4 Dec and -0.77% on 8 Dec. Today's filing is event risk."
+},
+{
+"kind": "News",
+"text": "8-9 Dec \u00b7 Fed meeting begins; a 25bp hike to 4.00-4.25% is about 94% priced; Trump says he would be unhappy with a hike (ANC Stock Investments). Attributed: spot gold -0.56% as the dollar firmed; DXY +0.10%, holding near Friday's 105.31 high; GBPUSD pinned near 1.30 (Finscans)."
+},
+{
+"kind": "News",
+"text": "8 Dec \u00b7 US Q3 productivity revised up to 4.9% from 3.6% (BLS, confirmed); October trade deficit widens to $120.3bn from $104.5bn (as reported by EBN, not checked against Census/BEA). Attributed: market yields 2-5bp higher across the curve (EBN)."
+},
+{
+"kind": "News",
+"text": "9 Dec \u00b7 Yen weakens before the Fed; intervention risk raised after BoJ Governor Ueda's remarks (Finscans; Bloomberg headline). Attributed: GBPJPY +0.77% to 209.985 since the close, about three quarters of it yen weakness (GBPUSD only +0.21%)."
+},
+{
+"kind": "News",
+"text": "8 Dec \u00b7 Oil snaps a three-day slide, up about 0.9% on Gulf tension; IEA says Gulf exports remain ~20% below pre-war (EBN). Attributed: part of XOM +0.36%. Bitcoin slipped on AI/quantum cryptography fears (EBN): BTCUSD -0.22%."
+},
+{
+"kind": "Ask yourself",
+"text": "A headline is a hypothesis, not a cause. Microsoft rose 4% and NAS100 rose 0.90%: how would you check how much of the index move Microsoft explains (its weight times its move) before you believe the story?"
+},
+{
+"kind": "Data note",
+"text": "News sources: Longbridge/Guojin, Eurasia Business News, ANC Stock Investments, Finscans, 247 Wall St, BLS. Forex Factory's news page and FXStreet refused automated reads, so only the Forex Factory calendar is used. No specific headline found for USDZAR, UNP, GOOGL, AUDUSD, EURUSD, GBPAUD, NKE, GS or ANT; their moves are left unexplained rather than guessed. The Treasury 10Y reads 5.01% for 4, 7 and 8 Dec while news quotes 5.00-5.03% for Tuesday."
+},
+{
+"kind": "Data note",
+"text": "Close-based read of 8 Dec, run by hand at 11:27 SAST. US30 (50,738.80) and SPX500 (7,257.08) closes cited by Longbridge and match the engine; NAS100 and DXY closes are Yahoo only, not web-cited. TradingView's US30/NAS100/SPX500 rows are CFDs and differ after the cash close. TradingView watchlist checked: same 23 symbols and order as the engine."
+},
+{
+"kind": "Data note",
+"text": "Spot gold from the Stooq XAU/USD daily table (40 rows read, SHA-256 checked; history stored through 8 Dec). Stooq's close is taken at its own cut-off and can differ from TradingView's 17:00 New York close by a few dollars. No FRED key, so credit spread and broad dollar are missing. Index futures roll to the March 2027 contracts tomorrow (10 Dec)."
+}
+]

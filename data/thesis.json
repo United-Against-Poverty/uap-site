@@ -1,0 +1,110 @@
+[
+{
+"symbol": "XAUUSD",
+"thesis": "Gold is the oldest store of value and a hedge against falling real interest rates, a weaker dollar and crisis. It is here as the desk's barometer of trust in money and policy: when it moves against the dollar and real yields, something larger is changing."
+},
+{
+"symbol": "US10Y",
+"thesis": "The 10-year Treasury yield is the world's benchmark price of money. It sets mortgage, corporate and equity discount rates, so every other row is read against it. It is one of the three backdrop signals."
+},
+{
+"symbol": "DXY",
+"thesis": "The US dollar index is the world's reserve currency measured against its main peers. A strong dollar tightens global financial conditions and weighs on gold, emerging markets and commodities. It is one of the three backdrop signals."
+},
+{
+"symbol": "US30",
+"thesis": "The Dow Jones Industrial Average is the oldest US index and the base of Dow theory: the Industrials and the Transports must confirm each other before a trend is trusted. It anchors step 1 of the system."
+},
+{
+"symbol": "NAS100",
+"thesis": "The Nasdaq 100 holds the largest US technology and growth companies. It is the market's main exposure to innovation and AI, and the most sensitive of the indices to interest rates."
+},
+{
+"symbol": "SPX500",
+"thesis": "The S&P 500 is the broad US market and the benchmark most long-term portfolios are measured against. Its trend is the default answer to whether the US stock market is healthy."
+},
+{
+"symbol": "BTCUSD",
+"thesis": "Bitcoin is the largest digital asset: a test of whether a fixed-supply, decentralised money can earn a place beside gold. It also trades as a gauge of speculative risk appetite, so it is watched for both roles."
+},
+{
+"symbol": "GS",
+"thesis": "Goldman Sachs is the bellwether of Wall Street's capital markets: IPOs, M&A, trading and wealth management. Its fortunes track deal activity, the yield curve and financial-sector health."
+},
+{
+"symbol": "META",
+"thesis": "Meta Platforms owns the largest social networks and one of the biggest digital-advertising businesses, and spends heavily on AI. It is here as a test of whether ad cash flow can fund leadership in AI."
+},
+{
+"symbol": "TSLA",
+"thesis": "Tesla is the leading electric-vehicle maker, valued largely on autonomy, robotics and energy storage rather than on today's cars. It is the market's clearest bet on a founder-led technology vision."
+},
+{
+"symbol": "UNP",
+"thesis": "Union Pacific is one of the largest US freight railroads. Rail volumes follow the physical economy, so it is the watchlist's Transports stock and a real-economy check on Dow theory."
+},
+{
+"symbol": "GOOGL",
+"thesis": "Alphabet owns Google Search, YouTube, Google Cloud and major AI research. It is here as the test of whether the dominant search franchise can keep its economics as AI changes how people find information."
+},
+{
+"symbol": "XOM",
+"thesis": "ExxonMobil is the largest US oil and gas company: an energy, cash-flow and dividend holding. It gives the watchlist exposure to crude and to geopolitical supply risk, and often behaves differently from tech."
+},
+{
+"symbol": "NVDA",
+"thesis": "NVIDIA makes the chips and software that most AI is trained and run on. It is here as the core gauge of the AI investment cycle: its demand, margins and governance set the tone for the whole theme."
+},
+{
+"symbol": "SPCX",
+"thesis": "SpaceX is the leading launch company and the owner of Starlink satellite internet. It is here as the public market's main exposure to the space economy, and to how a newly listed giant finds its value."
+},
+{
+"symbol": "ANT",
+"thesis": "Anthropic develops the Claude AI models and is one of the leading frontier-AI companies, newly listed. It is here as a direct exposure to AI model makers rather than chip or cloud suppliers. Conflict of interest: Anthropic makes the model writing this, so read every line on it with full scepticism."
+},
+{
+"symbol": "NKE",
+"thesis": "Nike is the world's largest sportswear brand. It is here as a test of a global consumer brand under pressure: whether a turnaround can restore growth and pricing power."
+},
+{
+"symbol": "GBPJPY",
+"thesis": "Sterling against the yen is the classic carry pair: a higher-yielding currency against the main low-yielding funding currency. It shows risk appetite and is exposed to sudden unwinds when Japan acts."
+},
+{
+"symbol": "USDZAR",
+"thesis": "The dollar against the South African rand is the home-region currency for this desk and a high-beta emerging-market gauge. It tracks US rates, the dollar, commodities and global risk appetite, and matters directly to costs in Lesotho, whose loti is pegged to the rand."
+},
+{
+"symbol": "GBPAUD",
+"thesis": "Sterling against the Australian dollar sets a European economy against a commodity and China-linked one, without the US dollar in between. It shows relative growth and commodity sentiment."
+},
+{
+"symbol": "GBPUSD",
+"thesis": "Sterling against the dollar, known as cable, is one of the oldest and most liquid currency pairs. It reflects the gap between UK and US interest rates and growth."
+},
+{
+"symbol": "EURUSD",
+"thesis": "The euro against the dollar is the most traded currency pair in the world and the largest weight in the dollar index. It is the main read on Europe against the United States."
+},
+{
+"symbol": "AUDUSD",
+"thesis": "The Australian dollar against the US dollar is a proxy for China demand, commodity prices and global risk appetite."
+},
+{
+"symbol": "GOLD",
+"thesis": "The active COMEX gold contract, kept beside spot gold so the desk can see the futures premium (carry) and positioning. Each is read on its own prices, never scaled into the other."
+},
+{
+"symbol": "YM",
+"thesis": "The active E-mini Dow contract, kept beside the cash Dow so the desk can see the futures premium, the roll and trading outside cash hours."
+},
+{
+"symbol": "ES",
+"thesis": "The active E-mini S&P 500 contract, the most traded equity future in the world, kept beside the cash index for the futures premium, the roll and trading outside cash hours."
+},
+{
+"symbol": "NQ",
+"thesis": "The active E-mini Nasdaq 100 contract, kept beside the cash index for the futures premium, the roll and trading outside cash hours."
+}
+]

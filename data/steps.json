@@ -1,0 +1,50 @@
+[
+{
+"step": 1,
+"lens": "Dow theory",
+"question": "Do the averages agree on the trend?",
+"verdict": "NOT CONFIRMED",
+"tone": "warn",
+"what_happened": "At Tuesday's close DIA was 507.52, 0.20% below its 30 Sep closing low of 508.55: the second close below. IYT closed 81.06, 3.23% above its 78.52 low, with its secondary trend DOWN. UNP fell 1.75% while the Dow rose 0.63%.",
+"what_it_means": "The Industrials are under their line; the Transports are not. Two averages telling different stories is a warning, not a signal. The gap between them is narrowing from the Transports side, so the confirming break, if it comes, would come from IYT.",
+"lesson": "Confirmation is about both averages, not about how far one of them falls. DIA two closes below its low means as much as one close below until IYT follows.",
+"watch": "A DIA close back above 508.55 repairs the break. An IYT close below 78.52 confirms the downtrend.",
+"asof": "2026-12-08"
+},
+{
+"step": 2,
+"lens": "Wyckoff",
+"question": "Who is in control, and in which phase?",
+"verdict": "Tests back on, unproven",
+"tone": "warn",
+"what_happened": "NAS100 closed 26,691.38 (+0.90%), back above 26,617 one day after failing there. META closed 660.62 (+1.54%), 0.46 ATR over 648.45 (on Monday it was 0.08 ATR). US30 closed 50,738.80, still under 50,908. TSLA closed 364.70 (-0.93%), above 344.33; NVDA 129.86, just 0.41 ATR above 124.50. This morning NQZ2026 trades 0.89% below its close. Headlines behind it: a Microsoft-led megacap rebound (+~4%) carried NAS100 and META; Tesla fell on the end of SpaceX merger talks while SpaceX rose 5.41% on the same news; Nvidia slipped with its delayed 10-Q due about today.",
+"what_it_means": "Demand came back into the Nasdaq leaders on the close, which keeps the secondary-test idea alive. But the rally was narrow (META up, TSLA, NVDA and GOOGL down) and the Dow is still below its repair line. Futures giving back the gain before the Fed shows how thin the move is.",
+"lesson": "After a breakout, Wyckoff looks for the back-up: price returns to the old resistance and holds it on light volume. A breakout that never gets tested has not yet shown that supply is gone.",
+"watch": "NAS100 close vs 26,617; META close vs 648.45; US30 vs 50,908; NVDA vs 124.50.",
+"asof": "2026-12-08"
+},
+{
+"step": 3,
+"lens": "Macro",
+"question": "Is the backdrop a headwind or a tailwind?",
+"verdict": "RISK-OFF (2/3)",
+"tone": "bad",
+"what_happened": "VIX closed 21.83 (above 20) and DXY 104.74 above a rising 50-day: two of three signals on. The 10Y closed 5.01% (Treasury), not rising, so the rates signal is off. The 10Y real yield was 2.88% on 8 Dec, up 25bp in 20 days; breakeven about 2.13%; 2s10s +18bp (US Treasury). BLS: payrolls -6,000 in November, unemployment 4.0%, hourly earnings +3.0% y/y; CPI +0.4% m/m in October. Headlines: the Fed's two-day meeting began with a 25bp hike about 94% priced (ANC); Q3 productivity revised up to 4.9% (BLS); October trade deficit $120.3bn (as reported); oil +~0.9% on Gulf tension; the yen weakened on intervention-risk talk.",
+"what_it_means": "Fear eased again (VIX 23.26 Monday, 21.83 Tuesday) but stays above 20, and rising real yields under a flat nominal 10Y keep pressure on growth stocks and gold. Tonight: FOMC rate decision, statement and projections at 21:00 SAST (forecast 4.25% vs 4.00%, a hike), press conference 21:30; this moves every row. Thu 10 Dec 15:30 SAST US CPI: m/m -0.1% (prev 0.4%), y/y 3.7% (prev 3.7%); core m/m 0.2% (prev 0.3%), y/y 2.9% (prev 2.6%). Fri 11 Dec 09:00 SAST UK GDP m/m 0.1% (prev 0.2%) for the sterling pairs; Fed's Waller speaks Fri 21:00 SAST.",
+"lesson": "Weak payrolls (-6,000) with a forecast hike is an unusual mix: the market is pricing inflation over jobs. When the data and the expected policy point in different directions, the statement and the press conference matter more than the number.",
+"watch": "The Fed's actual decision from its own statement at 21:00 SAST. VIX close vs 20. The 10Y vs its 50-day.",
+"asof": "2026-12-08"
+},
+{
+"step": 4,
+"lens": "Decision",
+"question": "Do the layers line up enough to act?",
+"verdict": "Nothing to do",
+"tone": "ok",
+"what_happened": "No symbol has three independent layers in agreement. META has two (primary UP and a close over resistance) against a RISK-OFF backdrop; USDZAR has two but its pullback trigger (16.98) is far away. Open tests scored on the 8 Dec close: NAS100 SC test -0.06R (from -0.31R; entry 26,746.10, invalidation 25,800); US30 repair test -0.10R (from -0.25R; entry 50,935.33, invalidation 48,876); USDZAR pullback not triggered. No new scenario: nothing is genuinely new.",
+"what_it_means": "Tuesday's close helped both open tests, but a Fed decision tonight can gap any level. Standing aside until the post-Fed close costs one session; acting now risks another gap like TSLA's -2.81R.",
+"lesson": "Know the R of a test before the event, not after: a stop sized for an ordinary day does not cover a rate decision.",
+"watch": "Tonight's 23:00 SAST close after the 21:00 FOMC, then Thursday's CPI.",
+"asof": "2026-12-08"
+}
+]

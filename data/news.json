@@ -1,0 +1,50 @@
+[
+{
+"when": "8 Dec",
+"source": "Longbridge/Guojin; Eurasia Business News",
+"headline": "Microsoft (+~4%) leads a tech rebound before the Fed",
+"moves": "Most of NAS100 +0.90%, SPX500 +0.48%, US30 +0.63%, and META +1.54%. Narrow: NVDA, GOOGL and TSLA fell the same day."
+},
+{
+"when": "Weekend to 8 Dec",
+"source": "Longbridge; EBN citing WSJ",
+"headline": "Tesla\u2013SpaceX merger talks end; brokers downgrade Tesla",
+"moves": "TSLA -0.93% after Monday's drop (~$223bn of value lost this week). SPCX +5.41%, recovering Monday's loss: one headline, opposite moves."
+},
+{
+"when": "4\u20139 Dec",
+"source": "247 Wall St",
+"headline": "Nvidia files late for its Q3 10-Q; past control sign-offs withdrawn; extension runs to about 9 Dec",
+"moves": "NVDA -7.81% on 4 Dec, -0.77% on 8 Dec, now 0.41 ATR above 124.50. Today's filing is event risk."
+},
+{
+"when": "8\u20139 Dec",
+"source": "ANC Stock Investments; Finscans",
+"headline": "Fed meeting begins; a 25bp hike to 4.00\u20134.25% is ~94% priced",
+"moves": "Spot gold -0.56% as the dollar firmed; DXY +0.10% near Friday's 105.31 high; GBPUSD pinned near 1.30."
+},
+{
+"when": "8 Dec",
+"source": "BLS (confirmed); EBN (trade, as reported)",
+"headline": "US Q3 productivity revised up to 4.9% from 3.6%; October trade deficit widens to $120.3bn",
+"moves": "Market yields 2\u20135bp higher across the curve (10Y about 5.03% per EBN); Treasury par 10Y 5.01%."
+},
+{
+"when": "9 Dec",
+"source": "Finscans; Bloomberg headline",
+"headline": "Yen weakens before the Fed; intervention risk after BoJ Governor Ueda's remarks",
+"moves": "GBPJPY +0.77% to 209.985 since the close; GBPUSD only +0.21%, so about three quarters of it is the yen falling."
+},
+{
+"when": "8 Dec",
+"source": "Eurasia Business News",
+"headline": "Oil snaps a three-day slide (+~0.9%) on Gulf supply tension; bitcoin slips on AI/quantum cryptography fears",
+"moves": "XOM +0.36%, a fraction of oil's move. BTCUSD -0.22%; +2.02% overnight with no single headline found."
+},
+{
+"when": "8\u20139 Dec",
+"source": "\u2014",
+"headline": "No specific headline found",
+"moves": "USDZAR, UNP (-1.75%), GOOGL (-1.11%), AUDUSD, EURUSD, GBPAUD, NKE, GS, ANT: left unexplained rather than guessed. Forex Factory's news page and FXStreet refused automated reads."
+}
+]
