@@ -107,7 +107,7 @@
 "impact": "High",
 "forecast": "0.2%",
 "previous": "0.3%",
-"status": "upcoming"
+"status": "past"
 },
 {
 "time": "2026-12-10 15:30 SAST",
@@ -117,7 +117,7 @@
 "impact": "High",
 "forecast": "2.9%",
 "previous": "2.6%",
-"status": "upcoming"
+"status": "past"
 },
 {
 "time": "2026-12-10 15:30 SAST",
@@ -127,7 +127,7 @@
 "impact": "High",
 "forecast": "-0.1%",
 "previous": "0.4%",
-"status": "upcoming"
+"status": "past"
 },
 {
 "time": "2026-12-10 15:30 SAST",
@@ -137,7 +137,7 @@
 "impact": "High",
 "forecast": "3.7%",
 "previous": "3.7%",
-"status": "upcoming"
+"status": "past"
 },
 {
 "time": "2026-12-11 09:00 SAST",

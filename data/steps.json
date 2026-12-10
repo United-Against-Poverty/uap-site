@@ -5,46 +5,46 @@
 "question": "Do the averages agree on the trend?",
 "verdict": "Not confirmed",
 "tone": "warn",
-"what_happened": "On 9 Dec the Industrials (DIA) closed at 507.60, 0.19% below their 30 Sep closing low of 508.55, the fourth close below it (4, 7, 8 and 9 Dec). The Transports (IYT) closed at 81.22, still 3.44% above their 78.52 low, but down from 83.92 on 4 Dec. Both secondary trends are DOWN. US30 closed flat at 50,735.17 (-0.01%).",
-"what_it_means": "One average has broken, the other has not, so Dow theory still gives a warning and not a signal. The warning is getting heavier: IYT has lost 3.2% in four sessions while DIA stays under the line.",
-"lesson": "Distance to the line matters as much as the side of the line. A 3.44% cushion sounds safe, but at IYT's recent pace it is about four sessions of selling; watch the speed, not just the gap.",
-"watch": "An IYT close below 78.52 confirms the downturn. A DIA close back above 508.55 with IYT holding would turn this into a non-confirmation that often marks the end of a decline.",
-"asof": "2026-12-09"
+"what_happened": "Live at 16:37 SAST the Industrials (DIA) trade at 502.73, 1.14% below their 30 Sep closing low of 508.55 (they closed 507.60 yesterday, the fourth close below). The Transports (IYT) trade at 80.15, 2.08% above their 30 Sep low of 78.52. US30 is down 0.94% on the open, which Reuters puts down to the CPI data feeding rate-hike bets the day after the Fed raised rates.",
+"what_it_means": "One average is below its line and the other is not, so there is still no Dow theory signal, only a warning. IYT gave up 1.3% from yesterday's 81.22, so the gap between the two is narrowing.",
+"lesson": "Dow theory uses closes because intraday prints include reactions like this one to a data release. A fifth DIA close below 508.55 adds weight to the warning, but the signal needs IYT too.",
+"watch": "An IYT close below 78.52 would confirm the downturn. A DIA close back above 508.55 would remove the warning.",
+"asof": "2026-12-10"
 },
 {
 "step": 2,
 "lens": "Wyckoff",
-"question": "What is the price action doing at the key levels?",
-"verdict": "Back-ups under test",
+"question": "Who is in control, and in which phase?",
+"verdict": "Tests on the lines",
 "tone": "warn",
-"what_happened": "META fell 1.43% to 651.17 and came back to its 648.45 breakout line, closing only 0.1 ATR above it. NAS100 closed above 26,617 for a second day (26,852.44, +0.60%), but NQH2027 is -1.02% since the close as tech futures slid after the hike (TradingView). TSLA fell 4.30% to 349.02, 0.21 ATR above 344.33, after the SpaceX merger talks ended (as reported, Stocktwits via TradingView). BTCUSD rallied 6.6% to 50,420.13 but stayed below its broken 55,149.57 support and is 48,427.25 now (-3.95%). Spot gold jumped 2.14% to 3,839.83, a three-week high (as reported), then gave it back overnight.",
-"what_it_means": "Several breakouts and repairs are now being tested at once. META and NAS100 are in the back-up phase: price returns to the line it crossed. Bitcoin shows the opposite pattern: a rally up into broken support that met supply.",
-"lesson": "Back-up (Wyckoff's 'last point of support'): after a breakout, price usually returns to the old resistance. A shallow dip on lighter volume that holds the line is strength; a close back under it turns the breakout into an upthrust.",
-"watch": "META close below 648.45 = upthrust (fourth this month). NAS100 close below 26,616.82 undoes the repair. TSLA close below 344.33 = support broken.",
-"asof": "2026-12-09"
+"what_happened": "META trades 660.10, 0.45 ATR above 648.45, the session after its back-up held by only 0.1 ATR. NAS100 trades 26,738.39, 0.45% above the 26,617 line. US30 trades 50,258.27, back under 50,908, the line of the logged Dow-repair test. Gold gave back its whole post-Fed rally (3,839.83 to 3,775.995, -1.66%) and Bitcoin fell 4.49%, both after CPI.",
+"what_it_means": "Where buyers had built something (META, NAS100) they are defending it; where the structure was weak (the Dow, gold, Bitcoin) supply is back in control. A sign of strength after a back-up is a move away from the line on rising demand; META is doing that intraday, but only a close shows it.",
+"lesson": "Wyckoff's back-up (BU) after a breakout is a test: if supply is gone, price lifts off the line. META's lift today is what that test is meant to show, and it is now the third session in a row above 648.45 (8 Dec close, 9 Dec back-up, today live).",
+"watch": "A META close above 648.45 with distance (more than 0.5 ATR) keeps the breakout alive. A US30 close below 50,908 leaves the logged repair test under water; 48,876 is its invalidation.",
+"asof": "2026-12-10"
 },
 {
 "step": 3,
 "lens": "Macro",
-"question": "Is the backdrop risk-on or risk-off?",
-"verdict": "RISK-OFF, hawkish Fed",
+"question": "Is the backdrop a headwind or a tailwind?",
+"verdict": "RISK-OFF",
 "tone": "bad",
-"what_happened": "Two of three signals are on: the dollar is up (DXY 104.65, primary UP, 104.775 now) and VIX closed 20.73, above 20; the 10Y did not rise (4.92%, -1.8%). The Fed raised its target range by 0.25 point to 4-4.25% in a 12-0 vote (Federal Reserve statement, 9 Dec), and its projections, as reported (Reuters via TradingView), show at least two more hikes in 2027. The 10Y real yield is 2.81%, up 15bp in 20 days; the 2s10s curve is +14bp; the approximate 10Y breakeven is 2.11% (US Treasury). Overnight GBPJPY is +0.26% against GBPUSD +0.07%, so most of it is yen weakness; AUDUSD eased and the rand was under pressure (Reuters via TradingView). BLS figures are missing this run (API limit).",
-"what_it_means": "The hike was expected; the path was not. Markets closed flat on the decision, then priced the 2027 dots overnight through futures, crypto and gold. A real yield near 2.8% is a heavy weight on gold and long-duration tech.",
-"lesson": "Real yields are the price of waiting: when the inflation-adjusted 10Y rises, assets that pay nothing now (gold, unprofitable growth, bitcoin) must offer more future gain to compete. That is why all three sold off together overnight.",
-"watch": "Today 15:30 SAST: US CPI (CPI y/y forecast 3.7%, previous 3.7%; m/m forecast -0.1%, previous 0.4%; core y/y forecast 2.9%, previous 2.6%; core m/m forecast 0.2%, previous 0.3%), which moves DXY, US10Y, NAS100, XAUUSD and every USD pair. Friday 09:00 SAST: UK GDP m/m (forecast 0.1%, previous 0.2%) for GBPUSD, GBPJPY, GBPAUD. Friday 21:00 SAST: Fed's Waller speaks (medium).",
-"asof": "2026-12-09"
+"what_happened": "BLS: November CPI -0.1% m/m and 3.7% y/y; core +0.2% m/m and 2.9% y/y, all exactly at the Forex Factory forecasts, with core y/y up from 2.6%. The Fed raised rates 25bp to 4.00-4.25% yesterday and its dots show at least another half point in 2027 (as reported, Reuters); money markets price about an 80% chance of a January hike (as reported, Reuters). DXY is 105.04 (+0.37%), the VIX 22.19, the 10Y yield 4.949% (Cboe fill) and the 10Y real yield 2.81% (9 Dec, +15bp in 20 days); the 2s10s curve is +14bp.",
+"what_it_means": "Two of the three backdrop signals are on (dollar trend up, VIX above 20), so the backdrop reads RISK-OFF. An in-line CPI did not ease the pressure, because the rise in core inflation backs a Fed that just hiked. Short yields up more than long ones and a stronger dollar is rate fear, so bonds are not a shelter.",
+"lesson": "A number can match the forecast and still move markets, because the forecast is not the same as what is priced. After a hawkish surprise, an in-line print confirms the new path instead of reversing it.",
+"watch": "UK GDP m/m at 09:00 SAST tomorrow (forecast 0.1%, previous 0.2%) for GBPJPY, GBPUSD and GBPAUD; Fed Governor Waller speaks at 21:00 SAST tomorrow (medium impact) for DXY, gold and the indices. US cash closes 23:00 SAST tonight.",
+"asof": "2026-12-10"
 },
 {
 "step": 4,
 "lens": "Decision",
-"question": "Is there anything to do?",
+"question": "Do the layers line up enough to act?",
 "verdict": "Nothing to do",
-"tone": "warn",
-"what_happened": "The backdrop is RISK-OFF (2/3), the Dow is NOT CONFIRMED with DIA under its low, and the best-structured name, META, is holding its line by 0.1 ATR on a back-up with two layers at most. The reference futures for the Dow and S&P read WEAK while the cash indices read MIXED.",
-"what_it_means": "When cash and futures disagree, the desk trusts the cash close for trend status, because scoring and levels use closes; the futures only tell us where the open is likely to start. Nothing has three independent layers, and CPI arrives before the US open.",
-"lesson": "Nothing to do is a position: with a scheduled data release hours away and every candidate sitting on its line, waiting one close costs little and removes the biggest unknown.",
-"watch": "A META close that moves clearly away from 648.45 after CPI, with VIX back under 20, would add a layer. An IYT close under 78.52 would turn the read to Dow DOWN CONFIRMED.",
-"asof": "2026-12-09"
+"tone": "ok",
+"what_happened": "No symbol passes three independent layers that include the backdrop. META is the closest (primary UP, live 0.45 ATR above 648.45), but a RISK-OFF backdrop and an intraday-only move are two layers against it. DXY is too extended (4.47 ATR past its breakout) to offer reward against risk.",
+"what_it_means": "Stand aside. The live read describes, it does not decide: the two open tests (US30 repair, provisionally -0.33R; NAS100 SC test, provisionally -0.01R) are scored only on tonight's close. No new scenario is logged from an intraday print.",
+"lesson": "Being early on a breakout is paid for in back-ups. Waiting for the close costs a few points of entry but removes most of the false signals that live data like today's creates.",
+"watch": "Tonight's closes for META (648.45), US30 (50,908) and NAS100 (26,617), then the London-open read tomorrow.",
+"asof": "2026-12-10"
 }
 ]

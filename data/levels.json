@@ -1,23 +1,5 @@
 [
 {
-"symbol": "USD CPI",
-"level": "15:30 SAST today",
-"meaning": "CPI y/y forecast 3.7% (prev 3.7%), core y/y 2.9% (prev 2.6%): the next test of the hawkish Fed",
-"step": "Macro"
-},
-{
-"symbol": "META",
-"level": "648.45",
-"meaning": "Breakout line on back-up; a close below = fourth upthrust in December",
-"step": "Wyckoff"
-},
-{
-"symbol": "NAS100",
-"level": "26,616.82",
-"meaning": "Repaired November break; a close below undoes the repair (logged test's trigger line)",
-"step": "Wyckoff"
-},
-{
 "symbol": "IYT",
 "level": "78.52",
 "meaning": "30 Sep closing low; a close below confirms the Dow downturn",
@@ -26,25 +8,43 @@
 {
 "symbol": "DIA",
 "level": "508.55",
-"meaning": "30 Sep closing low; a close back above starts a non-confirmation",
+"meaning": "30 Sep closing low; a close back above removes the warning",
 "step": "Dow"
 },
 {
-"symbol": "TSLA",
-"level": "344.33",
-"meaning": "Support 0.21 ATR below the close; a close below = support broken",
+"symbol": "META",
+"level": "648.45",
+"meaning": "Breakout line; a close more than 0.5 ATR above confirms the back-up held",
 "step": "Wyckoff"
 },
 {
-"symbol": "GBPUSD",
-"level": "1.3013",
-"meaning": "Support 0.0003 below the close, with UK GDP on Friday",
+"symbol": "US30",
+"level": "50,908",
+"meaning": "Trigger of the logged repair test; 48,876 invalidates it",
+"step": "Wyckoff"
+},
+{
+"symbol": "NAS100",
+"level": "26,617",
+"meaning": "Line of the logged SC test; 25,800 invalidates it",
+"step": "Wyckoff"
+},
+{
+"symbol": "AUDUSD",
+"level": "0.656",
+"meaning": "Weekly support, 0.11 ATR below the live price",
 "step": "Macro"
 },
 {
-"symbol": "BTCUSD",
-"level": "55,149.57",
-"meaning": "Broken support the Fed-day rally failed to reach",
-"step": "Wyckoff"
+"symbol": "GBP GDP",
+"level": "11 Dec 09:00 SAST",
+"meaning": "UK GDP m/m (forecast 0.1%, previous 0.2%): GBPJPY, GBPUSD, GBPAUD",
+"step": "Macro"
+},
+{
+"symbol": "Waller",
+"level": "11 Dec 21:00 SAST",
+"meaning": "Fed Governor Waller speaks: DXY, gold, indices",
+"step": "Macro"
 }
 ]

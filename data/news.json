@@ -1,56 +1,11 @@
 [
-  {
-    "when": "2026-12-10 09:42 SAST",
-    "source": "Stocktwits via TradingView",
-    "headline": "Morgan Stanley says SpaceX may need a much larger value lead over Tesla before merger talks restart",
-    "moves": "TSLA closed 349.02 (-4.30%), 0.21 ATR above 344.33 support; SPCX closed 137.98 (+2.11%). Talks ended on Monday (as reported), so the split between the two is the market re-pricing a merger that is off."
-  },
-  {
-    "when": "2026-12-10 09:06 SAST",
-    "source": "Reuters via TradingView",
-    "headline": "Dollar firms after the Fed's hawkish hike; weak yen keeps traders cautious",
-    "moves": "DXY 104.775 now, +0.12% since the 104.65 close. GBPJPY +0.26% since the close vs GBPUSD +0.07%, so about three quarters of the GBPJPY move is yen weakness (yen at a four-month low, as reported)."
-  },
-  {
-    "when": "2026-12-10 08:40 SAST",
-    "source": "Reuters via TradingView",
-    "headline": "Rand under pressure as markets weigh the Fed's hike and 2027 path",
-    "moves": "Reuters had USDZAR at 17.39, about 0.2% weaker for the rand than its previous close, at 08:31 SAST (as reported). The desk's Yahoo series shows 17.4231 now, -0.05% against its own 17.43129 close: the two reference closes differ, so the rand's overnight move is small either way."
-  },
-  {
-    "when": "2026-12-10 08:34 SAST",
-    "source": "Reuters via TradingView",
-    "headline": "Gold slips from a three-week high as markets digest the Fed decision",
-    "moves": "XAUUSD closed 3,839.83 (+2.14%) on 9 Dec (Stooq); TradingView showed 3,763.92 (-1.81%) at about 10:05 SAST, as reported (TradingView, 10:05 SAST). Nearly all of the Fed-day gain is gone; GOLDG2027 3,789.0 now (-0.34% vs its 9 Dec settlement)."
-  },
-  {
-    "when": "2026-12-10 08:32 SAST",
-    "source": "TradingView",
-    "headline": "Nvidia files its delayed 10-Q and cuts Jensen Huang's salary to $1",
-    "moves": "NVDA closed 132.82 (+2.28%), 0.65 ATR above 124.50; about +2% in extended trading after the filing, as reported (TradingView, 08:32 SAST). The 10-Q also lists four control weaknesses and new legal matters."
-  },
-  {
-    "when": "2026-12-10 08:30 SAST",
-    "source": "TradingView",
-    "headline": "Nasdaq futures slide about 1% as traders digest the hike and two more pencilled in for 2027",
-    "moves": "NQH2027 26,893.5 now, -1.02% since the close; ESH2027 -0.55%, YMH2027 -0.49%. Tech falls about twice as much as the S&P future, so roughly half the Nasdaq drop is tech-specific on top of the broad move."
-  },
-  {
-    "when": "2026-12-10 06:37 SAST",
-    "source": "Dow Jones Newswires via TradingView",
-    "headline": "Nscale pauses a US data-centre project serving Anthropic amid a cash crunch",
-    "moves": "ANT closed 118.47 (+1.43%) before the report; no close since, so no measured effect yet. Conflict of interest: Anthropic makes the model writing this."
-  },
-  {
-    "when": "2026-12-10 05:56 SAST",
-    "source": "Dow Jones Newswires via TradingView",
-    "headline": "Bitcoin drops back below $50,000 after the Fed hike",
-    "moves": "BTCUSD closed 50,420.13 (+6.6%) and is 48,427.25 now (-3.95% since), still below its broken 55,149.57 support: the Fed-day rally failed overnight."
-  },
-  {
-    "when": "2026-12-09 to 2026-12-10",
-    "source": "—",
-    "headline": "No specific headline found",
-    "moves": "GS +1.24%, NKE +2.53% and META -1.43% on the 9 Dec close, and IYT's slide to 81.22 (from 83.92 on 4 Dec), have no specific headline in the window."
-  }
+ {"when": "2026-12-10 16:32 SAST", "source": "Reuters via TradingView", "headline": "Wall Street opens lower as the CPI data adds to rate-hike bets a day after the Fed hike; Nvidia's delayed filing cools the AI rebound", "moves": "US30 -0.94%, SPX500 -0.51%, NAS100 -0.42% live (provisional until the close): the Dow falls about twice as far as the Nasdaq. Cited 9 Dec closes US30 50,735.14 and SPX500 7,258.08 match the engine."},
+ {"when": "2026-12-10 16:32 SAST", "source": "Reuters via TradingView", "headline": "Gold heads for its biggest daily fall in over two weeks as the Fed outlook lifts the dollar", "moves": "XAUUSD -1.66% to 3,775.995 versus DXY +0.37%: far more than the dollar alone, because spot is also giving back yesterday's post-Fed rally (closed 3,839.83 after the futures settled at 3,801.8; GOLDG2027 is only +0.07% against that settlement)."},
+ {"when": "2026-12-10 15:51 SAST", "source": "Reuters via TradingView", "headline": "Rand under pressure as investors weigh the Fed hike and signals of more tightening", "moves": "USDZAR 17.4250 at 15:31 SAST, rand about 0.4% weaker (as reported, Reuters); engine live 17.443, +0.07% on Yahoo's day, which starts at midnight London."},
+ {"when": "2026-12-10 15:48 SAST", "source": "Reuters via TradingView", "headline": "Dollar edges back toward its 21-month high after the CPI data", "moves": "DXY +0.37% to 105.04; EURUSD -0.40%, GBPUSD -0.34%, AUDUSD -0.18%, while GBPAUD moves only -0.09%: the currency move is mostly dollar strength. About 80% odds of a January hike priced (as reported, Reuters)."},
+ {"when": "2026-12-10 15:30 SAST", "source": "BLS release (headline via Mace News on TradingView)", "headline": "US November CPI in line: -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y", "moves": "Every figure matched the Forex Factory forecast; core y/y up from 2.6%. Gold and Bitcoin jumped on the print and gave it back within minutes (as reported, BeInCrypto); 2-year yield +2bp, 10-year flat (as reported, Mace News)."},
+ {"when": "2026-12-10 15:23 SAST", "source": "CNBC TV18 via TradingView", "headline": "US stock futures slip on Nvidia filing worries ahead of CPI", "moves": "NVDA -0.93% to 131.59, about twice NAS100's -0.42%; NQH2027 -1.35% since its 9 Dec settlement. Rosenblatt cut its NVDA target to $250 from $300 (as reported, TradingView, 14:38 SAST)."},
+ {"when": "2026-12-10 15:16 SAST", "source": "Dow Jones Newswires via TradingView", "headline": "Bitcoin drops back below $50,000 after the Fed hike, with digital-security worries weighing", "moves": "BTCUSD -4.49% to 48,154 on the engine's day versus NAS100 -0.42%: about ten times the equity move, so most of it is crypto-specific (rates plus security worries), not broad risk-off."},
+ {"when": "2026-12-10 14:50 SAST", "source": "TradingView (analyst note) and Reuters via TradingView", "headline": "Evercore ISI starts Anthropic at Outperform ($160 target) after Rosenblatt's Buy ($145); CEO named Time's Person of the Year", "moves": "ANT +2.97% to 121.98 from the 118.47 close while NAS100 is -0.42%: the move is stock-specific. Conflict of interest: Anthropic makes the model writing this desk."},
+ {"when": "2026-12-10 16:37 SAST", "source": "—", "headline": "No specific headline found", "moves": "SPCX +2.08%, GOOGL -1.05%, GS -0.84%, UNP -0.61%."}
 ]
