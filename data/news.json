@@ -1,56 +1,56 @@
 [
- {
-  "when": "2026-12-10 09:42 SAST",
-  "source": "Stocktwits via TradingView",
-  "headline": "Morgan Stanley says SpaceX may need a much larger value lead over Tesla before merger talks restart",
-  "moves": "TSLA closed 349.02 (-4.30%), 0.21 ATR above 344.33 support; SPCX closed 137.98 (+2.11%). Talks ended on Monday (as reported), so the split between the two is the market re-pricing a merger that is off."
- },
- {
-  "when": "2026-12-10 09:06 SAST",
-  "source": "Reuters via TradingView",
-  "headline": "Dollar firms after the Fed's hawkish hike; weak yen keeps traders cautious",
-  "moves": "DXY 104.775 now, +0.12% since the 104.65 close. GBPJPY +0.26% since the close vs GBPUSD +0.07%, so about three quarters of the GBPJPY move is yen weakness (yen at a four-month low, as reported)."
- },
- {
-  "when": "2026-12-10 08:40 SAST",
-  "source": "Reuters via TradingView",
-  "headline": "Rand under pressure as markets weigh the Fed's hike and 2027 path",
-  "moves": "Reuters had USDZAR at 17.39, about 0.2% weaker for the rand than its previous close, at 08:31 SAST (as reported). The desk's Yahoo series shows 17.4231 now, -0.05% against its own 17.43129 close: the two reference closes differ, so the rand's overnight move is small either way."
- },
- {
-  "when": "2026-12-10 08:34 SAST",
-  "source": "Reuters via TradingView",
-  "headline": "Gold slips from a three-week high as markets digest the Fed decision",
-  "moves": "XAUUSD closed 3,839.83 (+2.14%) on 9 Dec (Stooq); TradingView showed 3,763.92 (-1.81%) at about 10:05 SAST, as reported (TradingView, 10:05 SAST). Nearly all of the Fed-day gain is gone; GOLDG2027 3,789.0 now (-0.34% vs its 9 Dec settlement)."
- },
- {
-  "when": "2026-12-10 08:32 SAST",
-  "source": "TradingView",
-  "headline": "Nvidia files its delayed 10-Q and cuts Jensen Huang's salary to $1",
-  "moves": "NVDA closed 132.82 (+2.28%), 0.65 ATR above 124.50; about +2% in extended trading after the filing, as reported (TradingView, 08:32 SAST). The 10-Q also lists four control weaknesses and new legal matters."
- },
- {
-  "when": "2026-12-10 08:30 SAST",
-  "source": "TradingView",
-  "headline": "Nasdaq futures slide about 1% as traders digest the hike and two more pencilled in for 2027",
-  "moves": "NQH2027 26,893.5 now, -1.02% since the close; ESH2027 -0.55%, YMH2027 -0.49%. Tech falls about twice as much as the S&P future, so roughly half the Nasdaq drop is tech-specific on top of the broad move."
- },
- {
-  "when": "2026-12-10 06:37 SAST",
-  "source": "Dow Jones Newswires via TradingView",
-  "headline": "Nscale pauses a US data-centre project serving Anthropic amid a cash crunch",
-  "moves": "ANT closed 118.47 (+1.43%) before the report; no close since, so no measured effect yet. Conflict of interest: Anthropic makes the model writing this."
- },
- {
-  "when": "2026-12-10 05:56 SAST",
-  "source": "Dow Jones Newswires via TradingView",
-  "headline": "Bitcoin drops back below $50,000 after the Fed hike",
-  "moves": "BTCUSD closed 50,420.13 (+6.6%) and is 48,427.25 now (-3.95% since), still below its broken 55,149.57 support: the Fed-day rally failed overnight."
- },
- {
-  "when": "2026-12-09 to 2026-12-10",
-  "source": "\u2014",
-  "headline": "No specific headline found",
-  "moves": "GS +1.24%, NKE +2.53% and META -1.43% on the 9 Dec close, and IYT's slide to 81.22 (from 83.92 on 4 Dec), have no specific headline in the window."
- }
+  {
+    "when": "2026-12-10 09:42 SAST",
+    "source": "Stocktwits via TradingView",
+    "headline": "Morgan Stanley says SpaceX may need a much larger value lead over Tesla before merger talks restart",
+    "moves": "TSLA closed 349.02 (-4.30%), 0.21 ATR above 344.33 support; SPCX closed 137.98 (+2.11%). Talks ended on Monday (as reported), so the split between the two is the market re-pricing a merger that is off."
+  },
+  {
+    "when": "2026-12-10 09:06 SAST",
+    "source": "Reuters via TradingView",
+    "headline": "Dollar firms after the Fed's hawkish hike; weak yen keeps traders cautious",
+    "moves": "DXY 104.775 now, +0.12% since the 104.65 close. GBPJPY +0.26% since the close vs GBPUSD +0.07%, so about three quarters of the GBPJPY move is yen weakness (yen at a four-month low, as reported)."
+  },
+  {
+    "when": "2026-12-10 08:40 SAST",
+    "source": "Reuters via TradingView",
+    "headline": "Rand under pressure as markets weigh the Fed's hike and 2027 path",
+    "moves": "Reuters had USDZAR at 17.39, about 0.2% weaker for the rand than its previous close, at 08:31 SAST (as reported). The desk's Yahoo series shows 17.4231 now, -0.05% against its own 17.43129 close: the two reference closes differ, so the rand's overnight move is small either way."
+  },
+  {
+    "when": "2026-12-10 08:34 SAST",
+    "source": "Reuters via TradingView",
+    "headline": "Gold slips from a three-week high as markets digest the Fed decision",
+    "moves": "XAUUSD closed 3,839.83 (+2.14%) on 9 Dec (Stooq); TradingView showed 3,763.92 (-1.81%) at about 10:05 SAST, as reported (TradingView, 10:05 SAST). Nearly all of the Fed-day gain is gone; GOLDG2027 3,789.0 now (-0.34% vs its 9 Dec settlement)."
+  },
+  {
+    "when": "2026-12-10 08:32 SAST",
+    "source": "TradingView",
+    "headline": "Nvidia files its delayed 10-Q and cuts Jensen Huang's salary to $1",
+    "moves": "NVDA closed 132.82 (+2.28%), 0.65 ATR above 124.50; about +2% in extended trading after the filing, as reported (TradingView, 08:32 SAST). The 10-Q also lists four control weaknesses and new legal matters."
+  },
+  {
+    "when": "2026-12-10 08:30 SAST",
+    "source": "TradingView",
+    "headline": "Nasdaq futures slide about 1% as traders digest the hike and two more pencilled in for 2027",
+    "moves": "NQH2027 26,893.5 now, -1.02% since the close; ESH2027 -0.55%, YMH2027 -0.49%. Tech falls about twice as much as the S&P future, so roughly half the Nasdaq drop is tech-specific on top of the broad move."
+  },
+  {
+    "when": "2026-12-10 06:37 SAST",
+    "source": "Dow Jones Newswires via TradingView",
+    "headline": "Nscale pauses a US data-centre project serving Anthropic amid a cash crunch",
+    "moves": "ANT closed 118.47 (+1.43%) before the report; no close since, so no measured effect yet. Conflict of interest: Anthropic makes the model writing this."
+  },
+  {
+    "when": "2026-12-10 05:56 SAST",
+    "source": "Dow Jones Newswires via TradingView",
+    "headline": "Bitcoin drops back below $50,000 after the Fed hike",
+    "moves": "BTCUSD closed 50,420.13 (+6.6%) and is 48,427.25 now (-3.95% since), still below its broken 55,149.57 support: the Fed-day rally failed overnight."
+  },
+  {
+    "when": "2026-12-09 to 2026-12-10",
+    "source": "—",
+    "headline": "No specific headline found",
+    "moves": "GS +1.24%, NKE +2.53% and META -1.43% on the 9 Dec close, and IYT's slide to 81.22 (from 83.92 on 4 Dec), have no specific headline in the window."
+  }
 ]
