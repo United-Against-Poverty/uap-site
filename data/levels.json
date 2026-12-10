@@ -1,15 +1,21 @@
 [
 {
-"symbol": "FOMC",
-"level": "21:00 SAST",
-"meaning": "Rate decision and projections (forecast 4.25%, previous 4.00%); press conference 21:30",
+"symbol": "USD CPI",
+"level": "15:30 SAST today",
+"meaning": "CPI y/y forecast 3.7% (prev 3.7%), core y/y 2.9% (prev 2.6%): the next test of the hawkish Fed",
 "step": "Macro"
 },
 {
-"symbol": "DIA",
-"level": "508.55",
-"meaning": "30 Sep closing low; a close above repairs the Industrials' two-day break",
-"step": "Dow"
+"symbol": "META",
+"level": "648.45",
+"meaning": "Breakout line on back-up; a close below = fourth upthrust in December",
+"step": "Wyckoff"
+},
+{
+"symbol": "NAS100",
+"level": "26,616.82",
+"meaning": "Repaired November break; a close below undoes the repair (logged test's trigger line)",
+"step": "Wyckoff"
 },
 {
 "symbol": "IYT",
@@ -18,27 +24,27 @@
 "step": "Dow"
 },
 {
-"symbol": "NAS100",
-"level": "26,617",
-"meaning": "Reclaimed level and the logged test's trigger; the close after the Fed decides",
+"symbol": "DIA",
+"level": "508.55",
+"meaning": "30 Sep closing low; a close back above starts a non-confirmation",
+"step": "Dow"
+},
+{
+"symbol": "TSLA",
+"level": "344.33",
+"meaning": "Support 0.21 ATR below the close; a close below = support broken",
 "step": "Wyckoff"
 },
 {
-"symbol": "US30",
-"level": "51,429.33",
-"meaning": "Resistance 0.6 ATR above the live price",
-"step": "Wyckoff"
+"symbol": "GBPUSD",
+"level": "1.3013",
+"meaning": "Support 0.0003 below the close, with UK GDP on Friday",
+"step": "Macro"
 },
 {
 "symbol": "BTCUSD",
 "level": "55,149.57",
-"meaning": "Broken support; today's +6.64% is still below it",
+"meaning": "Broken support the Fed-day rally failed to reach",
 "step": "Wyckoff"
-},
-{
-"symbol": "US CPI",
-"level": "10 Dec 15:30 SAST",
-"meaning": "y/y forecast 3.7% (previous 3.7%); core y/y forecast 2.9% (previous 2.6%)",
-"step": "Macro"
 }
 ]

@@ -1,26 +1,26 @@
 [
 {
-"kind": "Ask yourself",
-"text": "GBPJPY is +1.00% but GBPUSD only +0.43%, so more than half the move is yen weakness, and no headline explains it. Do you read the GBPJPY row as a pound view or a yen view today, and does that change how you would use it?"
-},
-{
-"kind": "Ask yourself",
-"text": "Nasdaq futures were -1.12% at 12:31 SAST and NAS100 is +0.38% now. Was the premarket selling real supply or thin overnight trade? What would tonight's close have to look like for you to call it absorption?"
-},
-{
-"kind": "Ask yourself",
-"text": "DIA is above 508.55 live after two closes below it. If it closes above tonight, is that a failed break (bullish) or just noise around a line? How many closes would you want?"
-},
-{
 "kind": "Review",
-"text": "NAS100 test (logged 21 Nov, triggered 23 Nov at 26,746.10, invalid 25,800): -0.06R on the 8 Dec close, alive. US30 repair test (logged 27 Nov, triggered 1 Dec at 50,935.33, invalid 48,876): -0.10R on the 8 Dec close; live it is above entry, but scoring waits for tonight's close. USDZAR pullback test is still waiting for a close below 16.98. No new scenario: nothing is genuinely new versus this morning's London-open read, and new scenarios are logged from closes only."
+"text": "NAS100 counter-trend test (logged 21 Nov, triggered 23 Nov at 26,746.10): the 9 Dec close of 26,852.44 puts it at +0.11R. US30 Dow-repair test (triggered 1 Dec at 50,935.33): -0.10R on the 50,735.17 close. USDZAR pullback scenario: still open, its trigger (a close below 16.98) not met at 17.43129. No new scenario: nothing genuinely new, and CPI is hours away."
+},
+{
+"kind": "Ask yourself",
+"text": "META's margin over 648.45 went from 0.46 ATR to 0.1 ATR in one day. Was 9 Dec's volume lighter than on the breakout day? If yes, the back-up is constructive; if heavier, what does that say?"
+},
+{
+"kind": "Ask yourself",
+"text": "Overnight, NQH2027 fell 1.02% but ESH2027 only 0.55% and YMH2027 0.49%, while BTCUSD fell 3.95% and gold gave back about 2% (as reported). Is that one story (real yields up after the 2027 dots) or three? Which of those moves would CPI confirm or reverse?"
+},
+{
+"kind": "Ask yourself",
+"text": "GBPJPY rose 0.26% overnight but GBPUSD only 0.07%: if most of the move is yen weakness at a four-month low, how close is the yen to the level where Japan has intervened before, and what would that do to GBPJPY?"
 },
 {
 "kind": "Data note",
-"text": "Live read: rows are as of 16:50-16:51 SAST and provisional until the close. 10Y and other yields for 9 Dec are Cboe fills (the Treasury has not published). Spot gold: no Twelve Data key; history from Stooq to 8 Dec (319 days); Stooq was not re-read because no new completed day exists since this morning's import; live spot 3,794.12 from gold-api.com agrees with Swissquote (3,796.58) and TradingView (3,795.35). No FRED key (credit spread, broad dollar, breakevens skipped). 8 Dec cash closes cited and matching for US30 (50,738.80), SPX500 (7,257.08), DXY (104.74) and VIX (21.83) (portfolio-terminal.com); NAS100's 8 Dec cash close is not web-cited. Index futures roll to March contracts tomorrow, 10 Dec."
+"text": "BLS API daily limit reached, so no payrolls, unemployment or CPI history in the macro block this run; no FRED key (credit spread, broad dollar and breakevens from FRED skipped; the breakeven shown is Treasury nominal minus real). Live spot gold (gold-api.com) returned 404, so 'now' gold is TradingView's 3,763.92 as reported. Spot gold history from Stooq through 9 Dec (40 rows read this run, SHA-256 checked); Stooq's close can differ from TradingView's by a few dollars, and the spot-futures basis (-0.99%) reflects settlement timing around the Fed. Cash closes were not cited as levels on the web; the % changes match (Stocktwits via TradingView: Dow -0.01%, S&P +0.01%). The Fed actual is from the Federal Reserve statement; the 2027 dots are as reported (Reuters via TradingView). Reference futures rolled to March 2027 contracts today."
 },
 {
 "kind": "Data note",
-"text": "TradingView watchlist check: the same 23 symbols, but the first group is now titled 'GOLD, DOLLAR & INDEX' (desk: 'Index, bond & alternative') and lists XAUUSD, DXY, US10Y (desk: XAUUSD, US10Y, DXY). The desk publishes on the engine's list. News sources: investing.com was rate-limited by the fetch service, and BNN Bloomberg, Invezz and Anadolu could not be fetched; headlines from those are cited by title only or left out."
+"text": "Watchlist check: TradingView now names the first group 'GOLD, DOLLAR & INDEX' and lists DXY before US10Y; the engine still uses 'Index, bond & alternative' with US10Y before DXY. The 23 symbols are the same. TradingView's news list in the watchlist only reached back to 03:38 SAST, so headlines from the US session itself are thin; previews were read above the paywall only."
 }
 ]

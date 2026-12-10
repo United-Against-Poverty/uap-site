@@ -1,21 +1,21 @@
 [
 {
 "asof": "2026-12-09",
-"headline": "Live at 16:51 SAST, 21 minutes into the US session: the premarket dip has reversed (US30 +0.41%, NAS100 +0.38%) and DIA is trading back above its 508.55 September low, but the backdrop is still RISK-OFF and the Fed is expected to raise rates at 21:00 SAST, so nothing counts until the close and there is nothing to do.",
+"headline": "As of 10:08 SAST, before the US open, read of the Wednesday 9 Dec close: the Fed raised rates by 0.25 point to 4-4.25% (12-0) and the cash indices closed flat (US30 -0.01%, SPX500 +0.01%), but DIA closed below its 508.55 September low for a fourth day, the backdrop is still RISK-OFF and Nasdaq futures are 1.02% lower since the close with CPI due at 15:30 SAST, so there is nothing to do.",
 "backdrop": "RISK-OFF",
-"vix": 21.39,
+"vix": 20.73,
 "dollar_up": true,
 "yield10_up": false,
 "vix_above_20": true,
-"dow": "DOWN (secondary, both)",
-"prepared": "2026-12-09 16:51 SAST",
-"generated": "2026-12-09 16:51 SAST",
-"us_cash": "open",
-"last_close": "2026-12-08",
-"basis": "LIVE intraday, prices as of 2026-12-09 16:51 SAST",
-"lesson": "A live move a few hours before a scheduled decision is the market's guess about the decision; let the first close after the event, not the intraday print, decide whether a level held.",
-"top_setup": "nothing to do",
-"biggest_risk": "The FOMC at 21:00 SAST (forecast 4.25% from 4.00%, a hike) and its projections: a hawkish set would hit the dollar-up, VIX-above-20 backdrop again just before tomorrow's 15:30 SAST CPI.",
+"dow": "NOT CONFIRMED",
+"prepared": "2026-12-10 10:08 SAST",
+"generated": "2026-12-10 10:08 SAST",
+"us_cash": "closed",
+"last_close": "2026-12-09",
+"basis": "last cash close 2026-12-09 (biggest weight); 'now' shows moves since, as of 2026-12-10 10:08 SAST",
+"lesson": "A breakout is proven by its back-up: META came back to 648.45 and closed only 0.1 ATR above it (651.17), so the line held, but a hold by that thin a margin is a tie, not a sign of strength, until a later close moves away from it.",
+"top_setup": "nothing to do (closest: META, holding 648.45 by 0.1 ATR on its back-up; still only two layers against a RISK-OFF backdrop, with CPI today)",
+"biggest_risk": "US CPI at 15:30 SAST today (CPI y/y forecast 3.7%, previous 3.7%; core y/y forecast 2.9%, previous 2.6%) lands the day after a Fed that hiked and, as reported, pencilled in two more hikes for 2027: a hot print would hit NAS100 (NQH2027 already -1.02% since the close), gold and the names sitting on their lines, META (648.45) and TSLA (344.33).",
 "us_holiday": "",
 "us_early_close": "",
 "us_next_holiday": "2026-12-25",
@@ -23,6 +23,6 @@
 "test_phase": "practice",
 "test_session": null,
 "test_sessions": 251,
-"test_days_to_start": 23
+"test_days_to_start": 22
 }
 ]

@@ -2,19 +2,19 @@
 {
 "key": "real10",
 "label": "10Y real yield (TIPS)",
-"value": 2.88,
+"value": 2.81,
 "unit": "%",
-"date": "2026-12-08",
-"change": 25,
+"date": "2026-12-09",
+"change": 15,
 "change_unit": "bp over 20 days",
 "source": "US Treasury real (TIPS) par yield curve"
 },
 {
 "key": "curve",
 "label": "2s10s curve",
-"value": 18,
+"value": 14,
 "unit": "bp",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "change": null,
 "change_unit": "",
 "source": "US Treasury par yields"
@@ -22,51 +22,11 @@
 {
 "key": "breakeven",
 "label": "10Y breakeven (approx.)",
-"value": 2.13,
+"value": 2.11,
 "unit": "%",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "change": null,
 "change_unit": "",
 "source": "US Treasury (nominal minus real)"
-},
-{
-"key": "payrolls_change_k",
-"label": "Nonfarm payrolls, change",
-"value": -6,
-"unit": "k",
-"date": "November 2026",
-"change": null,
-"change_unit": "",
-"source": "US Bureau of Labor Statistics"
-},
-{
-"key": "unemployment_rate",
-"label": "Unemployment rate",
-"value": 4.0,
-"unit": "%",
-"date": "November 2026",
-"change": null,
-"change_unit": "",
-"source": "US Bureau of Labor Statistics"
-},
-{
-"key": "cpi_mom",
-"label": "CPI, month on month",
-"value": 0.4,
-"unit": "%",
-"date": "October 2026",
-"change": null,
-"change_unit": "",
-"source": "US Bureau of Labor Statistics"
-},
-{
-"key": "earnings_yoy",
-"label": "Average hourly earnings, y/y",
-"value": 3.0,
-"unit": "%",
-"date": "November 2026",
-"change": null,
-"change_unit": "",
-"source": "US Bureau of Labor Statistics"
 }
 ]
