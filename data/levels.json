@@ -6,39 +6,45 @@
 "step": "Dow"
 },
 {
-"symbol": "US30",
-"level": "48,876",
-"meaning": "Invalidation of the open long test (Dow repair)",
-"step": "Decision"
-},
-{
 "symbol": "NAS100",
 "level": "25,800",
-"meaning": "Invalidation of the open long test (SC test)",
+"meaning": "Stop of the open long test; a close below stops it",
 "step": "Decision"
 },
 {
-"symbol": "NAS100",
-"level": "24,910.48",
-"meaning": "Support: the November low area, the secondary-test zone",
+"symbol": "US30",
+"level": "48,876",
+"meaning": "Stop of the open long test; a close below stops it",
+"step": "Decision"
+},
+{
+"symbol": "META",
+"level": "648.45",
+"meaning": "Breakout line; a close above is a fourth hold",
 "step": "Wyckoff"
 },
 {
-"symbol": "NVDA",
-"level": "124.50",
-"meaning": "Support, 0.09 ATR below the close",
+"symbol": "XOM",
+"level": "156.67",
+"meaning": "Broken support; a close below confirms the oil-driven break",
 "step": "Wyckoff"
 },
 {
-"symbol": "GBPUSD",
-"level": "1.3013",
-"meaning": "Support; now below it, provisional until a close",
+"symbol": "GOOGL",
+"level": "262.73",
+"meaning": "Support 0.25 ATR below the live price",
+"step": "Wyckoff"
+},
+{
+"symbol": "US10Y",
+"level": "4.85",
+"meaning": "Support; a close below says growth fear is winning",
 "step": "Macro"
 },
 {
 "symbol": "USD",
 "level": "21:00 SAST",
-"meaning": "FOMC member Waller speaks (medium impact)",
+"meaning": "FOMC member Waller speaks: the dollar, gold and NAS100 react",
 "step": "Macro"
 }
 ]

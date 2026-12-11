@@ -28,5 +28,55 @@
 "change": null,
 "change_unit": "",
 "source": "US Treasury (nominal minus real)"
+},
+{
+"key": "payrolls_change_k",
+"label": "Nonfarm payrolls, change",
+"value": -6,
+"unit": "k",
+"date": "November 2026",
+"change": null,
+"change_unit": "",
+"source": "US Bureau of Labor Statistics"
+},
+{
+"key": "unemployment_rate",
+"label": "Unemployment rate",
+"value": 4.0,
+"unit": "%",
+"date": "November 2026",
+"change": null,
+"change_unit": "",
+"source": "US Bureau of Labor Statistics"
+},
+{
+"key": "cpi_yoy",
+"label": "CPI, year on year",
+"value": 3.7,
+"unit": "%",
+"date": "November 2026",
+"change": null,
+"change_unit": "",
+"source": "US Bureau of Labor Statistics"
+},
+{
+"key": "cpi_mom",
+"label": "CPI, month on month",
+"value": -0.1,
+"unit": "%",
+"date": "November 2026",
+"change": null,
+"change_unit": "",
+"source": "US Bureau of Labor Statistics"
+},
+{
+"key": "earnings_yoy",
+"label": "Average hourly earnings, y/y",
+"value": 3.0,
+"unit": "%",
+"date": "November 2026",
+"change": null,
+"change_unit": "",
+"source": "US Bureau of Labor Statistics"
 }
 ]

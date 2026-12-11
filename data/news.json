@@ -1,50 +1,10 @@
 [
- {
-  "when": "2026-12-11 ~10:00 SAST",
-  "source": "Reuters via TradingView (preview)",
-  "headline": "Stocks slide on AI financing worries, boosting US bonds",
-  "moves": "Overnight follow-through: NQH2027 -1.16% and ESH2027 -0.71% since the close versus YMH2027 -0.51%, so tech is leading the selling again; US10Y eased to 4.871% (as reported, TradingView 10:25 SAST) from the 4.93% Treasury close as bonds were bought."
- },
- {
-  "when": "2026-12-11 ~09:30 SAST",
-  "source": "Reuters via TradingView (preview)",
-  "headline": "Dollar reigns supreme as investors sour on AI trade",
-  "moves": "DXY closed 105.67 (+0.97%) on 10 Dec, its seventh weekly gain in a row (as reported); overnight it paused (now 105.218, -0.43%). GBPUSD now 1.2955 and AUDUSD 0.6519 are both below support (provisional). GBPJPY is flat overnight (-0.03% as reported) while GBPUSD is +0.29%, so the yen gained about as much as sterling against the dollar (roughly 0.3%)."
- },
- {
-  "when": "2026-12-11 ~09:00 SAST",
-  "source": "Reuters via TradingView (preview)",
-  "headline": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
-  "moves": "XAUUSD fell 4.07% to 3,683.58 on 10 Dec while DXY rose 0.97%: the dollar and the hawkish Fed explain the fall better than risk appetite (stocks fell too). Now 3,710.91 (+0.74%). Spot down 3.3% on the week (as reported)."
- },
- {
-  "when": "2026-12-11 morning SAST",
-  "source": "TradingView News (read in full)",
-  "headline": "Dow plunges nearly 1,600 points as price pressures trigger broad selloff",
-  "moves": "US30 -3.13% to 49,148.59, SPX500 -2.91% to 7,046.57, NAS100 -3.25% to 25,980.12 (engine; US30 and SPX500 match the article). Breadth: 29 of 30 Dow stocks fell (as reported). GS -3.13% and UNP -2.89% show financials and transports fell as much as tech; IYT closed 0.06 above 78.52."
- },
- {
-  "when": "2026-12-11 morning SAST",
-  "source": "TradingView News (read in full)",
-  "headline": "Anthropic's $45 billion data-centre project hits a roadblock as AI financing fears spread",
-  "moves": "Likely cause of the AI leg: NVDA -5.46% to 125.57, GOOGL -3.74%, ANT -1.92% to 116.20 (conflict of interest: Anthropic makes the model writing this). META held (-0.28%). Nscale's pause and the stock moves of Nebius and CoreWeave are as reported."
- },
- {
-  "when": "2026-12-11 morning SAST",
-  "source": "Dow Jones Newswires via TradingView (headline only)",
-  "headline": "Bitcoin below $47,000 as Fed rate hike sends risk assets tumbling",
-  "moves": "BTCUSD -7.03% to 46,876.63 on 10 Dec, more than twice the Nasdaq's fall: still trading as high-beta risk. Now 46,333.61 (-1.16%)."
- },
- {
-  "when": "2026-12-10 (US session)",
-  "source": "TradingView News (as reported)",
-  "headline": "Fed raised rates 25bp to 4.00-4.25% on 9 Dec; November CPI 3.7% y/y, core 2.9%, as forecast",
-  "moves": "The macro backdrop to all of the above: VIX closed 26.23 (from 20.73) and DXY +0.97%. CPI figures are as reported; the BLS API was at its daily limit, so they were not checked against the release."
- },
- {
-  "when": "\u2014",
-  "source": "\u2014",
-  "headline": "No specific headline found",
-  "moves": "SPCX +0.9% to 139.22 against the selloff (a Stocktwits headline mentions Tesla-merger fallout, not read); XOM -1.41% (only a project-approval headline, not a cause of the move); USDZAR now 17.5589, a weaker rand that fits the risk-off dollar but has no specific headline (Reuters says the rand was flat, as reported)."
- }
+ {"when": "2026-12-11 16:37 SAST", "source": "Reuters via TradingView (preview)", "headline": "Gold rebounds from a one-week low as the dollar and Treasury yields ease; still set for a weekly loss on rate-hike bets", "moves": "XAUUSD +0.81% live (3,713.29) while DXY is -0.33% and the 10Y is about 5bp lower (4.875%): the move lines up with the softer dollar and lower yields. Feb gold futures are -0.07%, so most of spot's rise is recovering ground lost overnight; provisional until the close."},
+ {"when": "2026-12-11 16:32 SAST", "source": "Reuters via TradingView (preview)", "headline": "Wall Street opens subdued: chip stocks recoup some of Thursday's losses, but AI-financing doubts and rate-hike risk cap buying", "moves": "Dow opened -179.6 at 48,968.95 (Reuters) and is now flat at 49,154.39 (+0.01%); NAS100 +0.05%, SPX500 -0.04%. NVDA is -0.53% live after +1.09% pre-open (as reported, Invezz), so the chip rebound has faded so far."},
+ {"when": "2026-12-11 16:25 SAST", "source": "dpa-AFX via TradingView (preview); Dow Jones via TradingView", "headline": "Crypto stays under pressure from quantum-computing fears and the hawkish Fed", "moves": "BTCUSD -2.01% (45,934), WEAK, while equity indices are flat: the selling here is crypto-specific on top of the rate story. Dow Jones had Bitcoin at $46,749 at 15:37 SAST (as reported)."},
+ {"when": "2026-12-11 16:28 SAST", "source": "TradingView (analyst note)", "headline": "Wells Fargo starts Tesla at Equal-Weight with a $345 target", "moves": "TSLA -0.28% (346.89), sitting 0.12 ATR above its 344.33 support, almost exactly at the new target. A small move: the note confirms a range rather than a direction."},
+ {"when": "2026-12-11 15:49 SAST", "source": "Reuters via TradingView (preview)", "headline": "Sterling recovers part of Thursday's 1.1% fall against the dollar but heads for a second weekly loss", "moves": "GBPUSD +0.17% on TradingView (Reuters had +0.3% at $1.2945), in step with EURUSD +0.32% and AUDUSD +0.22%: a broad dollar pullback, not a sterling story. GBPJPY -0.10% while GBPUSD +0.17%, so the yen is firmer still (BOJ hike expected next week, as reported)."},
+ {"when": "2026-12-11 15:12 SAST", "source": "Barron's (Dow Jones) via TradingView (preview)", "headline": "Exxon and Chevron slide as oil drops about 4.5% on hopes of de-escalation in the Iran conflict", "moves": "XOM -4.44% live (153.86), 0.85 ATR under its 156.67 support; Brent $86.12 and WTI $78.13 pre-open (as reported). Lower oil also eases inflation fears, which fits the lower 10Y and firmer gold."},
+ {"when": "2026-12-11 15:12 SAST", "source": "Reuters via TradingView (preview); Dow Jones Market Talk", "headline": "Dollar heads for a seventh weekly gain on safe-haven demand, but gives back part of Thursday's jump; Monex calls it stretched", "moves": "DXY -0.33% live (105.325) after a 21-month high of 105.762 on Thursday (as reported, Dow Jones); USDZAR -0.64% on TradingView. Fed speakers Waller, Cook and Goolsbee are due before the weekend (as reported)."},
+ {"when": "—", "source": "—", "headline": "No specific headline found", "moves": "META +2.64% (back 0.68 ATR over 648.45), GOOGL -2.48%, NKE +1.89% and SPCX -1.50%: no news found that explains these moves. An analyst note naming META and GOOGL as AI winners (as reported, Stocktwits) does not explain why they moved in opposite directions."}
 ]

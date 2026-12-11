@@ -1,22 +1,26 @@
 [
 {
 "kind": "Ask yourself",
-"text": "Gold fell 4.07% on the same day stocks fell about 3% and DXY rose 0.97%. Which signal would have told you in advance that gold would not hedge: the Fed hike, the dollar trend or the crowded spec positioning?"
+"text": "The averages are flat but XOM is -4.44% and META +2.64%. If you only watched US30, would you have known oil fell 4.5%? Which three symbols would you check first after a big move in crude?"
 },
 {
 "kind": "Ask yourself",
-"text": "The news says the AI selloff is about financing, not demand (Nscale's pause, as reported). NVDA lost 5.46% but META only 0.28%. Does the market separate companies that fund AI from their own cash flow from those that need debt?"
+"text": "Today's news row says oil fell on Iran de-escalation hopes and gold rose on lower yields and a softer dollar. Both are likely causes, not proven ones: what would you look at on the chart to test them (timing of the move, the 10Y, DXY)?"
 },
 {
 "kind": "Ask yourself",
-"text": "IYT is 0.06 above 78.52. Would you call a close at 78.50 a confirmation, or wait for a decisive break? Write your rule down before today's close."
+"text": "IYT bounced from 0.06 to 1.01% above its line in one session. Does one bounce change the Dow read, or do you wait for a close and a second day?"
 },
 {
 "kind": "Review",
-"text": "US30 long test (logged 27 Nov, triggered 1 Dec at 50,935.33) is at -0.87R on the 10 Dec close; NAS100 long test (logged 21 Nov, triggered 23 Nov at 26,746.10) is at -0.81R. Both are within a third of an ATR of their invalidations. USDZAR pullback test is still untriggered (needs a close below 16.98)."
+"text": "Open long tests, scored on closes only: NAS100 (triggered 23 Nov at 26,746.10, stop 25,800) closed Thursday at 25,980.12, -0.81R; US30 (triggered 1 Dec at 50,935.33, stop 48,876) closed at 49,148.59, -0.87R. Both are close to their stops; tonight's close decides. USDZAR pullback test (needs a close below 16.98) is still waiting. No new scenario: nothing genuinely new since the London-open read."
 },
 {
 "kind": "Data note",
-"text": "Yahoo's 10 Dec FX daily bars close outside their own ranges (for example EURUSD close 1.089206 above its high 1.089052), so FX closes and changes for 10 Dec are unreliable; FX reads lean on the 'now' price and TradingView's overnight change (as reported). US30 and SPX500 closes cross-checked with TradingView News (rounded); NAS100 and DXY cash closes not web-cited. BLS API daily limit: CPI as reported, not checked against the release. No FRED key. XAUUSD from Stooq history (40 rows read, SHA-256 checked) through 10 Dec. TradingView's watchlist now titles the first group 'Gold, Dollar & Index' and lists DXY before US10Y, and calls the crypto group 'Cryptocurrency'; the symbols are the same 23; the desk still reads the engine's order. This is a manual re-run: the 10:03 SAST scheduled run did not publish to the dashboard."
+"text": "Live read: prices as of 16:46 SAST, provisional until the close. US30 and SPX500 10 Dec closes cross-checked against Reuters' opening figures (implied 49,148.55 and 7,046.53; they match); NAS100 and DXY 10 Dec closes not web-cited. Yahoo's 10 Dec FX bars close outside their own range, so the engine's FX day changes (for example GBPUSD -0.88%) are unreliable: the reads quote TradingView's day changes, as reported. Treasury curve for 11 Dec not yet published (Cboe fill). No FRED key. XAUUSD from Stooq (history to 10 Dec, 40 rows read this run); its close cut-off can differ from TradingView's by a few dollars."
+},
+{
+"kind": "Data note",
+"text": "TradingView watchlist check: the same 23 symbols, but the first group is now titled 'GOLD, DOLLAR & INDEX' with DXY before US10Y, and the crypto and currency headings are 'CRYPTOCURRENCY' and 'CURRENCIES'. The desk still reads the engine's list. News from TradingView's watchlist feed (previews, signed in) and WebSearch; Forex Factory news and FXStreet not tried. No specific headline found for GOOGL, META, NKE or SPCX."
 }
 ]

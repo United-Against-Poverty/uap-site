@@ -3,25 +3,25 @@
 "step": 1,
 "lens": "Dow theory",
 "question": "Do the averages agree on the trend?",
-"verdict": "One close away",
+"verdict": "Not confirmed",
 "tone": "warn",
-"what_happened": "The Industrials (DIA) closed at 491.58, 3.34% below their 30 Sep closing low of 508.55. The Transports (IYT) fell to 78.58, just 0.08% (0.06) above their 30 Sep closing low of 78.52. Both secondary trends are DOWN. The sell-off was broad: 29 of 30 Dow stocks fell (TradingView News, as reported), and UNP closed below its 286.25 support.",
-"what_it_means": "DIA has broken; IYT is sitting on the line. Dow theory needs both averages to close below their lows, so this is still a warning, not a signal. But a 0.06 margin is a tie.",
-"lesson": "Breadth: a drop that takes 29 of 30 Dow stocks lower is not a stock story but a market story. Confirmations are usually born on such days, so watch the lagging average, not the headline index.",
-"watch": "An IYT close below 78.52 confirms the downturn. An IYT bounce while DIA stays below 508.55 is a non-confirmation.",
-"asof": "2026-12-10"
+"what_happened": "Live at 16:46 SAST, DIA is 491.75, 3.3% under its 30 Sep closing low of 508.55. IYT is 79.31, 1.01% above its 78.52 low, after closing only 0.06 above it on Thursday. UNP, the transport in the watchlist, is 0.25 ATR under its 286.25 support.",
+"what_it_means": "The Industrials have broken down; the Transports have not, and today they are bouncing away from the line. That is still a warning, not a confirmed downturn, and nothing intraday changes it: only a close does.",
+"lesson": "Non-confirmation cuts both ways. A transports bounce while industrials stay broken is the first ingredient of a failed breakdown, but Hamilton wanted it to persist over days, not hours.",
+"watch": "An IYT close below 78.52 confirms the downturn. A DIA close back above 508.55 with IYT holding would turn the warning into a non-confirmation.",
+"asof": "2026-12-11"
 },
 {
 "step": 2,
 "lens": "Wyckoff",
 "question": "Who is in control, and in which phase?",
-"verdict": "Supply in control",
-"tone": "bad",
-"what_happened": "NAS100 fell 3.25% to 25,980.12 on higher volume than the prior days; NVDA fell 5.46% to 125.57, 0.09 ATR above support 124.50. The trigger, as reported by TradingView and Reuters: Nscale paused a $45bn data-centre build pending financing, and neocloud stocks fell hardest. Gold fell 4.07% with stocks; BTC fell 7.03%.",
-"what_it_means": "The rally from the November lows has failed to hold: wide down bars, closes near lows, nearly everything falling together. That is supply in control. A climax and automatic rally would need a high-volume flush and a sharp bounce; neither has printed.",
-"lesson": "A secondary test (ST) of a selling-climax low should come on lower volume and narrower spread. NAS100's 24,910 area is that test; a wide, heavy bar into it says the November low was not the climax.",
-"watch": "NAS100 at 25,800 (the test's invalidation) and 24,910.48 (support). NVDA at 124.50.",
-"asof": "2026-12-10"
+"verdict": "Pause after markdown",
+"tone": "warn",
+"what_happened": "After Thursday's wide down bars, the cash indices opened lower (Dow -179.6 at 48,968.95, Reuters) and recovered to flat on narrow ranges so far. NVDA dipped under 124.50 and came back above it (live spring mark). XOM broke 156.67 on the oil drop; META is 0.68 ATR above 648.45.",
+"what_it_means": "A narrow day after a wide down day can be the start of a pause (supply drying up) or simply a breather before more markdown. Volume at the close decides which. Under the surface, money is rotating: out of energy as oil falls, into the platforms analysts say can finance AI.",
+"lesson": "Effort versus result: a wide-range, high-volume down day is effort; if the next day's attempt lower gets no result (price closes back near the open on lower volume), selling pressure is being absorbed.",
+"watch": "A close near today's highs on lighter volume than Thursday's would be a first absorption sign; a close below Thursday's lows (NAS100 25,946.64, US30 49,106.27 intraday) means markdown continues.",
+"asof": "2026-12-11"
 },
 {
 "step": 3,
@@ -29,11 +29,11 @@
 "question": "Is the backdrop a headwind or a tailwind?",
 "verdict": "RISK-OFF",
 "tone": "bad",
-"what_happened": "Two of three signals are on: DXY trend up (105.67, +0.97%) and VIX 26.23 above 20; the 10Y yield trend (4.93%) is not. The Fed raised rates 25bp to 4.00-4.25% on 9 Dec and pencilled in two more hikes for 2027 (TradingView News, as reported). November CPI was 3.7% y/y and core 2.9%, matching forecasts (as reported; the BLS API was at its daily limit, so not checked against the release). 10Y real yield 2.8% (+2bp over 20 days); 2s10s +15bp (Treasury).",
-"what_it_means": "Rate fear and a strong dollar together: bonds rallied overnight, but the dollar, not gold, was the haven. That is why gold fell with stocks.",
-"lesson": "Read the dollar first in a hiking cycle: when the Fed is tightening, the dollar is the haven, and dollar-priced assets (gold, BTC, emerging-market FX like ZAR) can fall with stocks.",
-"watch": "FOMC member Waller speaks today at 21:00 SAST (medium impact, USD). The US government funding deadline is today (as reported). Next week's ECB, BoE and BoJ decisions (as reported; the Forex Factory schedule for next week is not published yet).",
-"asof": "2026-12-10"
+"what_happened": "Two of three signals on: the dollar's trend is up (DXY 105.325, 4.44 ATR above 102.49) and the VIX is 26.06. The 10Y is 4.875%, down about 5bp. 10Y real yield 2.8% (+2bp in 20 days), 2s10s +15bp (Treasury, 10 Dec). BLS: November payrolls -6k, unemployment 4.0%, CPI 3.7% y/y. Oil fell about 4.5% on Iran de-escalation hopes (as reported).",
+"what_it_means": "The backdrop is still a headwind. Falling oil and yields take some pressure off inflation fears, which is why gold and the euro bounce, but the dollar has risen seven weeks in a row (as reported, Reuters) and the Fed signalled more hikes. Today's relief is real but small.",
+"lesson": "Oil is a macro input, not just an energy story: a 4.5% drop lowers inflation expectations, pulls yields down and helps gold and bonds, while it hurts XOM directly. One move, opposite effects across the watchlist.",
+"watch": "FOMC member Waller at 21:00 SAST (USD, medium impact); Cook and Goolsbee are also due before the weekend (as reported). Next week's Forex Factory calendar is not published yet; a BOJ hike is expected next week (as reported), which matters for GBPJPY.",
+"asof": "2026-12-11"
 },
 {
 "step": 4,
@@ -41,10 +41,10 @@
 "question": "Do the layers line up enough to act?",
 "verdict": "Nothing to do",
 "tone": "ok",
-"what_happened": "No symbol passes three independent layers. The two open long tests (US30 above 50,908, NAS100 above 26,617) were triggered earlier and are now 0.31 and 0.22 ATR above their invalidations at 48,876 and 25,800. Pre-open futures are lower (NQ -1.16%, YM -0.51%).",
-"what_it_means": "The longs were tests against a RISK-OFF backdrop, and the market is close to stopping them. Letting the invalidation do its job is the lesson, not hoping. No new scenario: nothing genuinely new.",
-"lesson": "Decide your exit before the trigger fires. A test with a written invalidation teaches you something whether it wins or loses; moving the stop teaches nothing.",
-"watch": "Today's closes against 48,876 (US30) and 25,800 (NAS100), and IYT against 78.52.",
-"asof": "2026-12-10"
+"what_happened": "No symbol passes three independent layers that include the backdrop. META's breakout is the only constructive structure, against a RISK-OFF backdrop. The two open long tests (US30 above 50,908, NAS100 above 26,617) are live 0.36 and 0.27 ATR above their stops.",
+"what_it_means": "Standing aside is the position. A flat Friday after a crash day is the moment traders feel they are missing the bounce; the system says wait for a close and a second layer.",
+"lesson": "Decide on closes, not on the first hour: live levels move, and a decision taken at 16:46 SAST on a Friday after a 3% drop is mostly a guess about the weekend.",
+"watch": "Tonight's closes against 25,800 (NAS100), 48,876 (US30), 78.52 (IYT) and 648.45 (META).",
+"asof": "2026-12-11"
 }
 ]
