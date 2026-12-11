@@ -6,45 +6,45 @@
 "step": "Dow"
 },
 {
-"symbol": "DIA",
-"level": "508.55",
-"meaning": "30 Sep closing low; a close back above removes the warning",
+"symbol": "US30",
+"level": "48,876",
+"meaning": "Invalidation of the 27 Nov Dow-repair long test",
 "step": "Dow"
 },
 {
-"symbol": "META",
-"level": "648.45",
-"meaning": "Breakout line; a close more than 0.5 ATR above confirms the back-up held",
-"step": "Wyckoff"
-},
-{
 "symbol": "US30",
-"level": "50,908",
-"meaning": "Trigger of the logged repair test; 48,876 invalidates it",
+"level": "47,998.86",
+"meaning": "Daily support; next level below the close",
 "step": "Wyckoff"
 },
 {
 "symbol": "NAS100",
-"level": "26,617",
-"meaning": "Line of the logged SC test; 25,800 invalidates it",
+"level": "25,800",
+"meaning": "Invalidation of the 21 Nov SC-test long",
 "step": "Wyckoff"
 },
 {
-"symbol": "AUDUSD",
-"level": "0.656",
-"meaning": "Weekly support, 0.11 ATR below the live price",
+"symbol": "NAS100",
+"level": "24,910.48",
+"meaning": "Support at the November climax area; a close below means the climax failed",
+"step": "Wyckoff"
+},
+{
+"symbol": "NVDA",
+"level": "124.50",
+"meaning": "Support 0.09 ATR below the close",
+"step": "Wyckoff"
+},
+{
+"symbol": "DXY",
+"level": "102.49",
+"meaning": "Breakout level 5.2 ATR below: how stretched the dollar is",
 "step": "Macro"
 },
 {
-"symbol": "GBP GDP",
-"level": "11 Dec 09:00 SAST",
-"meaning": "UK GDP m/m (forecast 0.1%, previous 0.2%): GBPJPY, GBPUSD, GBPAUD",
-"step": "Macro"
-},
-{
-"symbol": "Waller",
-"level": "11 Dec 21:00 SAST",
-"meaning": "Fed Governor Waller speaks: DXY, gold, indices",
+"symbol": "USD",
+"level": "21:00 SAST",
+"meaning": "Fed's Waller speaks (medium impact): DXY, gold, NAS100",
 "step": "Macro"
 }
 ]

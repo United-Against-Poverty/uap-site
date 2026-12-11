@@ -1,21 +1,21 @@
 [
 {
 "asof": "2026-12-10",
-"headline": "Live at 16:37 SAST, seven minutes into the US session: November CPI matched every forecast, but the day after a Fed hike the market reads it as keeping more hikes on the table, so the dollar is near its 21-month high (DXY 105.04), gold is down 1.66% and US30 is down 0.94% with DIA still 1.14% under its 508.55 September low; levels only count at the close, and there is nothing to do.",
+"headline": "As of 10:08 SAST, before the US open, read of the Thursday 10 Dec close: CPI matched its forecasts, but the day after the Fed hike all three cash indices fell about 3% (US30 -3.13% to 49,148.59) on AI-financing fears, the VIX jumped to 26.23 and IYT closed only 0.06 above its 78.52 September low, so a Dow downturn is one close from confirmation and there is nothing to do.",
 "backdrop": "RISK-OFF",
-"vix": 22.19,
+"vix": 26.23,
 "dollar_up": true,
 "yield10_up": false,
 "vix_above_20": true,
 "dow": "NOT CONFIRMED",
-"prepared": "2026-12-10 16:37 SAST",
-"generated": "2026-12-10 16:37 SAST",
-"us_cash": "open",
-"last_close": "2026-12-09",
-"basis": "LIVE intraday, prices as of 2026-12-10 16:37 SAST",
-"lesson": "Judge a data release against what is priced, not only against the forecast: CPI hit every consensus number (core 2.9% y/y), yet core rising from 2.6% the day after a hike was enough to push the dollar up and gold, Bitcoin and the Dow down.",
-"top_setup": "nothing to do (closest: META, live 660.10, 0.45 ATR over 648.45, a third session above it, but only a close counts and the backdrop is RISK-OFF)",
-"biggest_risk": "The dollar: DXY is 4.47 ATR above its 102.49 breakout with money markets pricing about an 80% chance of a January hike (as reported, Reuters), and a close near the 21-month high would press gold, Bitcoin, EURUSD (already 4.22 ATR under 1.111) and AUDUSD, which sits only 0.11 ATR above its 0.656 support.",
+"prepared": "2026-12-11 10:08 SAST",
+"generated": "2026-12-11 10:08 SAST",
+"us_cash": "closed",
+"last_close": "2026-12-10",
+"basis": "last cash close 2026-12-10 (biggest weight); 'now' shows moves since, as of 2026-12-11 10:08 SAST",
+"lesson": "Breadth is the tell: a selloff that hits 29 of 30 Dow stocks and both averages at once is how Dow theory confirmations are born, so watch the lagging average (IYT, 0.08% above 78.52), not the headline index.",
+"top_setup": "nothing to do (no symbol passes three layers with the backdrop RISK-OFF and the Dow one close from a confirmed downturn)",
+"biggest_risk": "A close in IYT below 78.52 would confirm the Dow downturn while the backdrop is RISK-OFF; it would likely come with US30 through 48,876 and NAS100 through 25,800, stopping both open long tests (0.31 and 0.22 ATR away).",
 "us_holiday": "",
 "us_early_close": "",
 "us_next_holiday": "2026-12-25",
@@ -23,6 +23,6 @@
 "test_phase": "practice",
 "test_session": null,
 "test_sessions": 251,
-"test_days_to_start": 22
+"test_days_to_start": 21
 }
 ]

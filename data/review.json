@@ -1,26 +1,26 @@
 [
 {
 "kind": "Ask yourself",
-"text": "CPI matched all four forecasts, yet gold fell 1.66% and Bitcoin 4.49%. What was priced before the release, and why did an in-line number move them at all?"
+"text": "IYT closed 0.06 above 78.52. Is that a hold or a tie for an ETF stand-in for the Transports, and would you check the DJTA itself before calling the Dow signal?"
 },
 {
 "kind": "Ask yourself",
-"text": "EURUSD -0.40% and GBPUSD -0.34% while GBPAUD moved only -0.09%: how much of today's currency move is the dollar, and how would you check that before blaming the pound?"
+"text": "Headlines blamed AI financing, yet META (the company Musk said was struggling to borrow, as reported) fell only 0.28% while NVDA fell 5.46% and GOOGL 3.74%. What does it tell you when the named company holds up and its suppliers fall?"
 },
 {
 "kind": "Ask yourself",
-"text": "ANT is up 2.97% on two analyst initiations and a Time cover for its CEO while NAS100 is down 0.42%. Is that information about the business, or attention? (The desk's author is made by Anthropic: weigh this one yourself.)"
+"text": "TSLA's '10% fall' headline arrived this morning, but the drop was on 4-7 Dec (410.65 to 368.12); on Thursday it fell only 0.33%. How often does a headline describe an older move?"
 },
 {
 "kind": "Review",
-"text": "Open tests, provisional on live prices (scored only at the close): US30 repair long (entry 50,935.33, invalid 48,876) about -0.33R at 50,258; NAS100 SC test (entry 26,746.10, invalid 25,800) about -0.01R; USDZAR pullback still waiting for a close below 16.98. No new scenario logged: nothing new versus the London-open read and no intraday levels."
+"text": "Open tests on the 10 Dec close: US30 long (entry 50,935.33, invalid 48,876) is about -0.87R with the close 0.31 ATR above its stop; NAS100 long (entry 26,746.10, invalid 25,800) is about -0.81R, 0.22 ATR from its stop; USDZAR pullback test (needs a close below 16.98) has not triggered. No new scenario logged."
 },
 {
 "kind": "Data note",
-"text": "Live read at 16:37 SAST. Cited 9 Dec closes US30 50,735.14 and SPX500 7,258.08 (Reuters via TradingView, from the open print) match the engine; NAS100 and DXY have no cited close this run. CPI actuals from the BLS release. BLS API hit its daily limit (payrolls and unemployment missing from macro); live spot gold (gold-api.com) returned 404, so spot gold is the Stooq intraday bar, which matches TradingView's 3,776.04; Treasury has not published 10 Dec (Cboe fill); no FRED key. Gold history stored through 9 Dec (Stooq read, 40 rows, SHA-256 checked); Stooq's close can differ from TradingView's by a few dollars. FX day changes are Yahoo's (midnight London) and differ from TradingView's 17:00 New York changes."
+"text": "Yahoo's 10 Dec FX daily bars close outside their own high-low (GBPUSD 1.30504 vs high 1.304989; GBPJPY 210.229 vs 210.205; AUDUSD 0.66008 vs 0.66004), so FX closes and 'since close' moves are unreliable today; FX reads use the live price and TradingView's day change (as reported). BLS API daily limit reached (CPI figures as reported, not from BLS). No FRED key. NAS100 and DXY closes not web-cited (US30 and SPX500 cited, TradingView News, and match). XAUUSD from Stooq to 10 Dec (40 rows read; Stooq's cut-off can differ from TradingView by a few dollars)."
 },
 {
 "kind": "Data note",
-"text": "TradingView watchlist check: same 23 symbols, but the first group is now headed 'Gold, dollar & index' and lists XAUUSD, DXY, US10Y (the engine has 'Index, bond & alternative': XAUUSD, US10Y, DXY), and the crypto group is 'Cryptocurrency'. The desk publishes on the engine's list. News: TradingView headlines covered 14:31-16:33 SAST; earlier European-session headlines were not in the list and were not added. Forex Factory news was not tried."
+"text": "TradingView's watchlist now heads its first group 'GOLD, DOLLAR & INDEX' and orders it XAUUSD, DXY, US10Y; the engine still uses 'Index, bond & alternative' with XAUUSD, US10Y, DXY. Same 23 symbols; the desk publishes on the engine's list. News previews read from TradingView (signed in); Forex Factory news and FXStreet not tried."
 }
 ]

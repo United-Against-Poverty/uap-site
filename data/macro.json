@@ -2,19 +2,19 @@
 {
 "key": "real10",
 "label": "10Y real yield (TIPS)",
-"value": 2.81,
+"value": 2.8,
 "unit": "%",
-"date": "2026-12-09",
-"change": 15,
+"date": "2026-12-10",
+"change": 2,
 "change_unit": "bp over 20 days",
 "source": "US Treasury real (TIPS) par yield curve"
 },
 {
 "key": "curve",
 "label": "2s10s curve",
-"value": 14,
+"value": 15,
 "unit": "bp",
-"date": "2026-12-09",
+"date": "2026-12-10",
 "change": null,
 "change_unit": "",
 "source": "US Treasury par yields"
@@ -22,9 +22,9 @@
 {
 "key": "breakeven",
 "label": "10Y breakeven (approx.)",
-"value": 2.11,
+"value": 2.13,
 "unit": "%",
-"date": "2026-12-09",
+"date": "2026-12-10",
 "change": null,
 "change_unit": "",
 "source": "US Treasury (nominal minus real)"
