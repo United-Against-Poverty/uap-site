@@ -1,26 +1,22 @@
 [
 {
 "kind": "Ask yourself",
-"text": "IYT closed 0.06 above 78.52. Is that a hold or a tie for an ETF stand-in for the Transports, and would you check the DJTA itself before calling the Dow signal?"
+"text": "Gold fell 4.07% on the same day stocks fell about 3% and DXY rose 0.97%. Which signal would have told you in advance that gold would not hedge: the Fed hike, the dollar trend or the crowded spec positioning?"
 },
 {
 "kind": "Ask yourself",
-"text": "Headlines blamed AI financing, yet META (the company Musk said was struggling to borrow, as reported) fell only 0.28% while NVDA fell 5.46% and GOOGL 3.74%. What does it tell you when the named company holds up and its suppliers fall?"
+"text": "The news says the AI selloff is about financing, not demand (Nscale's pause, as reported). NVDA lost 5.46% but META only 0.28%. Does the market separate companies that fund AI from their own cash flow from those that need debt?"
 },
 {
 "kind": "Ask yourself",
-"text": "TSLA's '10% fall' headline arrived this morning, but the drop was on 4-7 Dec (410.65 to 368.12); on Thursday it fell only 0.33%. How often does a headline describe an older move?"
+"text": "IYT is 0.06 above 78.52. Would you call a close at 78.50 a confirmation, or wait for a decisive break? Write your rule down before today's close."
 },
 {
 "kind": "Review",
-"text": "Open tests on the 10 Dec close: US30 long (entry 50,935.33, invalid 48,876) is about -0.87R with the close 0.31 ATR above its stop; NAS100 long (entry 26,746.10, invalid 25,800) is about -0.81R, 0.22 ATR from its stop; USDZAR pullback test (needs a close below 16.98) has not triggered. No new scenario logged."
+"text": "US30 long test (logged 27 Nov, triggered 1 Dec at 50,935.33) is at -0.87R on the 10 Dec close; NAS100 long test (logged 21 Nov, triggered 23 Nov at 26,746.10) is at -0.81R. Both are within a third of an ATR of their invalidations. USDZAR pullback test is still untriggered (needs a close below 16.98)."
 },
 {
 "kind": "Data note",
-"text": "Yahoo's 10 Dec FX daily bars close outside their own high-low (GBPUSD 1.30504 vs high 1.304989; GBPJPY 210.229 vs 210.205; AUDUSD 0.66008 vs 0.66004), so FX closes and 'since close' moves are unreliable today; FX reads use the live price and TradingView's day change (as reported). BLS API daily limit reached (CPI figures as reported, not from BLS). No FRED key. NAS100 and DXY closes not web-cited (US30 and SPX500 cited, TradingView News, and match). XAUUSD from Stooq to 10 Dec (40 rows read; Stooq's cut-off can differ from TradingView by a few dollars)."
-},
-{
-"kind": "Data note",
-"text": "TradingView's watchlist now heads its first group 'GOLD, DOLLAR & INDEX' and orders it XAUUSD, DXY, US10Y; the engine still uses 'Index, bond & alternative' with XAUUSD, US10Y, DXY. Same 23 symbols; the desk publishes on the engine's list. News previews read from TradingView (signed in); Forex Factory news and FXStreet not tried."
+"text": "Yahoo's 10 Dec FX daily bars close outside their own ranges (for example EURUSD close 1.089206 above its high 1.089052), so FX closes and changes for 10 Dec are unreliable; FX reads lean on the 'now' price and TradingView's overnight change (as reported). US30 and SPX500 closes cross-checked with TradingView News (rounded); NAS100 and DXY cash closes not web-cited. BLS API daily limit: CPI as reported, not checked against the release. No FRED key. XAUUSD from Stooq history (40 rows read, SHA-256 checked) through 10 Dec. TradingView's watchlist now titles the first group 'Gold, Dollar & Index' and lists DXY before US10Y, and calls the crypto group 'Cryptocurrency'; the symbols are the same 23; the desk still reads the engine's order. This is a manual re-run: the 10:03 SAST scheduled run did not publish to the dashboard."
 }
 ]

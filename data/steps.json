@@ -4,11 +4,11 @@
 "lens": "Dow theory",
 "question": "Do the averages agree on the trend?",
 "verdict": "One close away",
-"tone": "bad",
-"what_happened": "Industrials (DIA) closed at 491.58, 3.34% below their 30 Sep closing low of 508.55. Transports (IYT) fell to 78.58, only 0.06 (0.08%) above their 30 Sep low of 78.52. UNP, a Dow transport, closed below its own support (284.58 vs 286.25). The selloff was broad: 29 of 30 Dow stocks fell (as reported, TradingView News).",
-"what_it_means": "Both averages are in secondary downtrends and one has already broken its low. Dow theory calls a primary downturn only when the other confirms on a close. Thursday was the closest IYT has come.",
-"lesson": "Non-confirmation is protection until it isn't. For three weeks IYT holding 78.52 kept the signal off; a single wide day removed almost all of that margin. Margins measured in ATR or % tell you how fragile a non-confirmation is.",
-"watch": "An IYT close below 78.52 confirms the downturn. An IYT bounce while DIA stays below 508.55 keeps it a warning.",
+"tone": "warn",
+"what_happened": "The Industrials (DIA) closed at 491.58, 3.34% below their 30 Sep closing low of 508.55. The Transports (IYT) fell to 78.58, just 0.08% (0.06) above their 30 Sep closing low of 78.52. Both secondary trends are DOWN. The sell-off was broad: 29 of 30 Dow stocks fell (TradingView News, as reported), and UNP closed below its 286.25 support.",
+"what_it_means": "DIA has broken; IYT is sitting on the line. Dow theory needs both averages to close below their lows, so this is still a warning, not a signal. But a 0.06 margin is a tie.",
+"lesson": "Breadth: a drop that takes 29 of 30 Dow stocks lower is not a stock story but a market story. Confirmations are usually born on such days, so watch the lagging average, not the headline index.",
+"watch": "An IYT close below 78.52 confirms the downturn. An IYT bounce while DIA stays below 508.55 is a non-confirmation.",
 "asof": "2026-12-10"
 },
 {
@@ -17,10 +17,10 @@
 "question": "Who is in control, and in which phase?",
 "verdict": "Supply in control",
 "tone": "bad",
-"what_happened": "ES, NQ and YM all printed supply bars on 10 Dec (2x volume, close in the bottom quarter). NAS100 fell 3.25% back below 26,000; NVDA closed 0.09 ATR above its 124.50 support and TSLA 0.16 ATR above 344.33. META held its 648.45 breakout by 0.03 ATR after three upthrusts.",
-"what_it_means": "The rally from the 20 Nov lows has failed to hold its gains: that is a test of the lows, not yet a new markdown. The question is whether NAS100 holds above the November climax area (support 24,910.48) on lighter volume.",
-"lesson": "A secondary test (ST) should come on less volume and a narrower range than the climax it tests. Thursday's bars were wide with heavy volume, which says supply is still active: wait for the quieter retest before calling a floor.",
-"watch": "A NAS100 close below 24,910.48 would mean the climax failed. A narrow, low-volume day that holds above it would be the ST the bulls need.",
+"what_happened": "NAS100 fell 3.25% to 25,980.12 on higher volume than the prior days; NVDA fell 5.46% to 125.57, 0.09 ATR above support 124.50. The trigger, as reported by TradingView and Reuters: Nscale paused a $45bn data-centre build pending financing, and neocloud stocks fell hardest. Gold fell 4.07% with stocks; BTC fell 7.03%.",
+"what_it_means": "The rally from the November lows has failed to hold: wide down bars, closes near lows, nearly everything falling together. That is supply in control. A climax and automatic rally would need a high-volume flush and a sharp bounce; neither has printed.",
+"lesson": "A secondary test (ST) of a selling-climax low should come on lower volume and narrower spread. NAS100's 24,910 area is that test; a wide, heavy bar into it says the November low was not the climax.",
+"watch": "NAS100 at 25,800 (the test's invalidation) and 24,910.48 (support). NVDA at 124.50.",
 "asof": "2026-12-10"
 },
 {
@@ -29,10 +29,10 @@
 "question": "Is the backdrop a headwind or a tailwind?",
 "verdict": "RISK-OFF",
 "tone": "bad",
-"what_happened": "Two of three signals are on: DXY 105.67 is above a rising 50-day average and the VIX closed 26.23 (from 20.73). The 10Y did not rise (4.93%). The 10Y real yield is 2.80% (+2bp in 20 days), 2s10s +15bp, breakeven about 2.13% (Treasury). November CPI matched forecasts (3.7% y/y, core 2.9% from 2.6%, as reported; BLS not reached this run). The Fed raised to 4.00-4.25% on 9 Dec and pencilled in two more hikes for 2027, as reported.",
-"what_it_means": "This was not a rates shock: yields were flat while stocks fell 3%. The trigger was credit: a $45 billion AI data-centre build was paused for financing (as reported). With real yields near 2.8%, expensive long-dated projects are harder to fund, and the market is repricing that risk.",
-"lesson": "Read what moved and what did not. Stocks down 3% with the 10Y flat and the dollar up means fear of financing and growth, not of inflation; the dollar, not bonds, was the shelter on the day.",
-"watch": "Today: UK GDP m/m was due at 09:00 SAST (forecast 0.1%, previous 0.2%; actual not yet checked). Fed's Waller speaks at 21:00 SAST (medium impact; moves DXY, gold, NAS100). Next week: SA CPI and an expected BOJ hike (as reported, Reuters); next week's calendar is not published yet.",
+"what_happened": "Two of three signals are on: DXY trend up (105.67, +0.97%) and VIX 26.23 above 20; the 10Y yield trend (4.93%) is not. The Fed raised rates 25bp to 4.00-4.25% on 9 Dec and pencilled in two more hikes for 2027 (TradingView News, as reported). November CPI was 3.7% y/y and core 2.9%, matching forecasts (as reported; the BLS API was at its daily limit, so not checked against the release). 10Y real yield 2.8% (+2bp over 20 days); 2s10s +15bp (Treasury).",
+"what_it_means": "Rate fear and a strong dollar together: bonds rallied overnight, but the dollar, not gold, was the haven. That is why gold fell with stocks.",
+"lesson": "Read the dollar first in a hiking cycle: when the Fed is tightening, the dollar is the haven, and dollar-priced assets (gold, BTC, emerging-market FX like ZAR) can fall with stocks.",
+"watch": "FOMC member Waller speaks today at 21:00 SAST (medium impact, USD). The US government funding deadline is today (as reported). Next week's ECB, BoE and BoJ decisions (as reported; the Forex Factory schedule for next week is not published yet).",
 "asof": "2026-12-10"
 },
 {
@@ -41,10 +41,10 @@
 "question": "Do the layers line up enough to act?",
 "verdict": "Nothing to do",
 "tone": "ok",
-"what_happened": "No symbol passes three independent layers that include the backdrop, the primary trend and risk. Index longs fight a RISK-OFF backdrop; index shorts are 1.1-1.3 ATR above support after a 3% day; DXY is 5.2 ATR extended; FX closes are unreliable today.",
-"what_it_means": "Standing aside is the decision. The two open long tests (US30, NAS100) are near invalidation and will be scored on today's close; no new scenario is logged because the downside case is already what the open tests measure.",
-"lesson": "Do not log a scenario on a level you cannot trust. With the 10 Dec FX closes printing outside their own ranges, any FX trigger today would be built on a bad number.",
-"watch": "Revisit after an IYT close (above or below 78.52) and the US30 (48,876) and NAS100 (25,800) invalidation lines.",
+"what_happened": "No symbol passes three independent layers. The two open long tests (US30 above 50,908, NAS100 above 26,617) were triggered earlier and are now 0.31 and 0.22 ATR above their invalidations at 48,876 and 25,800. Pre-open futures are lower (NQ -1.16%, YM -0.51%).",
+"what_it_means": "The longs were tests against a RISK-OFF backdrop, and the market is close to stopping them. Letting the invalidation do its job is the lesson, not hoping. No new scenario: nothing genuinely new.",
+"lesson": "Decide your exit before the trigger fires. A test with a written invalidation teaches you something whether it wins or loses; moving the stop teaches nothing.",
+"watch": "Today's closes against 48,876 (US30) and 25,800 (NAS100), and IYT against 78.52.",
 "asof": "2026-12-10"
 }
 ]

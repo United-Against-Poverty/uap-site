@@ -8,43 +8,37 @@
 {
 "symbol": "US30",
 "level": "48,876",
-"meaning": "Invalidation of the 27 Nov Dow-repair long test",
-"step": "Dow"
-},
-{
-"symbol": "US30",
-"level": "47,998.86",
-"meaning": "Daily support; next level below the close",
-"step": "Wyckoff"
+"meaning": "Invalidation of the open long test (Dow repair)",
+"step": "Decision"
 },
 {
 "symbol": "NAS100",
 "level": "25,800",
-"meaning": "Invalidation of the 21 Nov SC-test long",
-"step": "Wyckoff"
+"meaning": "Invalidation of the open long test (SC test)",
+"step": "Decision"
 },
 {
 "symbol": "NAS100",
 "level": "24,910.48",
-"meaning": "Support at the November climax area; a close below means the climax failed",
+"meaning": "Support: the November low area, the secondary-test zone",
 "step": "Wyckoff"
 },
 {
 "symbol": "NVDA",
 "level": "124.50",
-"meaning": "Support 0.09 ATR below the close",
+"meaning": "Support, 0.09 ATR below the close",
 "step": "Wyckoff"
 },
 {
-"symbol": "DXY",
-"level": "102.49",
-"meaning": "Breakout level 5.2 ATR below: how stretched the dollar is",
+"symbol": "GBPUSD",
+"level": "1.3013",
+"meaning": "Support; now below it, provisional until a close",
 "step": "Macro"
 },
 {
 "symbol": "USD",
 "level": "21:00 SAST",
-"meaning": "Fed's Waller speaks (medium impact): DXY, gold, NAS100",
+"meaning": "FOMC member Waller speaks (medium impact)",
 "step": "Macro"
 }
 ]

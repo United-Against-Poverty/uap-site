@@ -22,8 +22,8 @@
 "reward_risk": 1.79,
 "live": false,
 "as_of_time": "close 2026-12-10",
-"now": "Now 10:04 SAST: 3,707.51 (+0.65% since the close)",
-"read": "Now 10:04 SAST: 3,707.51 (+0.65% since the close). Spot fell 4.07% to 3,683.58 on 10 Dec (Stooq), its worst day in the window; primary and secondary DOWN (WEAK), inside 3,424.18-4,148.645. Now 3,707.51 (+0.65%, gold-api; Swissquote 3,709.97). Specs are at the short end of their 37-week range (CFTC, 1 Dec)."
+"now": "Now 10:27 SAST: 3,710.91 (+0.74% since the close)",
+"read": "Now 10:27 SAST: 3,710.91 (+0.74% since the close). Spot fell 4.07% to 3,683.58 (Stooq close) the day after the hike: primary and secondary DOWN (WEAK), inside 3,424.18 to 4,148.645. Now 3,710.91 (+0.74%), a small bounce, not a reversal. Specs remain crowded short (CFTC, 1 Dec)."
 },
 {
 "order": 2,
@@ -49,7 +49,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "Closed 4.93% (Treasury, +0.2%) inside 4.85-5.08: no flight into bonds at the close. TradingView shows 4.881% this morning as reported (10:05 SAST), as Asia bought Treasuries."
+"read": "Closed 4.93% (Treasury), inside 4.85 to 5.08; trend MIXED, so the yield signal of the backdrop stays off. Bonds were bid overnight: TradingView shows 4.871% (as reported, 10:25 SAST)."
 },
 {
 "order": 3,
@@ -74,8 +74,8 @@
 "reward_risk": null,
 "live": false,
 "as_of_time": "close 2026-12-10",
-"now": "Now 09:54 SAST: 105.30 (-0.35% since the close)",
-"read": "BREAKOUT over 102.49 (5.2 ATR above): holding above confirms; next resistance none (new high). Now 09:54 SAST: 105.30 (-0.35% since the close). Closed 105.67 (+0.97%), 5.2 ATR above its 102.49 breakout: strong but stretched. Now 105.303 (-0.35%), a small give-back after the close."
+"now": "Now 10:17 SAST: 105.22 (-0.43% since the close)",
+"read": "BREAKOUT over 102.49 (5.2 ATR above): holding above confirms; next resistance none (new high). Now 10:17 SAST: 105.22 (-0.43% since the close). Closed 105.67 (+0.97%), far above its 102.49 breakout (+5.2 ATR): extended. Now 105.218 (-0.43%), a pause after a seven-week run (Reuters via TradingView, as reported)."
 },
 {
 "order": 4,
@@ -101,7 +101,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "Fell 3.13% to 49,148.59 (cited close 49,149): WEAK, 1.32 ATR above support 47,998.86. The 27 Nov long test is 0.31 ATR from its 48,876 invalidation."
+"read": "Fell 3.13% to 49,148.59 (cross-checked: TradingView News 49,149). WEAK, inside 47,998.86 to 51,429.33. 0.31 ATR above the 48,876 invalidation of the open long test."
 },
 {
 "order": 5,
@@ -127,7 +127,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "Fell 3.25% to 25,980.12, the largest index loss: MIXED (primary MIXED, secondary DOWN), 1.31 ATR above support 24,910.48. The 21 Nov long test is 0.22 ATR from 25,800."
+"read": "Fell 3.25% to 25,980.12; secondary DOWN. 0.22 ATR above the 25,800 invalidation of the open long test; support 24,910.48 is the November low area."
 },
 {
 "order": 6,
@@ -153,7 +153,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "Fell 2.91% to 7,046.57 (cited close 7,047): MIXED, 1.1 ATR above support 6,882.66. All 11 sectors fell, as reported."
+"read": "Fell 2.91% to 7,046.57 (cross-checked: TradingView News 7,047). Secondary DOWN, inside 6,882.66 to 7,427.36."
 },
 {
 "order": 7,
@@ -178,8 +178,8 @@
 "reward_risk": 5.69,
 "live": false,
 "as_of_time": "close 2026-12-10",
-"now": "Now 10:04 SAST: 46,297.98 (-1.23% since the close)",
-"read": "Now 10:04 SAST: 46,297.98 (-1.23% since the close). Lost 7.03% to 46,876.63 on 10 Dec and is 1.23% lower again at 46,297.98: WEAK, trading as a leveraged risk asset, not a hedge."
+"now": "Now 10:27 SAST: 46,333.61 (-1.16% since the close)",
+"read": "Now 10:27 SAST: 46,333.61 (-1.16% since the close). Lost 7.03% to 46,876.63, the worst of the risk assets: it still trades as high-beta risk, not a hedge. Now 46,333.61 (-1.16%). Support 40,863.93."
 },
 {
 "order": 8,
@@ -205,7 +205,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "Down 3.13% to 790.64 with financials; 0.63 ATR above support 772.74. Banks fell with the credit worry, not with the curve (2s10s steady at 15bp)."
+"read": "Down 3.13% to 790.64 as financials led the drop; support 772.74 is 0.63 ATR away."
 },
 {
 "order": 9,
@@ -231,7 +231,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "BREAKOUT over 648.45 (0.0 ATR above): holding above confirms; next resistance 771.27. Down only 0.28% to 649.34 on a 3% day: relative strength. But it holds its 648.45 breakout by 0.03 ATR, a tie, after three upthrusts this month."
+"read": "BREAKOUT over 648.45 (0.0 ATR above): holding above confirms; next resistance 771.27. Only -0.28% to 649.34 and still 0.03 ATR above its 648.45 breakout, after three upthrusts there in early December. Relative strength, but the margin is a tie, not a confirmation."
 },
 {
 "order": 10,
@@ -257,7 +257,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "Flat-ish at 347.87 (-0.33%), 0.16 ATR above support 344.33. Its 10% drop came on 4-7 Dec when merger talks ended (410.65 to 368.12), not on Thursday."
+"read": "-0.33% to 347.87, 0.16 ATR above support 344.33 after last week's 10% fall; a close below it breaks the range."
 },
 {
 "order": 11,
@@ -283,7 +283,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "SUPPORT BROKEN 286.25 (0.3 ATR below): reclaim it to repair; next support none (new low). Closed 284.58 (-2.89%), 0.26 ATR below broken support 286.25: a transport stock breaking down beside IYT, which matters for the Dow step."
+"read": "SUPPORT BROKEN 286.25 (0.3 ATR below): reclaim it to repair; next support none (new low). Down 2.89% to 284.58, below support 286.25: a transport stock confirming the IYT weakness in step 1. Merger opposition is in the news (DJN via TradingView)."
 },
 {
 "order": 12,
@@ -309,7 +309,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "Down 3.74% to 271.98: WEAK, 0.84 ATR above support 262.73."
+"read": "Down 3.74% to 271.98; WEAK on both trends. Support 262.73."
 },
 {
 "order": 13,
@@ -335,7 +335,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "Down 1.41% to 161.01, inside 156.67-166.03; it fell less than the market but did not hedge it."
+"read": "-1.41% to 161.01; held up better than the indices. Inside 156.67 to 166.03."
 },
 {
 "order": 14,
@@ -361,7 +361,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "Down 5.46% to 125.57 at the centre of the financing story; only 0.09 ATR above support 124.50. A close below opens the chart with no engine support beneath."
+"read": "Fell 5.46% to 125.57, only 1.07 (0.09 ATR) above support 124.50. The Nscale financing pause hit the AI chain hardest here."
 },
 {
 "order": 15,
@@ -387,7 +387,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "The only UAP10 stock up: +0.90% to 139.22, inside 112.93-147.60. One green day against the tide is a note, not a trend."
+"read": "Rose 0.9% to 139.22, one of only two gainers on the list. Inside 112.93 to 147.60."
 },
 {
 "order": 16,
@@ -413,7 +413,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "Down 1.92% to 116.20; too little history for a trend (status N/A). Conflict of interest: Anthropic makes the model writing this, so treat this line and any ANT headline with full scepticism."
+"read": "Down 1.92% to 116.20; too little history for a trend (N/A). Conflict of interest: Anthropic makes the model writing this, so read every ANT line with full scepticism. The Nscale pause concerns a data centre meant to serve Anthropic (as reported)."
 },
 {
 "order": 17,
@@ -439,7 +439,7 @@
 "live": false,
 "as_of_time": "close 2026-12-10",
 "now": "",
-"read": "Down 3.29% to 34.09: WEAK, 0.92 ATR above support 32.89."
+"read": "Down 3.29% to 34.09, WEAK on both trends; support 32.89."
 },
 {
 "order": 18,
@@ -464,8 +464,8 @@
 "reward_risk": 1.12,
 "live": false,
 "as_of_time": "close 2026-12-10",
-"now": "Now 10:04 SAST: 208.59 (-0.78% since the close)",
-"read": "Now 10:04 SAST: 208.59 (-0.78% since the close). Yahoo's 10 Dec bar closes above its own high (210.229 vs 210.205), so the close is unreliable. Now 208.586, inside 207.081-213.752; TradingView shows -0.03% on the day (as reported, 10:05 SAST)."
+"now": "Now 10:27 SAST: 208.65 (-0.75% since the close)",
+"read": "Now 10:27 SAST: 208.65 (-0.75% since the close). Yahoo's 10 Dec FX close (210.229) is unreliable. Since the true close TradingView shows -0.03% (208.589, as reported 10:25 SAST): flat. Support 207.081."
 },
 {
 "order": 19,
@@ -490,8 +490,8 @@
 "reward_risk": 4.74,
 "live": false,
 "as_of_time": "close 2026-12-10",
-"now": "Now 10:04 SAST: 17.57 (+1.32% since the close)",
-"read": "Now 10:04 SAST: 17.57 (+1.32% since the close). CONSTRUCTIVE trend, but the 10 Dec Yahoo close (17.34457) is suspect: the bar barely moved from its open. Now 17.5738, inside 17.2654-17.7197; TradingView -0.18% on the day as reported. The 19 Nov pullback test still waits for a close below 16.98."
+"now": "Now 10:27 SAST: 17.56 (+1.24% since the close)",
+"read": "Now 10:27 SAST: 17.56 (+1.24% since the close). CONSTRUCTIVE. Yahoo's 10 Dec close (17.34457) is unreliable; the rand sold off with risk: now 17.5589, inside 17.2654 to 17.7197. The open pullback test needs a close below 16.98."
 },
 {
 "order": 20,
@@ -516,8 +516,8 @@
 "reward_risk": 0.72,
 "live": false,
 "as_of_time": "close 2026-12-10",
-"now": "Now 10:04 SAST: 1.986 (+0.46% since the close)",
-"read": "Now 10:04 SAST: 1.986 (+0.46% since the close). Now 1.986, inside 1.955-1.9928; MIXED. Engine close 1.977 is from the same suspect 10 Dec FX feed."
+"now": "Now 10:27 SAST: 1.9875 (+0.53% since the close)",
+"read": "Now 10:27 SAST: 1.9875 (+0.53% since the close). Inside 1.955 to 1.9928; now 1.9875. Both legs fell against the dollar, the Aussie more."
 },
 {
 "order": 21,
@@ -542,8 +542,8 @@
 "reward_risk": 12.15,
 "live": false,
 "as_of_time": "close 2026-12-10",
-"now": "Now 10:04 SAST: 1.2944 (-0.82% since the close), now below support 1.3013 (provisional until a close)",
-"read": "Now 10:04 SAST: 1.2944 (-0.82% since the close), now below support 1.3013 (provisional until a close). Now 1.2944, below support 1.3013 (provisional until a close). The 10 Dec Yahoo close 1.30504 sits above its own high, so ignore the -0.82% 'since close'; TradingView has +0.24% on the day (as reported)."
+"now": "Now 10:26 SAST: 1.2955 (-0.73% since the close), now below support 1.3013 (provisional until a close)",
+"read": "Now 10:26 SAST: 1.2955 (-0.73% since the close), now below support 1.3013 (provisional until a close). Now 1.2955, below support 1.3013 (provisional until a close). Yahoo's 10 Dec close (1.30504) is unreliable; TradingView's prior close (about 1.2911, as reported) was already below that support."
 },
 {
 "order": 22,
@@ -568,8 +568,8 @@
 "reward_risk": null,
 "live": false,
 "as_of_time": "close 2026-12-10",
-"now": "Now 10:04 SAST: 1.0815 (-0.71% since the close)",
-"read": "SUPPORT BROKEN 1.111 (3.1 ATR below): reclaim it to repair; next support none (new low). Now 10:04 SAST: 1.0815 (-0.71% since the close). WEAK and 3.1 ATR below broken support 1.111; now 1.0815. The euro moves inversely to a dollar near its 21-month high."
+"now": "Now 10:26 SAST: 1.083 (-0.57% since the close)",
+"read": "SUPPORT BROKEN 1.111 (3.1 ATR below): reclaim it to repair; next support none (new low). Now 10:26 SAST: 1.083 (-0.57% since the close). WEAK and below broken support 1.111. Now 1.083; TradingView shows +0.56% overnight (as reported) as the dollar paused."
 },
 {
 "order": 23,
@@ -594,8 +594,8 @@
 "reward_risk": 11.39,
 "live": false,
 "as_of_time": "close 2026-12-10",
-"now": "Now 10:04 SAST: 0.6518 (-1.25% since the close), now below support 0.65598 (provisional until a close)",
-"read": "Now 10:04 SAST: 0.6518 (-1.25% since the close), now below support 0.65598 (provisional until a close). WEAK; now 0.6518, below support 0.65598 (provisional until a close). Specs already crowded short (6% of range, CFTC 1 Dec), so squeezes can be sharp."
+"now": "Now 10:26 SAST: 0.6519 (-1.24% since the close), now below support 0.65598 (provisional until a close)",
+"read": "Now 10:26 SAST: 0.6519 (-1.24% since the close), now below support 0.65598 (provisional until a close). Now 0.6519, below support 0.65598 (provisional until a close). Specs crowded short (CFTC), so squeezes can be sharp."
 },
 {
 "order": 24,
@@ -620,8 +620,8 @@
 "reward_risk": 1.53,
 "live": false,
 "as_of_time": "close 2026-12-10",
-"now": "Now 09:54 SAST: 3,718.00 (-0.74% since the close)",
-"read": "Now 09:54 SAST: 3,718.00 (-0.74% since the close). Feb 2027 gold: WEAK like spot, closed 3,745.80. Basis 62.22 (1.69%) is wide because the contract settles hours before spot's close; rolls to Apr 2027 on 26 Jan (46 days).",
+"now": "Now 10:17 SAST: 3,730.20 (-0.42% since the close)",
+"read": "Now 10:17 SAST: 3,730.20 (-0.42% since the close). Feb 2027 gold: WEAK, the same status as spot. Closed 3,745.80, basis +62.22 (1.689%) over spot, approximate (different settle times). Rolls to Apr 2027 on 26 Jan (46 days).",
 "cash": "XAUUSD",
 "basis_pct": 1.689,
 "basis_note": "closes of 2026-12-10; approximate, the contract settles at a different time from the cash close",
@@ -655,8 +655,8 @@
 "reward_risk": 2.16,
 "live": false,
 "as_of_time": "close 2026-12-10",
-"now": "Now 09:54 SAST: 49,364.00 (-0.46% since the close)",
-"read": "Now 09:54 SAST: 49,364.00 (-0.46% since the close). E-mini Dow Mar 2027: WEAK like US30, 49,593 at the close, now 49,364 (-0.46%); basis 444 (0.90%). 98 days to expiry, roll 11 Mar.",
+"now": "Now 10:17 SAST: 49,341.00 (-0.51% since the close)",
+"read": "Now 10:17 SAST: 49,341.00 (-0.51% since the close). E-mini Dow Mar 2027: WEAK like US30; closed 49,593, basis +444.41 (0.904%). Now 49,341 (-0.51%) pre-open.",
 "cash": "US30",
 "basis_pct": 0.904,
 "basis_note": "closes of 2026-12-10; approximate, the contract settles at a different time from the cash close",
@@ -690,8 +690,8 @@
 "reward_risk": 2.57,
 "live": false,
 "as_of_time": "close 2026-12-10",
-"now": "Now 09:54 SAST: 7,071.50 (-0.63% since the close)",
-"read": "Now 09:54 SAST: 7,071.50 (-0.63% since the close). E-mini S&P Mar 2027: WEAK while SPX500 is MIXED. The decision step trusts the cash close; the futures' weaker status is an early warning. Now -0.63%; basis 69.93 (0.99%).",
+"now": "Now 10:17 SAST: 7,065.75 (-0.71% since the close)",
+"read": "Now 10:17 SAST: 7,065.75 (-0.71% since the close). E-mini S&P Mar 2027: WEAK while SPX500 is MIXED. Basis +69.93 (0.992%). The decision step trusts the cash close. Now 7,065.75 (-0.71%).",
 "cash": "SPX500",
 "basis_pct": 0.992,
 "basis_note": "closes of 2026-12-10; approximate, the contract settles at a different time from the cash close",
@@ -725,8 +725,8 @@
 "reward_risk": 1.74,
 "live": false,
 "as_of_time": "close 2026-12-10",
-"now": "Now 09:54 SAST: 26,027.75 (-0.99% since the close)",
-"read": "Now 09:54 SAST: 26,027.75 (-0.99% since the close). E-mini Nasdaq Mar 2027: MIXED like NAS100, now 26,027.75 (-0.99%): the overnight selling is led by tech again. Basis 308 (1.19%).",
+"now": "Now 10:16 SAST: 25,983.25 (-1.16% since the close)",
+"read": "Now 10:16 SAST: 25,983.25 (-1.16% since the close). E-mini Nasdaq Mar 2027: MIXED like NAS100; basis +308.38 (1.187%). Now 25,983.25 (-1.16%), the weakest futures pre-open.",
 "cash": "NAS100",
 "basis_pct": 1.187,
 "basis_note": "closes of 2026-12-10; approximate, the contract settles at a different time from the cash close",
