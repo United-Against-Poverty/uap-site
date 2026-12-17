@@ -1,26 +1,26 @@
 [
 {
 "kind": "Ask yourself",
-"text": "The averages are flat but XOM is -4.44% and META +2.64%. If you only watched US30, would you have known oil fell 4.5%? Which three symbols would you check first after a big move in crude?"
+"text": "The Nasdaq is up 1.39% and the Dow down 0.14% within minutes of the open, with the AI rebound and an Anthropic upgrade in the headlines. If a bounce is this narrow, what would you need to see by the close to call it an automatic rally rather than noise?"
 },
 {
 "kind": "Ask yourself",
-"text": "Today's news row says oil fell on Iran de-escalation hopes and gold rose on lower yields and a softer dollar. Both are likely causes, not proven ones: what would you look at on the chart to test them (timing of the move, the 10Y, DXY)?"
+"text": "Gold \u22121.54%, bitcoin \u22121.78% and the dollar +0.55% all point to rate-hike fear (Reuters cites Fed hike concerns). Are these three separate confirmations or one signal counted three times?"
 },
 {
 "kind": "Ask yourself",
-"text": "IYT bounced from 0.06 to 1.01% above its line in one session. Does one bounce change the Dow read, or do you wait for a close and a second day?"
+"text": "GBPUSD fell 0.58% but EURUSD only 0.33%, and GBPJPY fell less than GBPUSD. How much of the pound's drop is the dollar, and how much is the pound's own story ahead of Thursday's BoE?"
 },
 {
 "kind": "Review",
-"text": "Open long tests, scored on closes only: NAS100 (triggered 23 Nov at 26,746.10, stop 25,800) closed Thursday at 25,980.12, -0.81R; US30 (triggered 1 Dec at 50,935.33, stop 48,876) closed at 49,148.59, -0.87R. Both are close to their stops; tonight's close decides. USDZAR pullback test (needs a close below 16.98) is still waiting. No new scenario: nothing genuinely new since the London-open read."
+"text": "US30 short practice test (logged 14 Dec, triggered at the 15 Dec close 47,713.51): live 47,646.48 is slightly in its favour, but it is scored on completed closes only. A close above 48,993.88 stops it."
+},
+{
+"kind": "Review",
+"text": "USDZAR pullback test (19 Nov) still waits for a close below 16.98; the pair has run away to 17.68896 instead, the cost of waiting for a pullback in a trending pair."
 },
 {
 "kind": "Data note",
-"text": "Live read: prices as of 16:46 SAST, provisional until the close. US30 and SPX500 10 Dec closes cross-checked against Reuters' opening figures (implied 49,148.55 and 7,046.53; they match); NAS100 and DXY 10 Dec closes not web-cited. Yahoo's 10 Dec FX bars close outside their own range, so the engine's FX day changes (for example GBPUSD -0.88%) are unreliable: the reads quote TradingView's day changes, as reported. Treasury curve for 11 Dec not yet published (Cboe fill). No FRED key. XAUUSD from Stooq (history to 10 Dec, 40 rows read this run); its close cut-off can differ from TradingView's by a few dollars."
-},
-{
-"kind": "Data note",
-"text": "TradingView watchlist check: the same 23 symbols, but the first group is now titled 'GOLD, DOLLAR & INDEX' with DXY before US10Y, and the crypto and currency headings are 'CRYPTOCURRENCY' and 'CURRENCIES'. The desk still reads the engine's list. News from TradingView's watchlist feed (previews, signed in) and WebSearch; Forex Factory news and FXStreet not tried. No specific headline found for GOOGL, META, NKE or SPCX."
+"text": "Live read at 16:39 SAST; every level is provisional until the close. BLS API daily limit reached (no payrolls, unemployment or CPI history this run); no FRED key. Treasury yields for 16 Dec are Cboe fills. Spot gold history from Stooq (40 rows read; stored history unchanged, through 15 Dec), and Stooq's cut-off can differ from TradingView's by a few dollars; TradingView shows XAUUSD 3,640.935, the engine 3,639.865. NAS100 and DXY 15 Dec closes not web-cited; US30 and SPX500 cross-checked against Reuters' opening report and match. Retail sales and UK CPI actuals not checked against the official releases. TradingView watchlist check: its first group is now 'GOLD, DOLLAR & INDEX' in the order XAUUSD, DXY, US10Y; the desk still uses 'Index, bond & alternative' with XAUUSD, US10Y, DXY (same symbols). News from TradingView headline previews (signed-in session); no other site was needed."
 }
 ]

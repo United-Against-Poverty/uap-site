@@ -199,11 +199,44 @@ footer b{color:var(--ink)}
 @media(max-width:340px){.r{grid-template-columns:minmax(min-content,1fr) auto 62px}.r>:nth-child(2){display:none}}
 </style>
 
+<style>
+.uapnav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:4px;overflow-x:auto;background:#0a0f10;border-bottom:1px solid #243134;padding:6px max(5vw,16px,env(safe-area-inset-left,0px));padding-top:calc(6px + env(safe-area-inset-top,0px));font:600 14px Inter,system-ui,sans-serif;scrollbar-width:none}
+.uapnav::-webkit-scrollbar{display:none}
+.uapnav a{flex:none;color:#93a4a6;text-decoration:none;padding:10px 14px;border-radius:999px;min-height:40px;display:flex;align-items:center}
+.uapnav a:hover{color:#e6eeee}
+.uapnav a[aria-current=page]{background:#5fe0d0;color:#06201e}
+.uapnav img{width:28px;height:28px;border-radius:6px;margin-right:6px;flex:none}
+#uapview{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#0a0f10}
+#uapview iframe{border:0;width:100%;height:100%;display:block;background:#0a0f10}
+body.uapin{overflow:hidden}
+</style>
+<nav class="uapnav" aria-label="UAP"><img src="assets/uap-mark.jpg" alt=""><a href="#home" data-v="home">Home</a><a href="#desk" data-v="desk">Desk newsletter</a><a href="#geopolicy" data-v="geopolicy">Geopolicy Reader</a><a href="#flex" data-v="flex">UAP Flex</a></nav>
+<div id="uapview" hidden></div>
+<script>
+{
+const V={desk:'desk/',geopolicy:'geopolicy/',flex:'geopolicy/#flex'};
+const box=document.getElementById('uapview'),nav=document.querySelector('.uapnav'),fr={};
+function show(){
+ const v=location.hash.slice(1);
+ const inView=Object.prototype.hasOwnProperty.call(V,v);
+ nav.querySelectorAll('a').forEach(a=>a.setAttribute('aria-current',(inView?a.dataset.v===v:a.dataset.v==='home')?'page':'false'));
+ box.hidden=!inView;document.body.classList.toggle('uapin',inView);
+ if(!inView){if(v==='home')scrollTo(0,0);return}
+ box.style.top=nav.getBoundingClientRect().bottom+'px';
+ const key=v==='flex'?'geopolicy':v;
+ if(!fr[key]){const f=document.createElement('iframe');f.title=v;f.src=V[key];fr[key]=f;box.appendChild(f);}
+ for(const k in fr)fr[k].hidden=k!==key;
+ if(v==='flex'){try{fr.geopolicy.contentWindow.location.hash='flex'}catch(e){fr.geopolicy.src=V.flex}}
+ else if(v==='geopolicy'){try{fr.geopolicy.contentWindow.scrollTo(0,0);fr.geopolicy.contentWindow.history.replaceState(null,'',V.geopolicy)}catch(e){}}
+}
+addEventListener('hashchange',show);addEventListener('resize',()=>{if(!box.hidden)box.style.top=nav.getBoundingClientRect().bottom+'px'});show();
+}
+</script>
 <div class="tape" aria-hidden="true"><span class="asof" id="asof"></span><div class="vp"><div class="track" id="tape" data-v="60"></div></div></div>
 
 <header class="top gut"><div class="wrap bar">
 <a class="logo" href="#watchlist" aria-label="United Against Poverty, UAP Website"><img src="assets/uap-mark.jpg" alt="" width="44" height="44"><span class="wm"><span class="u">United</span> <span class="a">Against</span> <span class="p">Poverty</span><small>UAP Website</small></span></a>
-<form class="search" id="sform" role="search"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 4 4"/></svg><input id="q" type="search" list="symlist" placeholder="Search NAS100, Nasdaq, NQ, gold, cable… ( / )" aria-label="Search the watchlist by symbol, name or abbreviation" autocomplete="off" enterkeyhint="search"><datalist id="symlist"></datalist></form>
+<form class="search" id="sform" role="search"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 4 4"/></svg><input id="q" type="search" list="symlist" placeholder="Search NAS100, Nasdaq, NQ, gold, cable… ( / )" aria-label="Search the watchlist by symbol, name or abbreviation" autocomplete="off" enterkeyhint="search"><datalist id="symlist"></datalist></form><label class="afil"><select id="asel" aria-label="Read everything about one asset"><option value="">Read one asset…</option></select></label>
 <nav class="links" aria-label="Sections"><a href="#watchlist">Watchlist</a><a href="#futures">Futures</a><a href="#method">Method</a><a href="#rules">Engine rules</a><a href="#library">Library</a><a href="#newsletter">2027 test</a></nav>
 </div></header>
 
@@ -238,7 +271,7 @@ footer b{color:var(--ink)}
 <section class="card read" aria-label="Today's read">
 <div class="ch"><h3>Today's read</h3><span class="meta" id="nTime"></span></div>
 <ol id="nLines"></ol>
-<div class="go"><a class="pill ghost" href="desk/">Open the UAP Terminal Desk Newsletter</a></div>
+<div class="go"><a class="pill ghost" href="#desk">Open the UAP Terminal Desk Newsletter</a></div>
 </section>
 <section class="card read cal" aria-label="This week's calendar">
 <div class="ch"><h3>This week's calendar</h3><span class="meta">High impact and holidays · SAST</span></div>
@@ -376,14 +409,14 @@ footer b{color:var(--ink)}
 <li><span>Instagram</span><a href="https://www.instagram.com/moshate_wyckoff/">@moshate_wyckoff</a></li>
 <li><span>Elsewhere</span><b>@moshate</b></li>
 </ul>
-<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px"><a class="pill" href="desk/">Open the UAP Terminal Desk Newsletter</a><a class="pill ghost" href="mailto:moshatewerk266@gmail.com">Email Moshate</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px"><a class="pill" href="#desk">Open the UAP Terminal Desk Newsletter</a><a class="pill ghost" href="mailto:moshatewerk266@gmail.com">Email Moshate</a></div>
 </div>
 </div></section>
 
 <footer class="gut"><div class="wrap">
 <div><b>United Against Poverty · UAP Website</b><br>Moshate Letlela · <a href="tel:+26659043996">+266 5904 3996</a> · <a href="mailto:moshatewerk266@gmail.com">moshatewerk266@gmail.com</a> · <a href="https://www.instagram.com/moshate_wyckoff/">Instagram @moshate_wyckoff</a> · @moshate elsewhere<br><br>A learning and review tool for the UAP 2027 time test, 1 January to 31 December 2027. It explains structure; it does not call trades. Not financial advice.</div>
 <div>Prices are the last desk read, not a live feed.<br><br>Market hours follow each exchange's regular session. US holidays come from the NYSE calendar and London's from Forex Factory's bank holidays; Johannesburg holidays are not checked.</div>
-<div><a href="desk/">Open the UAP Terminal Desk Newsletter</a><br><a href="https://www.tradingview.com/watchlists/29080883/">UAP Watchlist on TradingView</a></div>
+<div><a href="#desk">Open the UAP Terminal Desk Newsletter</a><br><a href="https://www.tradingview.com/watchlists/29080883/">UAP Watchlist on TradingView</a></div>
 </div></footer>
 
 <script>
@@ -599,4 +632,111 @@ const clockTimer=setInterval(tick,20000);
 }
 </script>
 
+<style>
+.afil{flex:0 1 200px;position:relative}
+.afil select{width:100%;font:16px Inter,sans-serif;padding:10px 34px 10px 14px;border:1px solid var(--rule);border-radius:999px;background:var(--soft);color:var(--ink);appearance:none;min-height:44px}
+.afil::after{content:"";position:absolute;right:16px;top:50%;width:7px;height:7px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+#apanel{position:fixed;top:0;right:0;bottom:0;width:min(560px,100%);z-index:60;background:var(--bg);border-left:1px solid var(--rule);overflow-y:auto;padding:calc(16px + env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-right,0px)) calc(28px + env(safe-area-inset-bottom,0px)) 20px;box-shadow:-20px 0 60px rgba(0,0,0,.5)}
+#apanel h2{font:700 28px/1.1 Montserrat,sans-serif;margin:0}
+#apanel h3{font:700 16px Montserrat,sans-serif;margin:22px 0 8px;color:var(--brand)}
+#apanel .x{position:sticky;top:0;float:right;width:44px;height:44px;border-radius:999px;border:1px solid var(--rule);background:var(--soft);color:var(--ink);font-size:22px;cursor:pointer}
+#apanel .sub{color:var(--mute);font-size:14px;margin:4px 0 0}
+#apanel .big{font:700 32px Montserrat,sans-serif;margin:12px 0 0}
+#apanel .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+#apanel .chip{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--soft);border:1px solid var(--rule)}
+#apanel p,#apanel li{font-size:15px;line-height:1.5}
+#apanel ul{padding-left:18px;margin:6px 0}
+#apanel dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:6px 0;font-size:15px}
+#apanel dt{color:var(--mute)}#apanel dd{margin:0;font-variant-numeric:tabular-nums}
+#apanel .none{color:var(--mute);font-size:14px}
+#apanel svg{width:100%;height:90px;display:block;margin-top:12px}
+#ashade{position:fixed;inset:0;z-index:59;background:rgba(0,0,0,.45)}
+</style>
+<div id="ashade" hidden></div>
+<aside id="apanel" hidden aria-live="polite" aria-label="One asset"></aside>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=(v,d)=>v==null||v===''?'—':Number(v).toLocaleString('en-US',{minimumFractionDigits:d??(Math.abs(v)<10?4:2),maximumFractionDigits:d??(Math.abs(v)<10?5:2)});
+const sg=(v,d=2)=>v==null?'—':(v>0?'+':'')+num(v,d);
+const files=['watchlist','levels','scenarios','news','thesis','prices','flow','flex'];
+let D=null;
+async function load(){
+ if(D)return D;
+ const got=await Promise.all(files.map(f=>fetch('data/'+f+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)));
+ D=Object.fromEntries(files.map((f,i)=>[f,got[i]]));return D;
+}
+function options(D){
+ const sel=$('asel');if(!sel||sel.dataset.ok)return;
+ const groups={};
+ (D.watchlist||[]).forEach(r=>{(groups[r.group]=groups[r.group]||[]).push([r.symbol,r.symbol+' · '+r.name])});
+ const X=D.flex||{},seen=new Set((D.watchlist||[]).map(r=>r.symbol));
+ const fl=[];
+ (((X.stock||{}).holdings)||[]).concat(((X.stock||{}).top_inflow)||[]).forEach(r=>{if(!seen.has(r.symbol)){seen.add(r.symbol);fl.push([r.symbol,r.symbol+' · '+(r.sector||'')])}});
+ (((X.portfolio||{}).fx_positions)||[]).concat(((X.fx||{}).pick)||[]).forEach(p=>{if(!seen.has(p.pair)){seen.add(p.pair);fl.push([p.pair,p.pair+' · currency pair'])}});
+ if(fl.length)groups['UAP Flex']=fl;
+ for(const g in groups){const og=document.createElement('optgroup');og.label=g;groups[g].forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;og.appendChild(o)});sel.appendChild(og)}
+ sel.dataset.ok=1;
+}
+function spark(sym,D){
+ const p=(D.prices||[]).filter(r=>r.symbol===sym);if(p.length<2)return '';
+ const v=p.map(r=>r.close),mn=Math.min(...v),mx=Math.max(...v),W=520,H=90;
+ const pts=v.map((c,i)=>`${(i/(v.length-1)*W).toFixed(1)},${(H-6-(c-mn)/((mx-mn)||1)*(H-12)).toFixed(1)}`).join(' ');
+ const up=v[v.length-1]>=v[0];
+ return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${esc(sym)} closes, ${esc(p[0].date)} to ${esc(p[p.length-1].date)}"><polyline points="${pts}" fill="none" stroke="${up?'var(--up)':'var(--dn)'}" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><p class="sub">Three months of closes, ${esc(p[0].date)} to ${esc(p[p.length-1].date)}: ${num(v[0])} → ${num(v[v.length-1])}</p>`;
+}
+function render(sym,D){
+ const W=(D.watchlist||[]).find(r=>r.symbol===sym),X=D.flex||{},F=D.flow||{};
+ const words=[sym].concat(W&&W.name?[W.name]:[]);
+ const hit=t=>words.some(w=>String(t||'').toLowerCase().includes(w.toLowerCase()));
+ let h=`<button class="x" id="aclose" aria-label="Close">×</button><h2>${esc(sym)}</h2>`;
+ if(W){
+  h+=`<p class="sub">${esc(W.name)} · ${esc(W.group)} · ${esc(W.as_of_time||W.asof)} · ${esc(W.source)}</p>
+  <p class="big">${num(W.close)} <span class="${W.chg_pct>=0?'up':'dn'}" style="font-size:20px">${sg(W.chg_pct)}%</span></p>
+  <div class="chips"><span class="chip">Primary ${esc(W.primary)}</span><span class="chip">Secondary ${esc(W.secondary)}</span><span class="chip">${esc(W.status)}</span>${W.level_state&&W.level_state!=='inside'?`<span class="chip">${esc(W.level_state.replace('_',' '))}</span>`:''}</div>
+  ${spark(sym,D)}
+  <h3>Desk read</h3><p>${esc(W.read||'—')}</p>${W.now?`<p class="sub">Now: ${esc(W.now)}</p>`:''}
+  <h3>Levels</h3><dl><dt>Support</dt><dd>${num(W.support)}</dd><dt>Resistance</dt><dd>${num(W.resistance)}</dd><dt>Next support</dt><dd>${num(W.next_support)}</dd><dt>Next resistance</dt><dd>${num(W.next_resistance)}</dd><dt>ATR (14)</dt><dd>${num(W.atr14)}</dd><dt>Reward to risk</dt><dd>${num(W.reward_risk,2)}</dd></dl>`;
+ } else h+=`<p class="sub">Not on the UAP Watchlist: read through UAP Flex only.</p>`;
+ const lv=(D.levels||[]).filter(r=>r.symbol===sym);
+ if(lv.length)h+=`<h3>On today's watch list</h3><ul>${lv.map(r=>`<li><b>${esc(r.level)}</b>: ${esc(r.meaning)} <span class="sub">(${esc(r.step)})</span></li>`).join('')}</ul>`;
+ const sc=(D.scenarios||[]).filter(r=>r.symbol===sym);
+ h+=`<h3>Scenarios</h3>`+(sc.length?`<ul>${sc.map(r=>`<li><b>${esc(r.direction)} · ${esc(r.status)}</b>${r.r!==''&&r.r!=null?` (${esc(r.r)}R)`:''}: ${esc(r.label)} <span class="sub">trigger ${esc(r.trigger)}, stop ${esc(r.stop)}, ${esc(r.phase)}</span></li>`).join('')}</ul>`:'<p class="none">None logged.</p>');
+ const nw=(D.news||[]).filter(r=>hit(r.headline)||hit(r.moves));
+ h+=`<h3>News behind the moves</h3>`+(nw.length?`<ul>${nw.map(r=>`<li><b>${esc(r.headline)}</b> <span class="sub">${esc(r.when)} · ${esc(r.source)}</span><br>${esc(r.moves)}</li>`).join('')}</ul>`:'<p class="none">No headline in the latest read mentions it.</p>');
+ const fr=(F.rows||[]).find(r=>r.sym===sym);
+ if(fr)h+=`<h3>Hedge-fund positioning (CFTC)</h3><dl><dt>Futures</dt><dd>${esc(fr.fut)}${fr.sign<0?' (other side of the pair)':''}</dd><dt>Leveraged funds net</dt><dd>${num(fr.lev_q3,0)} → ${num(fr.lev_now,0)} (${esc(fr.q3d)} → ${esc(fr.nowd)})</dd><dt>Change ≈</dt><dd class="${fr.dlev>0?'up':'dn'}">${sg(fr.dlev_usd)}bn</dd>${fr.dam_usd!=null?`<dt>Asset managers ≈</dt><dd>${sg(fr.dam_usd)}bn</dd>`:''}<dt>Price this quarter</dt><dd>${sg(fr.px_chg)}${esc(fr.px_unit)}</dd><dt>Same way as price?</dt><dd class="${fr.agree?'up':'dn'}">${fr.agree?'Yes':'No'}</dd></dl>`;
+ const st=X.stock||{},P=X.portfolio||{},fx=X.fx||{};
+ const sh=(st.holdings||[]).find(r=>r.symbol===sym),cand=(st.top_inflow||[]).find(r=>r.symbol===sym);
+ const pos=(P.fx_positions||[]).find(p=>p.pair===sym),pk=(fx.pick||[]).find(p=>p.pair===sym);
+ let fxh='';
+ if(sh||cand){const r=sh||cand;fxh+=`<dl><dt>Status</dt><dd>${sh?(sh.drained?'<span class="dn">Held, drained</span>':'Held'):'Candidate (money flowing in)'}${st.swap&&st.swap.out===sym?' · proposed out at the quarter end':''}${st.swap&&st.swap.in===sym?' · proposed in at the quarter end':''}</dd><dt>Quarter vs SPY</dt><dd>${sg(r.rs63*100,1)} pts</dd><dt>Month vs SPY</dt><dd>${sg(r.rs20*100,1)} pts</dd><dt>Money flow</dt><dd>${num(r.flow,2)}</dd><dt>Score</dt><dd>${num(r.score,2)}</dd></dl>`}
+ if(pos)fxh+=`<p>Held in the currency sleeve: <b>${esc(pos.dir)} ${esc(pos.pair)}</b> since ${esc(pos.opened)} at ${num(pos.entry)}, now ${num(pos.price)} (<span class="${pos.ret>=0?'up':'dn'}">${sg(pos.ret*100)}%</span>).</p>`;
+ else if(pk)fxh+=`<p>Picked by the currency scan: <b>${esc(pk.dir)} ${esc(pk.pair)}</b> (score ${num(pk.score,2)}); it enters at the next rotation.</p>`;
+ const legs=/^[A-Z]{6}$/.test(sym)?[sym.slice(0,3),sym.slice(3)]:[];
+ const str=(fx.strength||[]).filter(r=>legs.includes(r.ccy));
+ if(str.length===2)fxh+=`<p>Currency strength (score, quarter, month): ${str.map(r=>`<b>${esc(r.ccy)}</b> ${num(r.score,2)} (${sg(r.s63*100,1)}%, ${sg(r.s20*100,1)}%)`).join(' against ')}.</p>`;
+ if(fxh)h+=`<h3>UAP Flex</h3>`+fxh;
+ const th=(D.thesis||[]).find(r=>r.symbol===sym);
+ if(th)h+=`<h3>Why it is on the watchlist</h3><p>${esc(th.thesis)}</p>`;
+ if(sym==='ANT')h+=`<p class="sub">Conflict of interest: Anthropic makes the model that writes this desk, so read ANT with extra scepticism.</p>`;
+ h+=`<p class="sub" style="margin-top:22px">Learning and review only. Not financial advice.</p>`;
+ return h;
+}
+async function open_(sym){
+ const p=$('apanel'),sh=$('ashade');
+ if(!sym){p.hidden=true;sh.hidden=true;if($('asel'))$('asel').value='';return}
+ p.hidden=false;sh.hidden=false;p.innerHTML='<p class="sub">Loading…</p>';
+ const D=await load();options(D);p.innerHTML=render(sym,D);if($('asel'))$('asel').value=sym;
+ $('aclose').onclick=()=>{history.replaceState(null,'',location.pathname+location.search);open_(null)};$('aclose').focus();
+}
+function route(){const m=location.hash.match(/^#asset-([A-Za-z0-9.=-]+)$/);open_(m?decodeURIComponent(m[1]):null)}
+const sel=$('asel');
+if(sel){sel.addEventListener('focus',()=>load().then(options),{once:true});sel.addEventListener('change',()=>{location.hash=sel.value?'asset-'+encodeURIComponent(sel.value):''})}
+$('ashade').addEventListener('click',()=>{history.replaceState(null,'',location.pathname+location.search);open_(null)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('apanel').hidden){history.replaceState(null,'',location.pathname+location.search);open_(null)}});
+addEventListener('hashchange',route);load().then(options);route();
+}
+</script>
 </body></html>

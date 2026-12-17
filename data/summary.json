@@ -1,21 +1,21 @@
 [
 {
-"asof": "2026-12-11",
-"headline": "Live at 16:46 SAST, 16 minutes into the US session: after Thursday's 3% drop the cash indices are flat (US30 49,154.39, +0.01%; NAS100 +0.05%; SPX500 -0.04%) while oil's fall sinks XOM 4.4% through its 156.67 support and lifts META 2.6%; the backdrop is still RISK-OFF, DIA is 3.3% under its 508.55 September low, IYT has bounced to 1.01% above 78.52, levels only count at the close, and there is nothing to do.",
+"asof": "2026-12-16",
+"headline": "Live at 16:39 SAST, nine minutes into the US session: an AI-led bounce lifts NAS100 1.39% to 26,085.34 while the Dow slips 0.14% to 47,646.48 and gold drops 1.54% to 3,639.865 on a stronger dollar (DXY 106.302) and firmer yields; the Dow downturn confirmed at Tuesday's close still stands, the backdrop is RISK-OFF, levels count only at the close, and there is nothing to do.",
 "backdrop": "RISK-OFF",
-"vix": 26.06,
+"vix": 24.52,
 "dollar_up": true,
 "yield10_up": false,
 "vix_above_20": true,
-"dow": "NOT CONFIRMED",
-"prepared": "2026-12-11 16:46 SAST",
-"generated": "2026-12-11 16:46 SAST",
+"dow": "DOWN (secondary, both)",
+"prepared": "2026-12-16 16:39 SAST",
+"generated": "2026-12-16 16:39 SAST",
 "us_cash": "open",
-"last_close": "2026-12-10",
-"basis": "LIVE intraday, prices as of 2026-12-11 16:46 SAST",
-"lesson": "A flat index can hide a busy tape: the averages are within 0.05% of Thursday's close while XOM is down 4.4% and META up 2.6%, so after a big down day read the parts and the follow-through, not only the total.",
-"top_setup": "nothing to do (closest: META, live 666.46, 0.68 ATR above its 648.45 breakout, but only two layers against a RISK-OFF backdrop and only a close counts)",
-"biggest_risk": "A second down day into the close: a NAS100 close below 25,800 or a US30 close below 48,876 would stop both open long tests (live 0.27 and 0.36 ATR away), and an IYT close below 78.52 would confirm the Dow downturn, with Fed Governor Waller speaking at 21:00 SAST.",
+"last_close": "2026-12-15",
+"basis": "LIVE intraday, prices as of 2026-12-16 16:39 SAST",
+"lesson": "A bounce inside a confirmed downtrend has to prove itself: when the Nasdaq rallies 1.39% but the Industrials fall and both Dow averages stay below their September lows, it is a test of supply, not a turn, until breadth joins and the close holds.",
+"top_setup": "nothing to do (the US30 short practice test is open from the 15 Dec close 47,713.51; live 47,646.48 is provisional and only the close scores it)",
+"biggest_risk": "A broad short-covering rally that closes SPX500 well above its 6,882.66 support and lifts IYT back toward 78.52 would undercut the Dow signal, while the BoE (Thu 14:00 SAST, forecast 4.25% from 4.00%), the ECB (Thu 15:15 SAST, 2.90% from 2.65%) and the BOJ (Fri 05:30 SAST) can each swing the dollar.",
 "us_holiday": "",
 "us_early_close": "",
 "us_next_holiday": "2026-12-25",
@@ -23,6 +23,6 @@
 "test_phase": "practice",
 "test_session": null,
 "test_sessions": 251,
-"test_days_to_start": 21
+"test_days_to_start": 16
 }
 ]

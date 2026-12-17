@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UAP flow map</title>
+<meta name="claude:search" content="The Geopolicy Reader from United Against Poverty: an interactive flow map and the UAP Flex paper portfolio (an active currency sleeve and a mostly still stock sleeve), for the UAP Watchlist that compares this quarter with last quarter. It draws central banks, liquidity, hedge-fund and asset-manager positioning and twelve markets as a layered network, like a neural-network diagram, with edges sized by the change. It works like a money-flow or positioning dashboard on a dark control-room screen.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* UAP night palette, matching the UAP Website: slate sky, aqua lettering, a teal arrow rising out of a sunset */
+:root{color-scheme:dark;--bg:#0a0f10;--panel:#131c1e;--soft:#111a1c;--line:#243134;--ink:#e6eeee;--mut:#93a4a6;--up:#3ddc9c;--dn:#ff6a5f;--acc:#f29a4a;--blue:#5fe0d0;--aqua:#a1e6e1;--tint:#0f3533}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Montserrat,Inter,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(28px,4.2vw,46px);max-width:24ch}
+h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:14px}
+.top{margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.2rem);background:linear-gradient(180deg,#14252a 0%,#0f1b1e 55%,#0a0f10 100%)}
+.sub{color:var(--mut);max-width:70ch;margin:12px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:22px}
+.kpi{background:var(--panel);padding:14px 16px}
+.kpi b{display:block;font:700 26px/1.1 Montserrat,sans-serif}
+.kpi span{color:var(--mut);font-size:13px}
+.up{color:var(--up)}.dn{color:var(--dn)}.acc{color:var(--acc)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 10px}
+.bar button{font:500 15px Inter,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--blue);color:#06201e;border-color:var(--blue)}
+button:focus-visible,g[tabindex]:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.net{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}
+@media(max-width:900px){.net{grid-template-columns:minmax(0,1fr)}}
+.map{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow-x:auto}
+svg{display:block;width:100%;min-width:640px;height:auto}
+svg text{fill:var(--ink);font:12px Inter,sans-serif}
+svg .lay{fill:var(--mut);font-size:11px}
+svg g[tabindex]{cursor:pointer}
+.info{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.info h3{margin:0 0 6px;font:700 20px Montserrat,sans-serif}
+.info p{margin:6px 0;font-size:15px}
+.info .m{color:var(--mut);font-size:13px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--mut);font-size:13px;margin-top:10px}
+.legend i{display:inline-block;width:22px;height:4px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.cb{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:170px minmax(0,1fr) 190px;gap:12px;align-items:center;font-size:15px}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) auto}.row .track{grid-column:1/-1;order:3}}
+.track{position:relative;height:22px;background:#0b1213;border-radius:4px}
+.track div{position:absolute;top:3px;height:7px;border-radius:3px}
+.track .a{background:#3a4c50}.track .b{top:12px;background:var(--blue)}
+.row .d{text-align:right;font-weight:600}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{color:var(--mut);font-weight:500;background:var(--panel)}
+td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
+.brand{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 22px;margin-bottom:26px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo img{width:44px;height:44px;border-radius:8px;flex:none;display:block}
+.wm{font:700 18px/1.05 Montserrat,sans-serif;white-space:nowrap}
+.wm .a{color:var(--aqua)}.wm .p{color:var(--blue);font-weight:500}
+.wm small{display:block;font:500 12.5px/1.3 Inter,sans-serif;color:var(--mut);margin-top:3px}
+.nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px}
+.nav a{color:var(--blue);text-decoration:none;padding-block:10px}
+.nav a:hover{text-decoration:underline}
+.kick{color:var(--blue);font:600 14px Inter,sans-serif;margin:0 0 10px}
+a{color:var(--blue)}
+.h3{font:700 18px Montserrat,sans-serif;margin:0 0 10px}
+.sw{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.sw b{font:700 18px Montserrat,sans-serif}
+.sw p{margin:4px 0 0;font-size:14px;color:var(--mut)}
+ul{padding-left:20px}li{margin:6px 0}
+.note{color:var(--mut);font-size:14px}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;color:var(--mut)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){svg path.e{transition:opacity .2s}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+</head>
+<body>
+<header class="band top"><div class="wrap">
+<div class="brand"><a class="logo" href="../#home" target="_top" aria-label="United Against Poverty"><img src="../assets/uap-mark.jpg" alt="" width="44" height="44"><span class="wm"><span>United</span> <span class="a">Against</span> <span class="p">Poverty</span><small>Geopolicy Reader</small></span></a>
+<nav class="nav" aria-label="UAP"><a href="../#home" target="_top">Home</a><a href="../#desk" target="_top">Desk newsletter</a><a href="#map">Flow map</a><a href="#banks">Central banks</a><a href="#positions">Positioning</a><a href="#flex">UAP Flex</a></nav></div>
+<p class="kick" id="kick">Geopolicy Reader</p>
+<h1 id="h1">Loading the quarter…</h1>
+<p class="sub" id="sub"></p><p class="sub" id="stale" hidden style="color:var(--dn)"></p>
+<div class="kpis" id="kpis"></div>
+</div></header>
+
+<section class="band" id="map"><div class="wrap">
+<h2>The flow map</h2>
+<p class="note" style="margin:0">Read it left to right like a neural network: inputs (central banks), hidden layer (channels), outputs (markets). Edge width is the size of the quarter's change; green means net buying of the futures contract, red net selling. A market's ring is green when hedge funds moved the same way as its price and red when they moved against it. Tap any node.</p>
+<div class="bar" role="group" aria-label="Show edges">
+<button id="f-all" aria-pressed="true">All flows</button>
+<button id="f-cb" aria-pressed="false">Central banks</button>
+<button id="f-lev" aria-pressed="false">Hedge funds</button>
+<button id="f-am" aria-pressed="false">Asset managers</button>
+</div>
+<div class="net">
+<div class="map"><svg id="svg" role="img" aria-label="Layered flow network from central banks through channels to markets"></svg></div>
+<aside class="info" id="info" aria-live="polite"></aside>
+</div>
+<div class="legend"><span><i style="background:var(--up)"></i>net bought</span><span><i style="background:var(--dn)"></i>net sold</span><span><i style="background:#5b6b7c"></i>context link (not measured)</span><span><i style="background:var(--acc)"></i>Fed liquidity</span></div>
+</div></section>
+
+<section class="band" id="banks" style="background:var(--soft)"><div class="wrap">
+<h2>Central banks: Q3 end against now</h2>
+<div class="cb" id="cb"></div>
+<p class="note">Grey bar: Q3 end. Blue bar: latest. Net USD liquidity = Fed total assets − Treasury General Account − overnight reverse repo. The ECB and BoJ balance sheets are in their own currencies; the BoJ series is monthly.</p>
+</div></section>
+
+<section class="band" id="positions"><div class="wrap">
+<h2>Positioning against price, market by market</h2>
+<div class="tw"><table class="stack" id="tab"><thead><tr><th>Market</th><th>Futures read</th><th>Hedge funds net, Q3</th><th>Now</th><th>Change ≈ $bn</th><th>Asset mgrs ≈ $bn</th><th>Price, quarter</th><th>Same way?</th></tr></thead><tbody></tbody></table></div>
+<p class="note">≈ $bn = change in net contracts × contract size at the latest price, so it is approximate. For USDZAR and GBPJPY the futures are the rand and the yen, so buying them is bearish for the watchlist pair. For US10Y, selling T-note futures is a bet on higher yields. Gold uses the managed-money group from the disaggregated report and has no asset-manager split.</p>
+</div></section>
+
+<section class="band" id="flex" style="background:var(--tint)"><div class="wrap">
+<h2>UAP Flex: currencies move, stocks mostly stay</h2>
+<p class="note" style="margin:0 0 14px">A paper portfolio: 75% in a stock sleeve that changes at most one name a quarter, 25% in a currency sleeve of three pairs that rotates every month end (or early when a pair turns against us). UAP10 stays fixed as the yardstick. Closes of <span id="fasof"></span>; CFTC positioning of <span id="fcftc"></span>.</p>
+<div class="kpis" id="fkpis" style="margin-top:0"></div>
+<h3 class="h3" style="margin-top:26px">Currency sleeve: where the money is going</h3>
+<div class="split">
+<div><p class="note" style="margin:0 0 8px">Strength score: each currency against the other eight over a quarter and a month, plus the change in hedge-fund futures positioning.</p><div id="fccy" class="cb"></div></div>
+<div><div id="fpos"></div><h3 class="h3" style="margin-top:18px">Strongest pairs now</h3><div class="tw"><table class="stack" id="fpairs"><thead><tr><th>Position</th><th>Score</th><th>Month</th><th>In trend</th></tr></thead><tbody></tbody></table></div></div>
+</div>
+<h3 class="h3" style="margin-top:30px">Stock sleeve: only the severe drains</h3>
+<div class="split">
+<div><div class="tw"><table class="stack" id="fhold"><thead><tr><th>Symbol</th><th>Quarter vs SPY</th><th>Month vs SPY</th><th>Money flow</th><th>Status</th></tr></thead><tbody></tbody></table></div></div>
+<div><div id="fswap"></div><h3 class="h3" style="margin-top:18px">Too hot to buy now</h3><p class="note" id="fhot" style="margin:0"></p>
+<h3 class="h3" style="margin-top:18px">Where stock money is flowing</h3><div class="tw"><table class="stack" id="fin"><thead><tr><th>Symbol</th><th>Sector</th><th>Quarter vs SPY</th><th>Money flow</th></tr></thead><tbody></tbody></table></div></div>
+</div>
+<p class="note">Currency returns are price only (no carry or swap points). Money flow = share of 20-day dollar volume on up days (under 0.40 with a falling trend = drained). Every change is the rule's output on a paper portfolio, logged and posted to Discord; nothing is bought or sold. Not financial advice.</p>
+</div></section>
+<section class="band" style="background:var(--soft)"><div class="wrap split">
+<div><h2>What the quarter says</h2><ul id="take"></ul></div>
+<div><h2>Read it with care</h2><ul>
+<li>The CFTC data is weekly <b>positioning</b> (Tuesday), not money moving in real time. A change in positions is the closest free proxy for hedge-fund flows.</li>
+<li>"Leveraged funds" covers hedge funds and CTAs trading futures. It misses their stock, ETF and swap books, so it is only part of their activity.</li>
+<li>The growing leveraged-fund short in T-notes is mostly the cash-futures basis trade: short futures against long Treasury bonds. Asset managers took the other side (<span id="amtn"></span>). It is a funding trade, not a clean bet on yields.</li>
+<li>An edge here is a comparison of two quarter-end snapshots, not a proven cause. Liquidity rose while prices fell, which is the point of comparing them.</li>
+<li>Learning and review for the UAP 2027 time test. Not financial advice.</li>
+</ul></div>
+</div></section>
+
+<footer class="band" style="border-top:1px solid var(--line)"><div class="wrap note">
+<p style="margin:0 0 8px;color:var(--ink)"><b>United Against Poverty</b> · Learn · Invest · Compound. Learning and review only, not financial advice.</p>
+Sources: FRED (Federal Reserve H.4.1: WALCL, WTREGEN, WRESBAL; NY Fed RRPONTSYD; DFEDTARU; ECB ECBASSETSW and ECBDFR; BoJ JPNASSETS), CFTC Traders in Financial Futures and Disaggregated reports (publicreporting.cftc.gov), UAP desk closes (Yahoo Finance, US Treasury, Stooq spot gold). Data built <span id="built"></span>. <span id="gapsx"></span>
+</div></footer>
+
+<script>
+const fmtD=s=>new Date(s+"T12:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
+const fmt=(v,d=0)=>v==null?'—':Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const sg=(v,d=1)=>(v>0?'+':'')+fmt(v,d);
+function reader(D){
+const R=D.rows, F=D.fred; const rate=(F.DFEDTARU.now-F.DFEDTARU.q3)*100;
+const idx=R.filter(r=>['SPX500','NAS100','US30'].includes(r.sym)).map(r=>r.px_chg);
+const liqD=(D.liq.now-D.liq.q3)/1000;
+const eqBuy=R.filter(r=>['SPX500','NAS100','US30'].includes(r.sym)).reduce((a,r)=>a+r.dlev_usd,0);
+const agree=R.filter(r=>r.agree).length;
+const ecbD=(F.ECBASSETSW.now-F.ECBASSETSW.q3)/1000, bojD=(F.JPNASSETS.now-F.JPNASSETS.q3)/10000;
+document.getElementById('kpis').innerHTML=[
+ [`${liqD>=0?'+':'−'}$${fmt(Math.abs(liqD),1)}bn`,`Fed net USD liquidity, ${fmtD(F.WALCL.q3d)} to ${fmtD(F.WALCL.nowd)}`,'acc'],
+ [`${rate>=0?'+':''}${fmt(rate)}bp`,`Fed upper rate, now ${fmt(F.DFEDTARU.now,2)}%`,rate>0?'dn':rate<0?'up':''],
+ [`${eqBuy>=0?'+':'−'}$${fmt(Math.abs(eqBuy),1)}bn`,`hedge-fund ${eqBuy>=0?'buying':'selling'} of US index futures`,eqBuy>=0?'up':'dn'],
+ [`${agree} of ${R.length}`,'markets where hedge funds moved with price',''],
+ [`${sg(R.find(r=>r.sym==='NAS100').px_chg,1)}%`,'NAS100 this quarter',R.find(r=>r.sym==='NAS100').px_chg>=0?'up':'dn']
+].map(([b,s,c])=>`<div class="kpi"><b class="${c}">${b}</b><span>${s}</span></div>`).join('');
+
+// network
+const L1=[{id:'fed',t:'Fed',s:`assets ${sg((F.WALCL.now-F.WALCL.q3)/1000,1)}bn · rate ${sg(rate,0)}bp`},{id:'ecb',t:'ECB',s:`assets €${sg(ecbD,1)}bn · rate ${sg((F.ECBDFR.now-F.ECBDFR.q3)*100,0)}bp`},{id:'boj',t:'BoJ',s:`assets ¥${sg(bojD,2)}tn`}];
+const L2=[{id:'liq',t:'USD liquidity',s:`${sg(liqD,1)}bn`},{id:'rate',t:'Policy rates',s:`Fed ${sg(rate,0)}bp`},{id:'usd',t:'Dollar',s:`DXY ${sg(R.find(r=>r.sym==='DXY').px_chg,2)}%`},{id:'lev',t:'Hedge funds',s:'leveraged funds'},{id:'am',t:'Asset managers',s:'real money'}];
+const L3=R.map(r=>({id:r.sym,t:r.sym,s:`${sg(r.px_chg,r.px_unit==='bp'?0:1)}${r.px_unit}`,r}));
+const E=[];
+E.push({a:'fed',b:'liq',w:Math.abs(liqD),c:'var(--acc)',k:'cb',tip:`Fed net liquidity ${sg(liqD,1)}bn: Treasury cash ${sg((F.WTREGEN.now-F.WTREGEN.q3)/1000,1)}bn, reverse repo ${sg(F.RRPONTSYD.now-F.RRPONTSYD.q3,1)}bn, balance sheet ${sg((F.WALCL.now-F.WALCL.q3)/1000,1)}bn`});
+E.push({a:'fed',b:'rate',w:Math.max(3,Math.abs(rate)),c:rate>0?'var(--dn)':rate<0?'var(--up)':'#5b6b7c',k:'cb',ctx:rate?0:1,tip:`Fed upper rate ${fmt(F.DFEDTARU.q3,2)}% → ${fmt(F.DFEDTARU.now,2)}%`});
+E.push({a:'ecb',b:'rate',w:3,c:'#5b6b7c',k:'cb',ctx:1,tip:`ECB deposit rate unchanged at ${fmt(F.ECBDFR.now,2)}%`});
+E.push({a:'ecb',b:'liq',w:Math.max(2,Math.abs(ecbD)),c:'#5b6b7c',k:'cb',ctx:1,tip:`ECB balance sheet €${sg(ecbD,1)}bn (euro, not counted in USD liquidity)`});
+E.push({a:'boj',b:'liq',w:8,c:'#5b6b7c',k:'cb',ctx:1,tip:`BoJ balance sheet ¥${sg(bojD,2)}tn, ${fmtD(F.JPNASSETS.q3d)} to ${fmtD(F.JPNASSETS.nowd)} (yen, not counted in USD liquidity)`});
+E.push({a:'rate',b:'usd',w:6,c:'#5b6b7c',k:'cb',ctx:1,tip:'Higher US rates support the dollar (context, not measured)'});
+['SPX500','NAS100','US30','BTCUSD'].forEach(s=>E.push({a:'liq',b:s,w:4,c:'#5b6b7c',k:'cb',ctx:1,tip:'USD liquidity link (context, not measured)'}));
+['US10Y','NAS100'].forEach(s=>E.push({a:'rate',b:s,w:4,c:'#5b6b7c',k:'cb',ctx:1,tip:'Rate path (context, not measured)'}));
+['EURUSD','GBPUSD','AUDUSD','USDZAR','XAUUSD','BTCUSD'].forEach(s=>E.push({a:'usd',b:s,w:4,c:'#5b6b7c',k:'cb',ctx:1,tip:'Dollar strength (context, not measured)'}));
+R.forEach(r=>{
+ E.push({a:'lev',b:r.sym,w:Math.abs(r.dlev_usd),c:r.dlev>0?'var(--up)':'var(--dn)',k:'lev',tip:`Hedge funds ${r.dlev>0?'bought':'sold'} ${fmt(Math.abs(r.dlev))} ${r.fut} contracts, about $${fmt(Math.abs(r.dlev_usd),2)}bn`});
+ if(r.dam!=null)E.push({a:'am',b:r.sym,w:Math.abs(r.dam_usd),c:r.dam>0?'var(--up)':'var(--dn)',k:'am',tip:`Asset managers ${r.dam>0?'bought':'sold'} ${fmt(Math.abs(r.dam))} ${r.fut} contracts, about $${fmt(Math.abs(r.dam_usd),2)}bn`});
+});
+const svg=document.getElementById('svg'); let mode='all', sel=null; const P={};
+const NS='http://www.w3.org/2000/svg';
+function draw(){
+ const W=Math.max(640,svg.clientWidth||900), H=665;
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ const xs=[W*0.09,W*0.42,W*0.76];
+ const place=(arr,x,top,bot)=>arr.forEach((n,i)=>{P[n.id]={x,y:top+(bot-top)*(arr.length===1?0.5:i/(arr.length-1)),n}});
+ place(L1,xs[0],150,470);place(L2,xs[1],90,550);place(L3,xs[2],56,620);
+ const maxW=Math.max(...E.filter(e=>!e.ctx).map(e=>e.w));
+ let h=`<text class="lay" x="${xs[0]}" y="18" text-anchor="middle">Input: central banks</text><text class="lay" x="${xs[1]}" y="18" text-anchor="middle">Hidden: channels</text><text class="lay" x="${xs[2]}" y="18" text-anchor="middle">Output: markets</text>`;
+ E.forEach((e,i)=>{
+  const A=P[e.a],B=P[e.b]; if(!A||!B)return;
+  const on=(mode==='all'||mode===e.k)&&(!sel||sel===e.a||sel===e.b);
+  const sw=e.ctx?1.2:Math.max(1.2,18*Math.sqrt(e.w/maxW));
+  const mx=(A.x+B.x)/2;
+  h+=`<path class="e" data-i="${i}" d="M${A.x+44},${A.y} C${mx},${A.y} ${mx},${B.y} ${B.x-(R.find(r=>r.sym===e.b)?24:44)},${B.y}" fill="none" stroke="${e.c}" stroke-width="${sw.toFixed(1)}" stroke-dasharray="${e.ctx?'4 4':''}" opacity="${on?(e.ctx?0.55:0.8):0.06}"><title>${e.tip}</title></path>`;
+ });
+ const node=(n,r,ring)=>{const p=P[n.id];return `<g tabindex="0" role="button" data-id="${n.id}" aria-label="${n.t} ${n.s}"><circle cx="${p.x}" cy="${p.y}" r="${r}" fill="#0b1213" stroke="${ring}" stroke-width="${sel===n.id?4:2.5}"/><text x="${p.x}" y="${p.y+4}" text-anchor="middle" font-weight="600">${n.t}</text><text x="${p.x}" y="${p.y+r+15}" text-anchor="middle" class="lay">${n.s}</text></g>`};
+ L1.forEach(n=>h+=node(n,44,'var(--acc)'));
+ L2.forEach(n=>h+=node(n,42,'var(--blue)'));
+ L3.forEach(n=>h+=node(n,22,n.r.agree?'var(--up)':'var(--dn)').replace(`text-anchor="middle" font-weight`,`text-anchor="middle" font-weight`));
+ svg.innerHTML=h;
+ // market labels sit beside the small node
+ svg.querySelectorAll('g[data-id]').forEach(g=>{const id=g.dataset.id;if(!R.find(r=>r.sym===id))return;const t=g.querySelectorAll('text');const p=P[id];t[0].setAttribute('x',p.x+30);t[0].setAttribute('text-anchor','start');t[0].setAttribute('y',p.y-1);t[1].setAttribute('x',p.x+30);t[1].setAttribute('text-anchor','start');t[1].setAttribute('y',p.y+13);});
+}
+function info(id){
+ const el=document.getElementById('info');
+ const r=R.find(x=>x.sym===id);
+ if(r){el.innerHTML=`<h3>${r.sym}</h3><p class="m">${r.fut} futures · CFTC ${r.q3d} → ${r.nowd}</p>
+ <p>Price: ${fmt(r.px_q3,r.px_q3<10?4:2)} → ${fmt(r.px_now,r.px_now<10?4:2)} (<b class="${r.px_chg>0?'up':'dn'}">${sg(r.px_chg,r.px_unit==='bp'?0:2)}${r.px_unit}</b>)</p>
+ <p>Hedge funds net: ${fmt(r.lev_q3)} → ${fmt(r.lev_now)} contracts (<b class="${r.dlev>0?'up':'dn'}">${sg(r.dlev,0)}</b>, ≈ $${fmt(r.dlev_usd,2)}bn)</p>
+ ${r.dam!=null?`<p>Asset managers: ${fmt(r.am_q3)} → ${fmt(r.am_now)} (≈ $${fmt(r.dam_usd,2)}bn)</p>`:''}
+ <p><b class="${r.agree?'up':'dn'}">${r.agree?'Hedge funds moved with the price.':'Hedge funds moved against the price.'}</b> ${r.sign<0?'(The futures are the other side of this pair, so buying them is bearish for '+r.sym+'.)':''}</p>`;return}
+ const DXY=R.find(r=>r.sym==='DXY'); const big=[...R].filter(r=>r.sym!=='US10Y').sort((a,b)=>Math.abs(b.dlev_usd)-Math.abs(a.dlev_usd))[0];
+ const all={fed:`<h3>Federal Reserve</h3><p>Total assets $${fmt(F.WALCL.q3/1e6,3)}tn → $${fmt(F.WALCL.now/1e6,3)}tn. Treasury cash account ${sg((F.WTREGEN.now-F.WTREGEN.q3)/1000,1)}bn and reverse repo ${sg(F.RRPONTSYD.now-F.RRPONTSYD.q3,1)}bn, so net USD liquidity moved ${sg(liqD,1)}bn. Bank reserves ${sg((F.WRESBAL.now-F.WRESBAL.q3)/1000,1)}bn.</p><p>Upper policy rate ${fmt(F.DFEDTARU.q3,2)}% → ${fmt(F.DFEDTARU.now,2)}%. Liquidity and the price of money can pull in opposite directions; compare them with the market moves on the right.</p>`,
+ ecb:`<h3>European Central Bank</h3><p>Balance sheet €${fmt(F.ECBASSETSW.q3/1e6,3)}tn → €${fmt(F.ECBASSETSW.now/1e6,3)}tn (${sg(ecbD,1)}bn). Deposit rate ${fmt(F.ECBDFR.q3,2)}% → ${fmt(F.ECBDFR.now,2)}%. Upcoming decisions are on the desk calendar.</p>`,
+ boj:`<h3>Bank of Japan</h3><p>Balance sheet ¥${fmt(F.JPNASSETS.q3/10000,1)}tn → ¥${fmt(F.JPNASSETS.now/10000,1)}tn (${sg(bojD,2)}tn), monthly data ${fmtD(F.JPNASSETS.q3d)} → ${fmtD(F.JPNASSETS.nowd)}.</p>`,
+ liq:`<h3>USD net liquidity</h3><p>${sg(liqD,1)}bn this quarter (Fed assets minus the Treasury's cash account minus reverse repo). Over the same span NAS100 moved ${sg(R.find(r=>r.sym==='NAS100').px_chg,1)}% and Bitcoin ${sg(R.find(r=>r.sym==='BTCUSD').px_chg,1)}%.</p>`,
+ rate:`<h3>Policy rates</h3><p>Fed ${sg(rate,0)}bp this quarter; the 10Y yield moved ${sg(R.find(r=>r.sym==='US10Y').px_chg,0)}bp. When the policy rate rises but long yields fall, the market is reading the hikes as a growth risk.</p>`,
+ usd:`<h3>Dollar</h3><p>DXY ${sg(DXY.px_chg,2)}% to ${fmt(DXY.px_now,2)}. Hedge funds ${DXY.dlev>0?'bought':'sold'} DXY futures (≈ $${fmt(Math.abs(DXY.dlev_usd),2)}bn), ${DXY.agree?'with':'against'} the move.</p>`,
+ lev:`<h3>Hedge funds (leveraged funds)</h3><p>US index futures ${eqBuy>=0?'bought':'sold'}: about $${fmt(Math.abs(eqBuy),1)}bn. T-notes: ${sg(R.find(r=>r.sym==='US10Y').dlev_usd,1)}bn (mostly basis trade). They moved with the price in ${agree} of ${R.length} markets.</p>`,
+ am:`<h3>Asset managers</h3><p>Long-only "real money". S&P and Nasdaq futures ≈ ${sg(R[0].dam_usd+R[1].dam_usd,1)}bn, T-notes ≈ ${sg(R.find(r=>r.sym==='US10Y').dam_usd,1)}bn this quarter. They usually take the other side of hedge funds.</p>`};
+ el.innerHTML=all[id]||`<h3>Tap a node</h3><p>Pick a central bank, a channel or a market to see its quarter in numbers and its links.</p><p class="m">Biggest hedge-fund change this quarter: ${big.fut}, ${big.dlev>0?'bought':'sold'} about $${fmt(Math.abs(big.dlev_usd),1)}bn while ${big.sym} moved ${sg(big.px_chg,1)}${big.px_unit}.</p>`;
+}
+svg.addEventListener('click',e=>{const g=e.target.closest('g[data-id]');sel=g&&sel!==g.dataset.id?g.dataset.id:null;draw();info(sel);});
+svg.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const g=e.target.closest('g[data-id]');if(!g)return;e.preventDefault();sel=sel===g.dataset.id?null:g.dataset.id;draw();info(sel);svg.querySelector(`g[data-id="${sel||g.dataset.id}"]`)?.focus();});
+['all','cb','lev','am'].forEach(m=>{const b=document.getElementById('f-'+m);b.addEventListener('click',()=>{mode=m;document.querySelectorAll('.bar button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});});
+const ro=new ResizeObserver(draw);ro.observe(svg);draw();info(null);
+
+// central banks
+const cb=[['Fed total assets',F.WALCL.q3/1e6,F.WALCL.now/1e6,'$','tn',3],['Treasury cash (TGA)',F.WTREGEN.q3/1e6,F.WTREGEN.now/1e6,'$','tn',3],['Reverse repo',F.RRPONTSYD.q3,F.RRPONTSYD.now,'$','bn',1],['Bank reserves',F.WRESBAL.q3/1e6,F.WRESBAL.now/1e6,'$','tn',3],['Net USD liquidity',D.liq.q3/1e6,D.liq.now/1e6,'$','tn',3],['Fed upper rate',F.DFEDTARU.q3,F.DFEDTARU.now,'','%',2],['ECB deposit rate',F.ECBDFR.q3,F.ECBDFR.now,'','%',2],['ECB assets',F.ECBASSETSW.q3/1e6,F.ECBASSETSW.now/1e6,'€','tn',3],['BoJ assets',F.JPNASSETS.q3/10000,F.JPNASSETS.now/10000,'¥','tn',1]];
+document.getElementById('cb').innerHTML=cb.map(([n,a,b,p,u,d])=>{const m=Math.max(a,b)*1.05||1;const ch=b-a;return `<div class="row"><span>${n}</span><div class="track"><div class="a" style="left:0;width:${(a/m*100).toFixed(1)}%"></div><div class="b" style="left:0;width:${(b/m*100).toFixed(1)}%"></div></div><span class="d ${ch>0?'up':ch<0?'dn':''}">${p}${fmt(b,d)}${u} <small style="color:var(--mut);font-weight:400">(${ch>0?'+':''}${fmt(ch,d)})</small></span></div>`}).join('');
+
+// table
+document.querySelector('#tab tbody').innerHTML=R.map(r=>`<tr><td><b>${r.sym}</b></td><td>${r.fut}${r.sign<0?' (other side)':''}</td><td>${fmt(r.lev_q3)}</td><td>${fmt(r.lev_now)}</td><td class="${r.dlev>0?'up':'dn'}">${sg(r.dlev_usd,2)}</td><td class="${r.dam>0?'up':r.dam<0?'dn':''}">${r.dam_usd==null?'—':sg(r.dam_usd,2)}</td><td class="${r.px_chg>0?'up':'dn'}">${sg(r.px_chg,r.px_unit==='bp'?0:2)}${r.px_unit}</td><td class="${r.agree?'up':'dn'}">${r.agree?'Yes':'No'}</td></tr>`).join('');
+
+const right=R.filter(r=>r.agree).map(r=>r.sym), wrong=R.filter(r=>!r.agree).map(r=>r.sym);
+document.getElementById('take').innerHTML=[
+ `<b>Liquidity against the price of money.</b> Net USD liquidity ${sg(liqD,1)}bn, Fed rate ${sg(rate,0)}bp, dollar ${sg(R.find(r=>r.sym==='DXY').px_chg,1)}%. US indices moved ${sg(Math.min(...idx),1)}% to ${sg(Math.max(...idx),1)}%.`,
+ `<b>Hedge funds in US index futures:</b> ${eqBuy>=0?'net buyers':'net sellers'} of about $${fmt(Math.abs(eqBuy),1)}bn. ${(eqBuy>0)===(Math.max(...idx)>0)?'That went with the indices.':'That went against the indices: if it is short covering, it removes fuel for a later squeeze.'}`,
+ `<b>Where they moved with price:</b> ${right.join(', ')||'nowhere'}. <b>Against it:</b> ${wrong.join(', ')||'nowhere'}.`,
+ `<b>Largest positions now:</b> ${R.filter(r=>r.sym!=='US10Y').sort((a,b)=>Math.abs(b.lev_now)-Math.abs(a.lev_now)).slice(0,3).map(r=>`${r.fut} ${fmt(r.lev_now)} contracts`).join('; ')}. Crowded trades unwind fastest when a central bank surprises.`
+].map(t=>`<li>${t}</li>`).join('');
+document.getElementById('amtn').textContent=`${sg(R.find(r=>r.sym==='US10Y').dam_usd,1)}bn`;
+const cd=R[0].q3d, nd=R[0].nowd;
+document.getElementById('h1').textContent=`Hedge funds ${eqBuy>=0?'bought':'sold'} about $${fmt(Math.abs(eqBuy),0)}bn of US index futures this quarter while the indices moved ${sg(Math.min(...idx),1)}% to ${sg(Math.max(...idx),1)}%`;
+document.getElementById('sub').textContent=`Quarter to date against the quarter end of ${fmtD(D.quarter_start)}: central-bank balance sheets and policy rates, CFTC hedge-fund (leveraged funds) and asset-manager positioning, and the move in ${R.length} UAP Watchlist markets. Closes of ${fmtD(R[0].px_q3d)} against ${fmtD(R[0].px_nowd)}. Positioning from the CFTC reports of ${fmtD(cd)} against ${fmtD(nd)}.`;
+document.getElementById('kick').textContent=`Geopolicy Reader · quarter to date, data of ${fmtD(D.asof)}`;
+document.getElementById('built').textContent=D.built;
+document.getElementById('gapsx').textContent=(D.gaps||[]).length?'Gaps: '+D.gaps.join('; '):'';
+const age=(Date.now()-new Date(D.asof+'T21:00:00Z'))/864e5;
+if(age>4){const s=document.getElementById('stale');s.hidden=false;s.textContent=`Stale: this data is ${Math.floor(age)} days old. Check that the latest desk run was pushed.`;}
+}
+
+function flex(X){
+const pc=v=>(v>0?'+':'')+(v*100).toFixed(1);
+const fl=v=>`<span class="${v>=0.55?'up':v<0.40?'dn':''}">${v.toFixed(2)}</span>`;
+const P=X.portfolio||{},S=X.stock||{},C=X.fx||{};
+document.getElementById('fasof').textContent=fmtD(X.asof);document.getElementById('fcftc').textContent=C.cftc_date?fmtD(C.cftc_date):'—';
+const k=[];
+if(P.flex_level!=null)k.push([fmt(P.flex_level,2),'UAP Flex (100 on '+fmtD(P.start)+')',P.flex_level>=P.uap10_level?'up':'dn'],[fmt(P.uap10_level,2),'UAP10 yardstick',''],[fmt(P.fx_level,2),'Currency sleeve',P.fx_level>=100?'up':'dn'],[fmt(P.stock_level,2),'Stock sleeve',P.stock_level>=100?'up':'dn']);
+k.push([P.fx_rotation_due?'Today':'Month end','next currency rotation',P.fx_rotation_due?'acc':''],[S.swap?S.swap.out+' → '+S.swap.in:'None','stock swap at the quarter end',S.swap?'acc':'']);
+document.getElementById('fkpis').innerHTML=k.map(([b,s,c])=>`<div class="kpi"><b class="${c}">${b}</b><span>${s}</span></div>`).join('');
+const st=C.strength||[],mx=Math.max(...st.map(s=>Math.abs(s.score)),1);
+document.getElementById('fccy').innerHTML=st.map(s=>`<div class="row"><span><b>${s.ccy}</b> <small class="note">${s.chg4==null?'':'HF '+(s.chg4>0?'+':'')+fmt(s.chg4)}</small></span><div class="track"><div style="top:7px;height:8px;left:${s.score<0?50-Math.abs(s.score)/mx*50:50}%;width:${Math.abs(s.score)/mx*50}%;background:${s.score>=0?'var(--up)':'var(--dn)'}"></div></div><span class="d ${s.score>=0?'up':'dn'}">${s.score>0?'+':''}${s.score.toFixed(2)} <small class="note">q ${pc(s.s63)}% · m ${pc(s.s20)}%</small></span></div>`).join('');
+const held=P.fx_positions||[];
+document.getElementById('fpos').innerHTML=`<h3 class="h3" style="margin-top:0">Held now</h3>`+(held.length?held.map(p=>`<div class="sw"><b>${p.dir==='long'?'Long':'Short'} ${p.pair}</b> <span class="note">since ${fmtD(p.opened)}</span><p>Entry ${fmt(p.entry,4)} · now ${fmt(p.price,4)} · <span class="${p.ret>=0?'up':'dn'}">${p.ret>=0?'+':''}${(p.ret*100).toFixed(2)}%</span>${(P.fx_early||[]).includes(p.pair)?' · <span class="dn">turned against us: rotates early</span>':''}</p></div>`).join(''):'<p class="note">No positions yet.</p>')+((C.pick||[]).some(x=>!held.find(h=>h.pair===x.pair))?`<p class="note">Next rotation would hold: ${(C.pick||[]).map(x=>(x.dir==='long'?'long ':'short ')+x.pair).join(', ')}.</p>`:'')+((P.applied||[]).length?`<p class="note">Applied today: ${P.applied.map(a=>a.sleeve+': out '+a.out.join(', ')+', in '+a.in.join(', ')+' ('+a.why+')').join('; ')}.</p>`:'');
+document.querySelector('#fpairs tbody').innerHTML=(C.top_pairs||[]).slice(0,8).map(p=>`<tr><td><b>${p.dir==='long'?'Long':'Short'} ${p.pair}</b></td><td>${p.score.toFixed(2)}</td><td class="${p.ret20>=0?'up':'dn'}">${pc(p.ret20)}%</td><td>${p.trend?'Yes':'No'}</td></tr>`).join('');
+document.querySelector('#fhold tbody').innerHTML=(S.holdings||[]).map(r=>`<tr><td><b>${r.symbol}</b></td><td class="${r.rs63>0?'up':'dn'}">${pc(r.rs63)} pts</td><td class="${r.rs20>0?'up':'dn'}">${pc(r.rs20)} pts</td><td>${fl(r.flow)}</td><td class="${r.drained?'dn':''}">${r.drained?'Drained':r.new?'New ('+r.bars+' sessions)':'Holding'}</td></tr>`).join('');
+document.getElementById('fswap').innerHTML=`<h3 class="h3" style="margin-top:0">Quarter-end swap (at most one)</h3>`+(S.swap?`<div class="sw"><b><span class="dn">${S.swap.out}</span> → <span class="up">${S.swap.in}</span></b> <span class="note">${S.swap.in_sector}</span><p>Out: ${S.swap.why_out}.</p><p>In: ${S.swap.why_in}.</p><p class="note">${P.quarter_end?'Applied today if this is the quarter-end run.':'Applies only at the quarter end, if it still qualifies then.'}</p></div>`:'<p class="note">No holding is severely drained: no stock swap.</p>');
+document.getElementById('fhot').textContent=(S.too_hot||[]).length?S.too_hot.map(r=>`${r.symbol} (${pc(r.rs20)} pts in a month)`).join(', ')+'.':'None.';
+document.querySelector('#fin tbody').innerHTML=(S.top_inflow||[]).slice(0,8).map(r=>`<tr><td><b>${r.symbol}</b></td><td>${r.sector}</td><td class="up">${pc(r.rs63)} pts</td><td>${fl(r.flow)}</td></tr>`).join('');
+}
+Promise.all(['../data/flow.json','../data/flex.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return r.json()})))
+ .then(([D,X])=>{reader(D);flex(X);})
+ .catch(e=>{document.getElementById('h1').textContent='The Geopolicy Reader data could not be loaded';document.getElementById('sub').textContent=String(e.message||e);});
+</script>
+
+</body>
+</html>

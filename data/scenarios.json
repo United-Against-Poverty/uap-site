@@ -61,7 +61,7 @@
 "stop": "16.7361",
 "status": "open",
 "since": "2026-11-18",
-"last": "17.34457",
+"last": "17.61524",
 "r": ""
 },
 {
@@ -72,10 +72,10 @@
 "label": "Counter-trend SC test: close back above broken support 26,617 (backdrop RISK-OFF; test, not a call)",
 "trigger": "close above 26616.82",
 "stop": "25800",
-"status": "triggered",
-"since": "2026-11-23",
-"last": "25980.12",
-"r": "-0.81"
+"status": "stopped",
+"since": "2026-12-15",
+"last": "25728.48",
+"r": "-1.08"
 },
 {
 "id": "2026-11-21-US30-S",
@@ -98,10 +98,10 @@
 "label": "Dow repair: cash close back above broken support 50,908 (backdrop RISK-OFF; test, not a call)",
 "trigger": "close above 50908",
 "stop": "48876",
-"status": "triggered",
-"since": "2026-12-01",
-"last": "49148.59",
-"r": "-0.87"
+"status": "stopped",
+"since": "2026-12-14",
+"last": "48499.55",
+"r": "-1.18"
 },
 {
 "id": "2026-11-30-TSLA-L",
@@ -115,5 +115,18 @@
 "since": "2026-12-07",
 "last": "368.12",
 "r": "-2.81"
+},
+{
+"id": "2026-12-14-US30-S",
+"phase": "practice",
+"symbol": "US30",
+"direction": "short",
+"label": "Dow breakdown test: cash close below support 47,998.86; invalid on a close above the 11 Dec close 48,993.88 (backdrop RISK-OFF, Dow not confirmed; practice test, not a call)",
+"trigger": "close below 47998.86",
+"stop": "48993.88",
+"status": "triggered",
+"since": "2026-12-15",
+"last": "47713.51",
+"r": "0.00"
 }
 ]
