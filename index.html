@@ -1,4 +1,15 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#0a0f10;color:#e6eeee}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#0a0f10;color:#e6eeee}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
+/* fit: nothing cut off on narrow screens (17 Dec 2026) */
+table.tight th,table.tight td{padding-left:4px!important;padding-right:4px!important;font-size:12.5px}
+table.stk{width:100%}
+table.stk thead{display:none}
+table.stk tr{display:grid;padding:8px 0;border-bottom:1px solid rgba(127,127,127,.25)}
+table.stk td{display:flex;justify-content:space-between;align-items:center;gap:12px;border:0!important;padding:3px 14px!important;text-align:right;white-space:normal;overflow-wrap:anywhere;min-width:0!important;max-width:none!important}
+table.stk td::before{content:attr(data-l);color:#93a4a6;font-weight:400;text-align:left;flex:none;max-width:45%}
+table.stk td[data-l=""]::before{display:none}
+table.stk td svg{max-width:55%}
+.fitwrap{flex-wrap:wrap!important;overflow-x:visible!important}
+</style></head><body>
 <title>United Against Poverty · UAP</title><meta name="theme-color" content="#0a0f10"><link rel="icon" href="assets/uap-mark.jpg"><meta name="description" content="United Against Poverty: empowering Lesotho through quality education and financial literacy. The UAP Watchlist and the daily desk read.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -264,7 +275,7 @@ addEventListener('hashchange',show);addEventListener('resize',()=>{if(!box.hidde
 
 <aside class="rail">
 <section class="card bd" aria-live="polite">
-<div class="ch"><h3 id="bdTitle">Backdrop at the last close</h3><span class="meta">DXY, 10Y, VIX</span></div>
+<div class="ch"><h3 id="bdTitle">Backdrop at the desk read</h3><span class="meta">DXY, 10Y, VIX</span></div>
 <div class="big" id="bdState"></div>
 <ul class="sig" id="bdSig"></ul>
 <div class="kv" id="bdMeta"></div>
@@ -324,8 +335,8 @@ addEventListener('hashchange',show);addEventListener('resize',()=>{if(!box.hidde
 <div class="card scroll" style="margin-top:16px"><table class="stack">
 <thead><tr><th>Run</th><th>Market time</th><th>SAST now</th><th>SAST in summer</th></tr></thead>
 <tbody>
-<tr><td class="k" data-l="Run">Morning read, last close</td><td data-l="Market time">08:00 London</td><td data-l="SAST now">10:00</td><td data-l="SAST in summer">09:00 from 28 Mar 2027</td></tr>
-<tr><td class="k" data-l="Run">Live read, US open</td><td data-l="Market time">09:30 New York</td><td data-l="SAST now">16:30</td><td data-l="SAST in summer">15:30 from 14 Mar 2027</td></tr>
+<tr><td class="k" data-l="Run">London open read (built on the last US close)</td><td data-l="Market time">08:00 London</td><td data-l="SAST now">10:00</td><td data-l="SAST in summer">09:00 from 28 Mar 2027</td></tr>
+<tr><td class="k" data-l="Run">US open read (live)</td><td data-l="Market time">09:30 New York</td><td data-l="SAST now">16:30</td><td data-l="SAST in summer">15:30 from 14 Mar 2027</td></tr>
 </tbody></table>
 </div>
 </div>
@@ -415,11 +426,57 @@ addEventListener('hashchange',show);addEventListener('resize',()=>{if(!box.hidde
 </div></section>
 
 <footer class="gut"><div class="wrap">
-<div><b>United Against Poverty · UAP Website</b><br>Moshate Letlela · <a href="tel:+26659043996">+266 5904 3996</a> · <a href="mailto:moshatewerk266@gmail.com">moshatewerk266@gmail.com</a> · <a href="https://www.instagram.com/moshate_wyckoff/">Instagram @moshate_wyckoff</a> · @moshate elsewhere<br><br>A learning and review tool for the UAP 2027 time test, 1 January to 31 December 2027. It explains structure; it does not call trades. Not financial advice.</div>
+<div><b>United Against Poverty · UAP Website</b><br>Moshate Letlela · <a href="tel:+26659043996">+266 5904 3996</a> · <a href="mailto:moshatewerk266@gmail.com">moshatewerk266@gmail.com</a> · <a href="https://www.instagram.com/moshate_wyckoff/">Instagram @moshate_wyckoff</a> · @moshate elsewhere<br><br>The UAP 2027 time test runs from 1 January to 31 December 2027.</div>
 <div>Prices are the last desk read, not a live feed.<br><br>Market hours follow each exchange's regular session. US holidays come from the NYSE calendar and London's from Forex Factory's bank holidays; Johannesburg holidays are not checked.</div>
 <div><a href="#desk">Open the UAP Terminal Desk Newsletter</a><br><a href="https://www.tradingview.com/watchlists/29080883/">UAP Watchlist on TradingView</a></div>
 </div></footer>
 
+<script>
+// fit: re-checks the layout whenever it changes; a table wider than its box is first tightened,
+// then stacked into labelled rows; a chip bar that overflows wraps onto more lines.
+(function(){
+ const SKIP='.tape,.track,.vp,.uapnav,.belt,svg';
+ const label=t=>{const hs=[...t.querySelectorAll('thead th')].map(h=>h.textContent.trim());
+  t.querySelectorAll('tbody tr').forEach(tr=>{let i=0;[...tr.cells].forEach(td=>{if(!td.hasAttribute('data-l'))td.setAttribute('data-l',td.colSpan>1?'':(hs[i]||''));i+=td.colSpan||1})})};
+ const over=e=>e.scrollWidth>e.clientWidth+1;
+ const run=()=>{document.querySelectorAll('table').forEach(t=>{if(t.closest(SKIP))return;const box=t.parentElement;if(!box||!box.clientWidth)return;
+   t.classList.remove('tight','stk');if(t.classList.contains('stack'))return;
+   if(!over(box)&&t.scrollWidth<=box.clientWidth+1)return;
+   t.classList.add('tight');if(!over(box)&&t.scrollWidth<=box.clientWidth+1)return;
+   t.classList.remove('tight');label(t);t.classList.add('stk')});
+  document.querySelectorAll('.tabs,.chips,[role=tablist]').forEach(b=>{if(b.closest(SKIP))return;b.classList.remove('fitwrap');if(over(b))b.classList.add('fitwrap')})};
+ let q=0;const later=()=>{cancelAnimationFrame(q);q=requestAnimationFrame(()=>{mo.disconnect();run();mo.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden']})})};
+ const mo=new MutationObserver(later);
+ addEventListener('resize',later);addEventListener('load',later);
+ if(document.readyState!=='loading')later();else document.addEventListener('DOMContentLoaded',later);
+})();
+// session: which markets were in session when the read was made, from the desk's own stamp
+window.uapSession=function(s){
+ const m=/^(\d{4})-(\d\d)-(\d\d) (\d\d):(\d\d) SAST/.exec((s&&(s.prepared||s.generated))||'');if(!m)return null;
+ const t=new Date(Date.UTC(+m[1],m[2]-1,+m[3],+m[4]-2,+m[5]));
+ const at=tz=>{const p=new Intl.DateTimeFormat('en-GB',{timeZone:tz,weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(t);const g=k=>(p.find(x=>x.type===k)||{}).value;return{wd:g('weekday'),min:+g('hour')*60+ +g('minute')}};
+ const wk=d=>d!=='Sat'&&d!=='Sun',tk=at('Asia/Tokyo'),ld=at('Europe/London'),ny=at('America/New_York');
+ const usOpen=s.us_cash==='open',open=[];
+ if(wk(tk.wd)&&tk.min>=540&&tk.min<900)open.push('Tokyo');
+ const UKH=['2026-12-25','2026-12-28','2027-01-01','2027-03-26','2027-03-29','2027-05-03','2027-05-31','2027-08-30','2027-12-27','2027-12-28'];// LSE holidays through the test
+ const ldDate=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London'}).format(t);
+ if(wk(ld.wd)&&!UKH.includes(ldDate)&&ld.min>=480&&ld.min<990)open.push('London');
+ if(usOpen)open.push('New York');
+ const MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],DW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+ const dd=x=>{const q=/^(\d{4})-(\d\d)-(\d\d)/.exec(x||'');if(!q)return '';const d=new Date(Date.UTC(+q[1],q[2]-1,+q[3]));return `${DW[d.getUTCDay()]} ${+q[3]} ${MN[+q[2]-1]}`};
+ let run;
+ if(usOpen)run='US open read';
+ else if(s.us_holiday)run='US holiday read';
+ else if(!wk(ny.wd))run='Weekend read';
+ else if(ny.min<570)run=open.includes('London')?'London open read':'Pre-market read';
+ else run='After the US close read';
+ const us=usOpen?'US cash session live (levels provisional until the close)':s.us_holiday?`US cash closed for ${s.us_holiday}`:ny.min<570&&wk(ny.wd)?'US cash closed until 09:30 New York':'US cash closed';
+ const when=`${m[4]}:${m[5]} SAST ${dd(m[1]+'-'+m[2]+'-'+m[3])}`;
+ const basis=s.last_close?(usOpen?`last completed close ${dd(s.last_close)}`:`built on the ${dd(s.last_close)} US close`):'';
+ return{run,when,open,us,basis,text:`${run} · ${when} · In session: ${open.length?open.join(', '):'no major cash market'} · ${us}${basis?' · '+basis:''}`};
+};
+
+</script>
 <script>
 {
 // data: read from the same files the desk publishes (data/*.json), so one push updates the site
@@ -464,8 +521,9 @@ const cnt=k=>rows.filter(x=>x.r[4]===k).length, lv=k=>rows.filter(x=>x.r[5]===k)
 document.getElementById("boardTitle").textContent=`${prov?"Live read "+SNAP.read+" (provisional until the close)":"Close "+SNAP.close}: ${cnt("CONSTRUCTIVE")} constructive, ${cnt("WEAK")} weak, ${lv("support_broken")} supports broken, ${lv("breakout")} breakouts`;
 const TODAY=(()=>{try{return new Intl.DateTimeFormat("en-CA",{timeZone:"Africa/Johannesburg"}).format(new Date())}catch(e){return new Date().toISOString().slice(0,10)}})();
 const testTxt=SNAP.test==="live"&&SNAP.session?`2027 test · session ${SNAP.session} of 251`:SNAP.test==="ended"||TODAY>"2027-12-31"?"2027 test complete":TODAY<"2027-01-01"?`Practice · ${Math.round((Date.parse("2027-01-01")-Date.parse(TODAY))/864e5)} days to the 2027 test`:"UAP 2027 time test";
-document.getElementById("kick").innerHTML=`<span class="tbadge">${esc(testTxt)}</span>UAP Watchlist · ${prov?"Live read "+esc(SNAP.read)+" · last close "+esc(SNAP.close.split(" (")[0]):"Close "+esc(SNAP.close.split(" (")[0])} · Published ${esc(SNAP.published)}`;
-document.getElementById("bdTitle").textContent=prov?"Backdrop at the live desk read":"Backdrop at the last close";
+const SES=window.uapSession?window.uapSession(_S):null;
+document.getElementById("kick").innerHTML=`<span class="tbadge">${esc(testTxt)}</span>UAP Watchlist · ${SES?esc(SES.text):(prov?"Live read "+esc(SNAP.read)+" · last close "+esc(SNAP.close.split(" (")[0]):"Close "+esc(SNAP.close.split(" (")[0]))+" · Published "+esc(SNAP.published)}`;
+document.getElementById("bdTitle").textContent=SES?"Backdrop at the "+SES.run.replace(/^US holiday read$/,"US holiday read")+", "+SES.when:(prov?"Backdrop at the live desk read":"Backdrop at the last close");
 const rowH=({r})=>{const [sym,px,p,s,st,ls,line,ch]=r;
  const lvl=ls==="support_broken"?`<span class="lvl dn">▼ ${esc(line)}</span>`:ls==="breakout"?`<span class="lvl">▲ ${esc(line)}</span>`:"";
  const L=LABEL[st];
@@ -721,8 +779,6 @@ function render(sym,D){
  if(fxh)h+=`<h3>UAP Flex</h3>`+fxh;
  const th=(D.thesis||[]).find(r=>r.symbol===sym);
  if(th)h+=`<h3>Why it is on the watchlist</h3><p>${esc(th.thesis)}</p>`;
- if(sym==='ANT')h+=`<p class="sub">Conflict of interest: Anthropic makes the model that writes this desk, so read ANT with extra scepticism.</p>`;
- h+=`<p class="sub" style="margin-top:22px">Learning and review only. Not financial advice.</p>`;
  return h;
 }
 async function open_(sym){
@@ -760,5 +816,12 @@ header.top .afil{flex:0 0 240px}
 .links.belt a{flex:none;padding:12px 0;color:var(--mute);font-weight:500;border-bottom:2px solid transparent}
 .links.belt a:hover,.links.belt a:focus-visible{color:var(--ink);border-bottom-color:var(--brand)}
 @media(max-width:600px){.links.belt{display:flex;justify-content:flex-start;gap:0 22px;font-size:14px}}
+</style>
+<style>
+/* fit, late rules (17 Dec 2026): wrap instead of cutting off */
+.links.belt{flex-wrap:wrap!important;overflow-x:visible!important;gap:0 18px!important}
+.r .sy small{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere;line-height:1.3}
+.pill{white-space:normal!important;max-width:100%;text-align:center}
+.fr .c3,.fr .c4{white-space:normal!important;overflow-wrap:anywhere}
 </style>
 </body></html>

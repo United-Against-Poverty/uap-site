@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>UAP Terminal Desk Newsletter</title>
-<meta name="description" content="United Against Poverty: the daily UAP Terminal desk read of the UAP Watchlist. Learning and review, not financial advice.">
+<meta name="description" content="United Against Poverty: the daily UAP Terminal desk read of the UAP Watchlist, stamped with the market session in play.">
 <meta name="theme-color" content="#0a0f10">
 <link rel="icon" href="../assets/uap-mark.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,9 +17,66 @@ html, body { margin: 0; background: #0a0f10; color: #e6eeee; }
 body { font: 15px/1.5 var(--font-anthropic-sans); -webkit-text-size-adjust: 100%; }
 #dash-root { padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); max-width: 1400px; margin: 0 auto; }
 .nl .tip { position: absolute; pointer-events: none; background: #131c1e; border: 1px solid #243134; border-radius: 8px; padding: 6px 8px; font-size: 12.5px; box-shadow: var(--cds-shadow-popover); z-index: 5; }
+
+/* fit: nothing cut off on narrow screens (17 Dec 2026) */
+table.tight th,table.tight td{padding-left:4px!important;padding-right:4px!important;font-size:12.5px}
+table.stk{width:100%}
+table.stk thead{display:none}
+table.stk tr{display:grid;padding:8px 0;border-bottom:1px solid rgba(127,127,127,.25)}
+table.stk td{display:flex;justify-content:space-between;align-items:center;gap:12px;border:0!important;padding:3px 14px!important;text-align:right;white-space:normal;overflow-wrap:anywhere;min-width:0!important;max-width:none!important}
+table.stk td::before{content:attr(data-l);color:#93a4a6;font-weight:400;text-align:left;flex:none;max-width:45%}
+table.stk td[data-l=""]::before{display:none}
+table.stk td svg{max-width:55%}
+.fitwrap{flex-wrap:wrap!important;overflow-x:visible!important}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="dash-shim.js"></script>
+<script>
+// fit: re-checks the layout whenever it changes; a table wider than its box is first tightened,
+// then stacked into labelled rows; a chip bar that overflows wraps onto more lines.
+(function(){
+ const SKIP='.tape,.track,.vp,.uapnav,.belt,svg';
+ const label=t=>{const hs=[...t.querySelectorAll('thead th')].map(h=>h.textContent.trim());
+  t.querySelectorAll('tbody tr').forEach(tr=>{let i=0;[...tr.cells].forEach(td=>{if(!td.hasAttribute('data-l'))td.setAttribute('data-l',td.colSpan>1?'':(hs[i]||''));i+=td.colSpan||1})})};
+ const over=e=>e.scrollWidth>e.clientWidth+1;
+ const run=()=>{document.querySelectorAll('table').forEach(t=>{if(t.closest(SKIP))return;const box=t.parentElement;if(!box||!box.clientWidth)return;
+   t.classList.remove('tight','stk');if(t.classList.contains('stack'))return;
+   if(!over(box)&&t.scrollWidth<=box.clientWidth+1)return;
+   t.classList.add('tight');if(!over(box)&&t.scrollWidth<=box.clientWidth+1)return;
+   t.classList.remove('tight');label(t);t.classList.add('stk')});
+  document.querySelectorAll('.tabs,.chips,[role=tablist]').forEach(b=>{if(b.closest(SKIP))return;b.classList.remove('fitwrap');if(over(b))b.classList.add('fitwrap')})};
+ let q=0;const later=()=>{cancelAnimationFrame(q);q=requestAnimationFrame(()=>{mo.disconnect();run();mo.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden']})})};
+ const mo=new MutationObserver(later);
+ addEventListener('resize',later);addEventListener('load',later);
+ if(document.readyState!=='loading')later();else document.addEventListener('DOMContentLoaded',later);
+})();
+// session: which markets were in session when the read was made, from the desk's own stamp
+window.uapSession=function(s){
+ const m=/^(\d{4})-(\d\d)-(\d\d) (\d\d):(\d\d) SAST/.exec((s&&(s.prepared||s.generated))||'');if(!m)return null;
+ const t=new Date(Date.UTC(+m[1],m[2]-1,+m[3],+m[4]-2,+m[5]));
+ const at=tz=>{const p=new Intl.DateTimeFormat('en-GB',{timeZone:tz,weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(t);const g=k=>(p.find(x=>x.type===k)||{}).value;return{wd:g('weekday'),min:+g('hour')*60+ +g('minute')}};
+ const wk=d=>d!=='Sat'&&d!=='Sun',tk=at('Asia/Tokyo'),ld=at('Europe/London'),ny=at('America/New_York');
+ const usOpen=s.us_cash==='open',open=[];
+ if(wk(tk.wd)&&tk.min>=540&&tk.min<900)open.push('Tokyo');
+ const UKH=['2026-12-25','2026-12-28','2027-01-01','2027-03-26','2027-03-29','2027-05-03','2027-05-31','2027-08-30','2027-12-27','2027-12-28'];// LSE holidays through the test
+ const ldDate=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London'}).format(t);
+ if(wk(ld.wd)&&!UKH.includes(ldDate)&&ld.min>=480&&ld.min<990)open.push('London');
+ if(usOpen)open.push('New York');
+ const MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],DW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+ const dd=x=>{const q=/^(\d{4})-(\d\d)-(\d\d)/.exec(x||'');if(!q)return '';const d=new Date(Date.UTC(+q[1],q[2]-1,+q[3]));return `${DW[d.getUTCDay()]} ${+q[3]} ${MN[+q[2]-1]}`};
+ let run;
+ if(usOpen)run='US open read';
+ else if(s.us_holiday)run='US holiday read';
+ else if(!wk(ny.wd))run='Weekend read';
+ else if(ny.min<570)run=open.includes('London')?'London open read':'Pre-market read';
+ else run='After the US close read';
+ const us=usOpen?'US cash session live (levels provisional until the close)':s.us_holiday?`US cash closed for ${s.us_holiday}`:ny.min<570&&wk(ny.wd)?'US cash closed until 09:30 New York':'US cash closed';
+ const when=`${m[4]}:${m[5]} SAST ${dd(m[1]+'-'+m[2]+'-'+m[3])}`;
+ const basis=s.last_close?(usOpen?`last completed close ${dd(s.last_close)}`:`built on the ${dd(s.last_close)} US close`):'';
+ return{run,when,open,us,basis,text:`${run} · ${when} · In session: ${open.length?open.join(', '):'no major cash market'} · ${us}${basis?' · '+basis:''}`};
+};
+
+</script>
 </head><body><div id="dash-root">
 <meta name="dash-one-writer">
 <meta name="dash-form" content="freeform">
@@ -294,7 +351,7 @@ body { font: 15px/1.5 var(--font-anthropic-sans); -webkit-text-size-adjust: 100%
       <div class="brand tb"><img src="../assets/uap-mark.jpg" alt="United Against Poverty logo" width="40" height="40"><div><div class="wm"><span>United</span> <span class="a">Against</span> <span class="p">Poverty</span></div><div class="wm-sub">UAP Terminal</div></div></div>
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;min-width:0">
         <span class="tbadge" data-draw="testbadge" data-source="summary" data-field="test_phase" data-row="0">UAP 2027 time test</span>
-        <p class="meta">Data as of <span data-draw="asof" data-source="summary" data-field="asof" data-row="0">—</span> · prepared <span data-draw="prepared" data-source="summary" data-field="prepared" data-row="0">—</span> · learning and review, not financial advice</p>
+        <p class="meta">Data as of <span data-draw="asof" data-source="summary" data-field="asof" data-row="0">—</span> · <span data-draw="session" data-source="summary" data-row="0">—</span></p>
         <p class="meta"><a href="../#home" target="_top" style="color:inherit">Home</a> · <a href="../#geopolicy" target="_top" style="color:inherit">Geopolicy Reader</a> · <a href="../#flex" target="_top" style="color:inherit">UAP Flex</a></p>
       </div>
     </header>
@@ -510,7 +567,7 @@ body { font: 15px/1.5 var(--font-anthropic-sans); -webkit-text-size-adjust: 100%
     </section>
 
     <section class="pg" id="scen" aria-label="Scenarios and review" hidden>
-      <div class="pg-title"><h2>Scenarios, Dow check and review</h2><span class="muted">Close-based tests, not trades: practice until 31 Dec 2026, the test from 1 Jan 2027</span></div>
+      <div class="pg-title"><h2>Scenarios, Dow check and review</h2><span class="muted">Close-based tests: practice until 31 Dec 2026, the test from 1 Jan 2027</span></div>
       <div class="grid2">
         <section class="card"><div class="ch"><h3>Scenario log</h3></div>
           <div class="scroll"><table data-source="scenarios" data-row-key="id">
@@ -617,7 +674,7 @@ body { font: 15px/1.5 var(--font-anthropic-sans); -webkit-text-size-adjust: 100%
           <li><span class="k">PC</span>Open it in Chrome or Edge and use the browser menu to install the page as an app, or to create a shortcut that opens in its own window. Pin that to your taskbar.</li>
           <li><span class="k">Updates</span>The London-open and US-open runs refresh it on weekdays; your existing Claude notifications tell you when each read lands.</li>
         </ul></section>
-      <p class="muted">A learning and review tool for the UAP 2027 time test, 1 January to 31 December 2027. The weeks before it are practice, to make the system and the journal robust. It explains structure; it does not call trades. Not financial advice.</p>
+      <p class="muted">The desk read for the UAP 2027 time test, 1 January to 31 December 2027. The weeks before it are practice, to make the system and the journal robust.</p>
     </section>
 
     <section class="pg" id="more" aria-label="More" hidden>
@@ -674,6 +731,7 @@ dash.calc('signals_on', { inputs: ['summary'], title: 'Backdrop signals on',
   const text = (name, src, field, map) => dash.draw(name, (el) => { const r = one(src); el.textContent = r && r[field] != null ? (map ? map(r[field], r) : r[field]) : '—'; });
   text('asof', 'summary', 'asof', (v) => fmtDate(parse(v)));
   text('prepared', 'summary', 'prepared');
+  dash.draw('session', (el) => { const r = one('summary'), x = r && window.uapSession ? window.uapSession(r) : null; el.textContent = x ? x.text : '—'; });
   text('headline', 'summary', 'headline');
   text('bstate', 'summary', 'backdrop');
   text('sigusd', 'summary', 'dollar_up', (v) => v ? 'Yes' : 'No');
