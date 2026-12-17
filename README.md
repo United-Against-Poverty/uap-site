@@ -9,4 +9,3 @@ One static site for the UAP desk, published with GitHub Pages:
 - `assets/`: logo, fonts, book cover and PDF
 - `.github/workflows/discord.yml`: posts each new desk read to the floor traders' Discord channel (needs the `DISCORD_WEBHOOK_URL` repository secret)
 
-Learning and review for the UAP time test. Practice scenarios, not trade calls. Not financial advice.

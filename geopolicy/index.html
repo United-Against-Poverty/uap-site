@@ -35,6 +35,7 @@ button:focus-visible,g[tabindex]:focus-visible{outline:2px solid var(--acc);outl
 @media(max-width:900px){.net{grid-template-columns:minmax(0,1fr)}}
 .map{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow-x:auto}
 svg{display:block;width:100%;min-width:640px;height:auto}
+@media(max-width:680px){.map::before{content:"Swipe sideways to see the whole map \2192";display:block;position:sticky;left:0;width:max-content;font-size:12.5px;padding:8px 12px 0;color:var(--mute,#93a4a6)}}
 svg text{fill:var(--ink);font:12px Inter,sans-serif}
 svg .lay{fill:var(--mut);font-size:11px}
 svg g[tabindex]{cursor:pointer}
@@ -133,7 +134,7 @@ ul{padding-left:20px}li{margin:6px 0}
 <div><div id="fswap"></div><h3 class="h3" style="margin-top:18px">Too hot to buy now</h3><p class="note" id="fhot" style="margin:0"></p>
 <h3 class="h3" style="margin-top:18px">Where stock money is flowing</h3><div class="tw"><table class="stack" id="fin"><thead><tr><th>Symbol</th><th>Sector</th><th>Quarter vs SPY</th><th>Money flow</th></tr></thead><tbody></tbody></table></div></div>
 </div>
-<p class="note">Currency returns are price only (no carry or swap points). Money flow = share of 20-day dollar volume on up days (under 0.40 with a falling trend = drained). Every change is the rule's output on a paper portfolio, logged and posted to Discord; nothing is bought or sold. Not financial advice.</p>
+<p class="note">Currency returns are price only (no carry or swap points). Money flow = share of 20-day dollar volume on up days (under 0.40 with a falling trend = drained). Every change is the rule's output on a paper portfolio, logged and posted to Discord; nothing is bought or sold.</p>
 </div></section>
 <section class="band" style="background:var(--soft)"><div class="wrap split">
 <div><h2>What the quarter says</h2><ul id="take"></ul></div>
@@ -142,12 +143,11 @@ ul{padding-left:20px}li{margin:6px 0}
 <li>"Leveraged funds" covers hedge funds and CTAs trading futures. It misses their stock, ETF and swap books, so it is only part of their activity.</li>
 <li>The growing leveraged-fund short in T-notes is mostly the cash-futures basis trade: short futures against long Treasury bonds. Asset managers took the other side (<span id="amtn"></span>). It is a funding trade, not a clean bet on yields.</li>
 <li>An edge here is a comparison of two quarter-end snapshots, not a proven cause. Liquidity rose while prices fell, which is the point of comparing them.</li>
-<li>Learning and review for the UAP 2027 time test. Not financial advice.</li>
 </ul></div>
 </div></section>
 
 <footer class="band" style="border-top:1px solid var(--line)"><div class="wrap note">
-<p style="margin:0 0 8px;color:var(--ink)"><b>United Against Poverty</b> · Learn · Invest · Compound. Learning and review only, not financial advice.</p>
+<p style="margin:0 0 8px;color:var(--ink)"><b>United Against Poverty</b> · Learn · Invest · Compound.</p>
 Sources: FRED (Federal Reserve H.4.1: WALCL, WTREGEN, WRESBAL; NY Fed RRPONTSYD; DFEDTARU; ECB ECBASSETSW and ECBDFR; BoJ JPNASSETS), CFTC Traders in Financial Futures and Disaggregated reports (publicreporting.cftc.gov), UAP desk closes (Yahoo Finance, US Treasury, Stooq spot gold). Data built <span id="built"></span>. <span id="gapsx"></span>
 </div></footer>
 
@@ -196,7 +196,7 @@ const svg=document.getElementById('svg'); let mode='all', sel=null; const P={};
 const NS='http://www.w3.org/2000/svg';
 function draw(){
  const W=Math.max(640,svg.clientWidth||900), H=665;
- svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ svg.setAttribute('viewBox',`-48 0 ${W+96} ${H}`);// side margin so edge labels are never clipped
  const xs=[W*0.09,W*0.42,W*0.76];
  const place=(arr,x,top,bot)=>arr.forEach((n,i)=>{P[n.id]={x,y:top+(bot-top)*(arr.length===1?0.5:i/(arr.length-1)),n}});
  place(L1,xs[0],150,470);place(L2,xs[1],90,550);place(L3,xs[2],56,620);
@@ -281,7 +281,7 @@ const held=P.fx_positions||[];
 document.getElementById('fpos').innerHTML=`<h3 class="h3" style="margin-top:0">Held now</h3>`+(held.length?held.map(p=>`<div class="sw"><b>${p.dir==='long'?'Long':'Short'} ${p.pair}</b> <span class="note">since ${fmtD(p.opened)}</span><p>Entry ${fmt(p.entry,4)} · now ${fmt(p.price,4)} · <span class="${p.ret>=0?'up':'dn'}">${p.ret>=0?'+':''}${(p.ret*100).toFixed(2)}%</span>${(P.fx_early||[]).includes(p.pair)?' · <span class="dn">turned against us: rotates early</span>':''}</p></div>`).join(''):'<p class="note">No positions yet.</p>')+((C.pick||[]).some(x=>!held.find(h=>h.pair===x.pair))?`<p class="note">Next rotation would hold: ${(C.pick||[]).map(x=>(x.dir==='long'?'long ':'short ')+x.pair).join(', ')}.</p>`:'')+((P.applied||[]).length?`<p class="note">Applied today: ${P.applied.map(a=>a.sleeve+': out '+a.out.join(', ')+', in '+a.in.join(', ')+' ('+a.why+')').join('; ')}.</p>`:'');
 document.querySelector('#fpairs tbody').innerHTML=(C.top_pairs||[]).slice(0,8).map(p=>`<tr><td><b>${p.dir==='long'?'Long':'Short'} ${p.pair}</b></td><td>${p.score.toFixed(2)}</td><td class="${p.ret20>=0?'up':'dn'}">${pc(p.ret20)}%</td><td>${p.trend?'Yes':'No'}</td></tr>`).join('');
 document.querySelector('#fhold tbody').innerHTML=(S.holdings||[]).map(r=>`<tr><td><b>${r.symbol}</b></td><td class="${r.rs63>0?'up':'dn'}">${pc(r.rs63)} pts</td><td class="${r.rs20>0?'up':'dn'}">${pc(r.rs20)} pts</td><td>${fl(r.flow)}</td><td class="${r.drained?'dn':''}">${r.drained?'Drained':r.new?'New ('+r.bars+' sessions)':'Holding'}</td></tr>`).join('');
-document.getElementById('fswap').innerHTML=`<h3 class="h3" style="margin-top:0">Quarter-end swap (at most one)</h3>`+(S.swap?`<div class="sw"><b><span class="dn">${S.swap.out}</span> → <span class="up">${S.swap.in}</span></b> <span class="note">${S.swap.in_sector}</span><p>Out: ${S.swap.why_out}.</p><p>In: ${S.swap.why_in}.</p><p class="note">${P.quarter_end?'Applied today if this is the quarter-end run.':'Applies only at the quarter end, if it still qualifies then.'}</p></div>`:'<p class="note">No holding is severely drained: no stock swap.</p>');
+document.getElementById('fswap').innerHTML=`<h3 class="h3" style="margin-top:0">Quarter-end swap (at most one)</h3>`+(S.swap?`<div class="sw"><b><span class="dn">${S.swap.out}</span> → <span class="up">${S.swap.in}</span></b> <span class="note">${S.swap.in_sector}</span><p>Out: ${S.swap.why_out}.</p><p>In: ${S.swap.why_in}.</p><p class="note">${P.quarter_end?'Applied today if this is the quarter-end run.':'Applies only at the quarter end, if it still qualifies then.'}</p></div>`:(S.hold?`<p class="note">${S.hold}</p>`:'<p class="note">No holding is severely drained: no stock swap.</p>'));
 document.getElementById('fhot').textContent=(S.too_hot||[]).length?S.too_hot.map(r=>`${r.symbol} (${pc(r.rs20)} pts in a month)`).join(', ')+'.':'None.';
 document.querySelector('#fin tbody').innerHTML=(S.top_inflow||[]).slice(0,8).map(r=>`<tr><td><b>${r.symbol}</b></td><td>${r.sector}</td><td class="up">${pc(r.rs63)} pts</td><td>${fl(r.flow)}</td></tr>`).join('');
 }

@@ -11,13 +11,7 @@
    "NVDA",
    "GOOGL"
   ],
-  "swap": {
-   "out": "NVDA",
-   "in": "REGN",
-   "in_sector": "Health Care",
-   "why_out": "rs63 -35.6 pts vs SPY, flow 0.32, below 200-day avg, behind SPY this month",
-   "why_in": "score 4.84, rs63 +39.1 pts, flow 0.59"
-  },
+  "swap": null,
   "holdings": [
    {
     "symbol": "NVDA",
@@ -651,7 +645,8 @@
     "rs63": -0.3245,
     "flow": 0.2627
    }
-  ]
+  ],
+  "hold": "The stock sleeve stays the UAP10 until the end of Q1 2027; the first stock change can come at the 31 Mar 2027 quarter end (today the rule would swap NVDA for REGN)."
  },
  "fx": {
   "strength": [
