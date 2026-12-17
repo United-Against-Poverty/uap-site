@@ -78,5 +78,45 @@
 "change": null,
 "change_unit": "",
 "source": "US Bureau of Labor Statistics"
+},
+{
+"key": "BAMLH0A0HYM2",
+"label": "US high-yield credit spread (%)",
+"value": 3.91,
+"unit": "",
+"date": "2026-12-15",
+"change": 0.48,
+"change_unit": "over 20 observations",
+"source": "FRED BAMLH0A0HYM2"
+},
+{
+"key": "DTWEXBGS",
+"label": "Broad trade-weighted dollar",
+"value": 125.1602,
+"unit": "",
+"date": "2026-12-11",
+"change": 2.617,
+"change_unit": "over 20 observations",
+"source": "FRED DTWEXBGS"
+},
+{
+"key": "T10YIE",
+"label": "10Y breakeven inflation (%)",
+"value": 2.09,
+"unit": "",
+"date": "2026-12-16",
+"change": -0.12,
+"change_unit": "over 20 observations",
+"source": "FRED T10YIE"
+},
+{
+"key": "DFII10",
+"label": "10Y real yield, TIPS (%)",
+"value": 2.77,
+"unit": "",
+"date": "2026-12-15",
+"change": -0.15,
+"change_unit": "over 20 observations",
+"source": "FRED DFII10"
 }
 ]

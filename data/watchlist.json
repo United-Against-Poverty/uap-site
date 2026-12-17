@@ -22,8 +22,8 @@
 "reward_risk": 0.84,
 "live": false,
 "as_of_time": "close 2026-12-16",
-"now": "Now 10:30 SAST: 3,673.29 (+0.42% since the close)",
-"read": "Now 10:30 SAST: 3,673.29 (+0.42% since the close). Spot closed 3,657.995 (-1.05%, Stooq) after a low of 3,613.635, its lowest since 2 Dec; now 3,673.29 (+0.42%), a bargain-hunting bounce per Reuters. Primary and secondary DOWN (WEAK), inside 3,424.18 to 3,854.265; reward to risk only 0.84."
+"now": "Now 15:18 SAST: 3,685.60 (+0.75% since the close)",
+"read": "Now 15:18 SAST: 3,685.60 (+0.75% since the close). Spot closed 3,657.995 (-1.05%, Stooq) after a low of 3,613.635; now 3,685.6 (+0.75%), helped by the softer dollar. Primary and secondary DOWN (WEAK), inside 3,424.18 to 3,854.265; reward to risk only 0.84."
 },
 {
 "order": 2,
@@ -48,8 +48,8 @@
 "reward_risk": null,
 "live": false,
 "as_of_time": "close 2026-12-16",
-"now": "Now 10:19 SAST: 106.43 (-0.18% since the close)",
-"read": "BREAKOUT over 102.49 (6.8 ATR above): holding above confirms; next resistance none (new high). Now 10:19 SAST: 106.43 (-0.18% since the close). Closed 106.62 (+0.85%), a 21-month high per Reuters; now 106.427 (-0.18%). Far above old resistance 102.49 (6.75 ATR): strong but stretched."
+"now": "Now 15:08 SAST: 106.14 (-0.45% since the close)",
+"read": "BREAKOUT over 102.49 (6.8 ATR above): holding above confirms; next resistance none (new high). Now 15:08 SAST: 106.14 (-0.45% since the close). Closed 106.62 (+0.85%), a 21-month high (Reuters); now 106.135 (-0.45%) as the dollar eased before the ECB. Still far above old resistance 102.49 (6.75 ATR)."
 },
 {
 "order": 3,
@@ -178,8 +178,8 @@
 "reward_risk": 11.87,
 "live": false,
 "as_of_time": "close 2026-12-16",
-"now": "Now 10:29 SAST: 45,095.15 (+2.52% since the close)",
-"read": "Now 10:29 SAST: 45,095.15 (+2.52% since the close). Closed 43,988.54 (-0.56%), now 45,095.15 (+2.52%) as crypto followed tech overnight. Primary and secondary DOWN; COT specs barely long (11% of range)."
+"now": "Now 15:18 SAST: 45,541.92 (+3.53% since the close)",
+"read": "Now 15:18 SAST: 45,541.92 (+3.53% since the close). Closed 43,988.54 (-0.56%), now 45,541.92 (+3.53%) as crypto tracks the tech futures. Primary and secondary DOWN; COT specs barely long (11% of range)."
 },
 {
 "order": 8,
@@ -361,7 +361,7 @@
 "live": false,
 "as_of_time": "close 2026-12-16",
 "now": "",
-"read": "SUPPORT BROKEN 124.50 (0.2 ATR below): reclaim it to repair; next support none (new low). Up 3.41% to 123.28 with the chip rally, yet still closed just under broken support 124.50 (0.17 ATR). A close back above 124.50 is the repair to watch."
+"read": "SUPPORT BROKEN 124.50 (0.2 ATR below): reclaim it to repair; next support none (new low). Closed 123.28 (+3.41%), just under broken support 124.50 (0.17 ATR). Up about 5% before the bell as reported (Company Chronicle, 13:39 SAST): an open above 124.50 is a test, and only a close above it repairs the level. Lutnick's Senate testimony on chip exports to China is due today."
 },
 {
 "order": 15,
@@ -464,8 +464,8 @@
 "reward_risk": 4.26,
 "live": false,
 "as_of_time": "close 2026-12-16",
-"now": "Now 10:29 SAST: 206.94 (-0.39% since the close), now below support 207.08 (provisional until a close)",
-"read": "Now 10:29 SAST: 206.94 (-0.39% since the close), now below support 207.08 (provisional until a close). Yahoo bar 207.744; now 206.938, under support 207.081 (provisional until a close). Sterling did the falling; the yen also weakened, which softened the drop."
+"now": "Now 15:18 SAST: 206.01 (-0.84% since the close), now below support 207.08 (provisional until a close)",
+"read": "Now 15:18 SAST: 206.01 (-0.84% since the close), now below support 207.08 (provisional until a close). Yahoo bar 207.744; now 206.008 (-0.84%), under support 207.081 (provisional until a close). Since this morning sterling was flat against the dollar while the yen firmed before Friday's BoJ, so the yen drove the afternoon leg."
 },
 {
 "order": 19,
@@ -490,8 +490,8 @@
 "reward_risk": 0.27,
 "live": false,
 "as_of_time": "close 2026-12-16",
-"now": "Now 10:29 SAST: 17.68 (+0.34% since the close)",
-"read": "Now 10:29 SAST: 17.68 (+0.34% since the close). CONSTRUCTIVE at 17.6245, now 17.6837 (+0.34%), just under resistance 17.7197. Rand specs are crowded long (90% of range), so a rand squeeze lower is the risk to the trend."
+"now": "Now 15:18 SAST: 17.68 (+0.29% since the close)",
+"read": "Now 15:18 SAST: 17.68 (+0.29% since the close). CONSTRUCTIVE at 17.6245, now 17.6759 (+0.29%), just under resistance 17.7197. Rand specs are crowded long (90% of range)."
 },
 {
 "order": 20,
@@ -516,8 +516,8 @@
 "reward_risk": null,
 "live": false,
 "as_of_time": "close 2026-12-16",
-"now": "Now 10:30 SAST: 1.994 (-0.13% since the close)",
-"read": "BREAKOUT over 1.9928 (0.3 ATR above): holding above confirms; next resistance none (new high). Now 10:30 SAST: 1.994 (-0.13% since the close). Closed 1.99669 above old resistance 1.9928 (a breakout); now 1.994 (-0.13%) after stronger Australian jobs data, back near the line."
+"now": "Now 15:18 SAST: 1.9857 (-0.55% since the close), now back below resistance 1.9928 (provisional until a close)",
+"read": "BREAKOUT over 1.9928 (0.3 ATR above): holding above confirms; next resistance none (new high). Now 15:18 SAST: 1.9857 (-0.55% since the close), now back below resistance 1.9928 (provisional until a close). Closed 1.99669 above old resistance 1.9928; now 1.9857 (-0.55%), back below it (provisional until a close) as the aussie firmed after its jobs data."
 },
 {
 "order": 21,
@@ -542,8 +542,8 @@
 "reward_risk": null,
 "live": false,
 "as_of_time": "close 2026-12-16",
-"now": "Now 10:29 SAST: 1.2767 (-0.57% since the close)",
-"read": "SUPPORT BROKEN 1.3013 (2.1 ATR below): reclaim it to repair; next support none (new low). Now 10:29 SAST: 1.2767 (-0.57% since the close). Now 1.2767, a 20-month low (as reported), after softer UK inflation; far below broken support 1.3013. Today's BoE decision decides the next leg."
+"now": "Now 15:17 SAST: 1.2777 (-0.50% since the close)",
+"read": "SUPPORT BROKEN 1.3013 (2.1 ATR below): reclaim it to repair; next support none (new low). Now 15:17 SAST: 1.2777 (-0.50% since the close). Now 1.2777, little changed since this morning (1.2767) after the BoE's surprise hold; far below broken support 1.3013. A weaker dollar offset the dovish surprise."
 },
 {
 "order": 22,
@@ -568,8 +568,8 @@
 "reward_risk": null,
 "live": false,
 "as_of_time": "close 2026-12-16",
-"now": "Now 10:29 SAST: 1.0692 (-0.63% since the close)",
-"read": "SUPPORT BROKEN 1.111 (4.8 ATR below): reclaim it to repair; next support none (new low). Now 10:29 SAST: 1.0692 (-0.63% since the close). Now 1.0692, near an 18-month low, under broken support 1.1110. The ECB is expected to hike at 15:15 SAST; the statement matters more than the hike."
+"now": "Now 15:17 SAST: 1.072 (-0.37% since the close)",
+"read": "SUPPORT BROKEN 1.111 (4.8 ATR below): reclaim it to repair; next support none (new low). Now 15:17 SAST: 1.072 (-0.37% since the close). Now 1.0720 (-0.37% on the Yahoo bar, up from 1.0692 this morning) into the ECB decision (15:15 SAST, press conference 15:45). Under broken support 1.1110."
 },
 {
 "order": 23,
@@ -594,8 +594,8 @@
 "reward_risk": null,
 "live": false,
 "as_of_time": "close 2026-12-16",
-"now": "Now 10:29 SAST: 0.6404 (-0.41% since the close)",
-"read": "SUPPORT BROKEN 0.656 (2.1 ATR below): reclaim it to repair; next support none (new low). Now 10:29 SAST: 0.6404 (-0.41% since the close). Now 0.6404 after touching its lowest since August 2025 on Wednesday (Reuters, as reported); WEAK under broken support 0.6560. Jobs data gave a small bounce overnight."
+"now": "",
+"read": "SUPPORT BROKEN 0.656 (2.1 ATR below): reclaim it to repair; next support none (new low). Now 0.6436 (+0.09%), up from 0.6404 this morning after the jobs data and a softer dollar; WEAK under broken support 0.6560."
 },
 {
 "order": 24,
@@ -620,8 +620,8 @@
 "reward_risk": 1.31,
 "live": false,
 "as_of_time": "close 2026-12-16",
-"now": "Now 10:20 SAST: 3,692.40 (+1.47% since the close)",
-"read": "Now 10:20 SAST: 3,692.40 (+1.47% since the close). Feb 2027 gold settled 3,638.80 (-2.66%), WEAK like spot; now 3,692.40. Basis -19.19 against spot is a timing effect (the contract settles before spot's cut-off), not a real discount. Rolls to Apr 2027 on 26 Jan (40 days).",
+"now": "Now 15:08 SAST: 3,715.50 (+2.11% since the close)",
+"read": "Now 15:08 SAST: 3,715.50 (+2.11% since the close). Feb 2027 gold settled 3,638.80 (-2.66%), WEAK like spot; now 3,715.50 (+2.11%). Basis -19.19 against spot is a timing effect, not a real discount. Rolls to Apr 2027 on 26 Jan (40 days).",
 "cash": "XAUUSD",
 "basis_pct": -0.525,
 "basis_note": "closes of 2026-12-16; approximate, the contract settles at a different time from the cash close",
@@ -655,8 +655,8 @@
 "reward_risk": null,
 "live": false,
 "as_of_time": "close 2026-12-16",
-"now": "Now 10:20 SAST: 48,560.00 (+0.50% since the close), now back above broken support 48,515.00 (provisional until a close)",
-"read": "SUPPORT BROKEN 48,515.00 (0.3 ATR below): reclaim it to repair; next support none (new low). Now 10:20 SAST: 48,560.00 (+0.50% since the close), now back above broken support 48,515.00 (provisional until a close). E-mini Dow Mar 2027 closed 48,319, WEAK like US30, premium 402.58 (0.84%). Now 48,560, back above its own broken support 48,515 (provisional). 92 days to expiry; roll to Jun on 11 Mar 2027.",
+"now": "Now 15:08 SAST: 48,658.00 (+0.70% since the close), now back above broken support 48,515.00 (provisional until a close)",
+"read": "SUPPORT BROKEN 48,515.00 (0.3 ATR below): reclaim it to repair; next support none (new low). Now 15:08 SAST: 48,658.00 (+0.70% since the close), now back above broken support 48,515.00 (provisional until a close). E-mini Dow Mar 2027 closed 48,319, WEAK like US30, premium 402.58 (0.84%). Now 48,658, back above its own broken support 48,515 (provisional). Roll to Jun on 11 Mar 2027.",
 "cash": "US30",
 "basis_pct": 0.84,
 "basis_note": "closes of 2026-12-16; approximate, the contract settles at a different time from the cash close",
@@ -690,8 +690,8 @@
 "reward_risk": 6.94,
 "live": false,
 "as_of_time": "close 2026-12-16",
-"now": "Now 10:20 SAST: 7,095.25 (+0.89% since the close)",
-"read": "Now 10:20 SAST: 7,095.25 (+0.89% since the close). E-mini S&P Mar 2027 closed 7,032.75, WEAK while SPX500 is MIXED (premium 58.67, 0.84%). The decision step trusts the cash close, which is the instrument the levels are built on. Now 7,095.25.",
+"now": "Now 15:08 SAST: 7,125.50 (+1.32% since the close)",
+"read": "Now 15:08 SAST: 7,125.50 (+1.32% since the close). E-mini S&P Mar 2027 closed 7,032.75, WEAK while SPX500 is MIXED; now 7,125.50 (+1.32%). The decision step trusts the cash close.",
 "cash": "SPX500",
 "basis_pct": 0.841,
 "basis_note": "closes of 2026-12-16; approximate, the contract settles at a different time from the cash close",
@@ -725,8 +725,8 @@
 "reward_risk": 1.24,
 "live": false,
 "as_of_time": "close 2026-12-16",
-"now": "Now 10:20 SAST: 26,881.75 (+1.36% since the close)",
-"read": "Now 10:20 SAST: 26,881.75 (+1.36% since the close). E-mini Nasdaq Mar 2027 closed 26,520.25, MIXED like NAS100, premium 267.57 (1.02%); now 26,881.75 (+1.36%), so the chip bid carried on overnight.",
+"now": "Now 15:08 SAST: 27,034.75 (+1.94% since the close)",
+"read": "Now 15:08 SAST: 27,034.75 (+1.94% since the close). E-mini Nasdaq Mar 2027 closed 26,520.25, MIXED like NAS100; now 27,034.75 (+1.94%), the chip bid extending before the open.",
 "cash": "NAS100",
 "basis_pct": 1.019,
 "basis_note": "closes of 2026-12-16; approximate, the contract settles at a different time from the cash close",

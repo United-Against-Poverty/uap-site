@@ -20,7 +20,7 @@
 "what_happened": "GS printed a second spring (a dip under 772.74 that closed back above) and GOOGL a spring under 262.73. NVDA rose 3.41% to 123.28 but closed just under its broken support 124.50. META closed 677.91, above the 648.45 level it failed at on 4 Dec. SPCX stalled at 147.21 under resistance 147.60, where it upthrust on 14 Dec. Micron's +7.9% on an Apple deal lit the chip group (as reported).",
 "what_it_means": "Supply still controls the indices, but demand is testing in single names. Springs in GS and GOOGL are the first sign buyers absorb selling near support; they mean little until a later test holds on lighter volume.",
 "lesson": "A spring is a shakeout: price slips under support to trigger stops, then closes back inside. Wyckoff counted it as useful only if the next test of that low comes on smaller volume and holds. Two springs on consecutive days, like GS, show demand at the level but not yet a markup.",
-"watch": "NVDA closing back above 124.50; GS holding 772.74 on a retest with less volume; META holding above 648.45 on any pullback.",
+"watch": "NVDA's open against 124.50 (only a close counts); GS holding 772.74 on a quiet retest; META holding 648.45. In UAP Flex the scan now flags only NVDA as drained, but no stock changes before the 31 Mar 2027 quarter end.",
 "asof": "2026-12-16"
 },
 {
@@ -29,10 +29,10 @@
 "question": "Is the backdrop a headwind or a tailwind?",
 "verdict": "RISK-OFF (2 of 3)",
 "tone": "bad",
-"what_happened": "Two of three signals are on: the dollar is in an uptrend (DXY closed 106.62, +0.85%, a 21-month high per Reuters) and the VIX closed 23.77, above 20. The 10Y yield closed 4.90% but its 50-day trend is not rising. The 10Y real yield is 2.81% (-8bp in 20 days) and the 2s10s curve +19bp (US Treasury). BLS, November 2026: payrolls -6k, unemployment 4.0%, CPI 3.7% y/y and -0.1% m/m. UK CPI came in at 3.6%, softer than the 3.7% forecast (as reported, Saxo). Australia added 17.9k jobs and unemployment fell to 4.8% (as reported, investingLive).",
-"what_it_means": "A strong dollar and an elevated VIX are a headwind for stocks, gold and every non-dollar pair on the watchlist. Falling real yields would normally help gold; the dollar is winning that tug of war for now. Today is a central-bank day, so levels can be crossed for reasons that have nothing to do with structure.",
-"lesson": "Interest-rate gaps drive currencies. When the Fed is hiking (markets price about 80% odds of another hike in January, as reported) and the BoE may hike less than hoped, money flows to the dollar. Watch the gap between policy expectations, not the level of rates.",
-"watch": "Today: BoE rate decision 14:00 SAST (forecast 4.25%, previous 4.00%; votes forecast 5-0-4) for GBPUSD, GBPJPY and GBPAUD. ECB 15:15 SAST (main refinancing rate forecast 2.90%, previous 2.65%) and press conference 15:45 for EURUSD and DXY. Philly Fed 15:30 SAST (forecast 12.3, previous 6.3). Friday: BoJ 05:30 SAST (forecast <1.50%, previous <1.25%) for GBPJPY; UoM sentiment 17:00 SAST. US cash closes early on 24 Dec and is shut on 25 Dec.",
+"what_happened": "Two of three signals are on: the dollar trend (DXY closed 106.62; now 106.135) and the VIX close of 23.77. The 10Y closed 4.90% and its 50-day trend is not rising. New from FRED: the US high-yield credit spread is 3.91%, 0.48 points wider over 20 readings, the broad dollar 125.16 (+2.6 over 20 readings), 10Y breakeven inflation 2.09% (-0.12) and the TIPS real yield 2.77% (-0.15). BLS, November: payrolls -6k, unemployment 4.0%, CPI 3.7% y/y. The Bank of England held at 4.00% in a 5-4 vote, with four members for a hike, and said a February move is possible (as reported, StockAnalysis).",
+"what_it_means": "Credit is now confirming the RISK-OFF backdrop: wider junk spreads, lower breakevens and lower real yields point to growth worry rather than inflation worry. The BoE's hold removes one source of sterling support, but today's FX moves came more from a softer dollar and a firmer yen.",
+"lesson": "Credit spreads are the market's price for default risk. When they widen while stocks bounce, the bond market is the more cautious of the two, and Dow theory's caution about a one-sector rally has company.",
+"watch": "ECB decision (15:15 SAST) and press conference (15:45) for EURUSD and DXY; Philly Fed 15:30 SAST (forecast 12.3, previous 6.3); US open 16:30 SAST; Micron results after the US close; BoJ 05:30 SAST Friday (forecast <1.50%, previous <1.25%) for GBPJPY. US cash closes early on 24 Dec and is shut on 25 Dec.",
 "asof": "2026-12-16"
 },
 {
@@ -41,7 +41,7 @@
 "question": "Do the layers line up enough to act?",
 "verdict": "Nothing to do",
 "tone": "ok",
-"what_happened": "US30 lines up three layers (Dow confirmed down, primary and secondary DOWN, RISK-OFF), but its short test already triggered on 15 Dec at 47,713.51 and sits at -0.16R on Wednesday's close. USDZAR is CONSTRUCTIVE but sits just under resistance 17.7197 (reward to risk 0.27) with rand specs crowded long. Gold offers only 0.84 reward to risk inside its range.",
+"what_happened": "Nothing new passes the checklist. US30's short test (triggered 15 Dec at 47,713.51) sits at -0.16R on Wednesday's close and a gap higher at the open would press it. USDZAR sits just under resistance 17.7197 with rand longs crowded. A pre-open futures gap is not a level: scenarios are logged and scored only on closes.",
 "what_it_means": "No new scenario: nothing genuinely new passed the checklist, and a central-bank day is a poor day to log levels. Standing aside is the decision.",
 "lesson": "Practice phase, 15 days before the 2027 test starts: the skill is waiting for a level to be tested on a close, not reacting to the biggest move of the day. Wednesday's biggest move (chips) was the least confirmed by the Dow.",
 "watch": "Revisit after the US close if US30 closes above 47,998.86 (repair) or IYT closes below 76.33 again (deeper markdown).",

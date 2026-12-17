@@ -36,9 +36,9 @@
 "step": "Macro"
 },
 {
-"symbol": "BoE / ECB",
-"level": "14:00 / 15:15 SAST",
-"meaning": "Rate decisions for GBP and EUR pairs and DXY",
+"symbol": "ECB",
+"level": "15:15 / 15:45 SAST",
+"meaning": "Rate decision and press conference for EURUSD and DXY",
 "step": "Macro"
 },
 {
@@ -46,5 +46,11 @@
 "level": "Fri 05:30 SAST",
 "meaning": "Policy rate (forecast <1.50%) for GBPJPY and the yen",
 "step": "Macro"
+},
+{
+"symbol": "Micron",
+"level": "after the US close",
+"meaning": "Results that can extend or reverse the chip rally (NVDA, NAS100)",
+"step": "Wyckoff"
 }
 ]

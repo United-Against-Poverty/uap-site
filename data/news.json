@@ -1,56 +1,44 @@
 [
  {
-  "when": "17 Dec 07:47 SAST",
-  "source": "Reuters via AOL (headline also on TradingView)",
-  "headline": "Dollar holds near a 21-month high before the ECB and BoE decisions",
-  "moves": "DXY closed 106.62 (+0.85%) on Wednesday and is 106.427 now (-0.18%), so the overnight move is a small pause. EURUSD 1.0692 and GBPUSD 1.2767 sit near 18- and 20-month lows; most of their drop since Yahoo's 16 Dec bar came in Wednesday's session, as TradingView shows them up 0.29% and 0.15% today as reported (TradingView, 10:36 SAST)."
+  "when": "17 Dec 14:42 SAST",
+  "source": "StockAnalysis (BoE statement as reported)",
+  "headline": "Bank of England holds at 4.00% in a 5-4 vote; four members wanted a hike, February move possible",
+  "moves": "GBPUSD 1.2777, barely changed from 1.2767 this morning, so a weaker dollar absorbed the dovish surprise; GBPJPY fell from 206.938 to 206.008 (-0.45%) on yen strength, not sterling; GBPAUD back below 1.9928 at 1.9857."
  },
  {
-  "when": "17 Dec, morning (Asia)",
-  "source": "Reuters via TradingView (preview read)",
-  "headline": "Gold rebounds from a two-week low as markets weigh the Fed outlook",
-  "moves": "XAUUSD is 3,673.29 now, +0.42% on the 3,657.995 Stooq close, after Wednesday's low of 3,613.635 (lowest since 2 Dec). Feb gold futures are 3,692.40, +1.47% on their earlier settlement. A likely cause is dip-buying; the dollar's pause (DXY -0.18%) helps."
+  "when": "17 Dec 14:32 SAST",
+  "source": "Eurasia Business News, futures report",
+  "headline": "Nasdaq futures up nearly 2% as the chip rally resumes ahead of Micron's results and the ECB",
+  "moves": "NQH2027 27,034.75 (+1.94% on its settle), ESH2027 7,125.50 (+1.32%), YMH2027 48,658 (+0.70%), back above its broken support 48,515 (provisional). The Dow contract lags again: the same chips-over-industry pattern as Wednesday."
  },
  {
-  "when": "17 Dec 06:31 SAST",
-  "source": "investingLive, Asia-Pacific wrap",
-  "headline": "Chip shares lead Asia higher; Australian unemployment falls to 4.8%",
-  "moves": "AUDUSD is 0.6404 now; TradingView shows +0.30% today as reported (10:36 SAST). GBPAUD slipped to 1.994 (-0.13%), so the aussie's gain, not sterling, explains that move. Jobs figures as reported, not checked against the ABS."
+  "when": "17 Dec 13:39 SAST",
+  "source": "Company Chronicle, before the bell",
+  "headline": "Nvidia up about 5% premarket; Micron reports after the close; Lutnick testifies on chip exports",
+  "moves": "NVDA closed 123.28, just under broken support 124.50; a 5% gain (as reported) would open it above that level, which only a close can confirm."
  },
  {
-  "when": "17 Dec 05:46 SAST",
-  "source": "Saxo, Asia Market Quick Take",
-  "headline": "Sterling at a 20-month low after softer UK inflation; BoE decision today",
-  "moves": "GBPUSD 1.2767 (-0.57% since Yahoo's bar); GBPJPY 206.938 (-0.39%), now under support 207.081. Implied USDJPY rose about 0.2%, so sterling's fall drove all of GBPJPY's drop and a weaker yen cushioned about a third of it. UK CPI 3.6% is as reported."
+  "when": "17 Dec, Asia and Europe",
+  "source": "Eurasia Business News; desk prices",
+  "headline": "Yen firms and the Nikkei rises about 3% before Friday's expected BoJ hike",
+  "moves": "Implied USDJPY eased from about 162.09 this morning to about 161.23 (GBPJPY 206.008 / GBPUSD 1.2777); that yen strength is the whole GBPJPY move since 10:39 SAST. Nikkei +3% and the 70-economist BoJ poll are as reported."
  },
  {
-  "when": "17 Dec (Asia hours)",
-  "source": "Reuters and Dow Jones via TradingView (headline only)",
-  "headline": "ExxonMobil approves the $14.5 billion Papua LNG project, start-up targeted for 2031",
-  "moves": "XOM closed 146.90 (+0.18%) before the news, under broken support 156.67; oil rose about 3% on Wednesday as reported, yet XOM barely moved. No cash reaction yet."
+  "when": "17 Dec, Europe",
+  "source": "Desk prices (Yahoo, gold-api.com)",
+  "headline": "Dollar eases from its 21-month high before the ECB decision",
+  "moves": "DXY 106.135 (-0.45% since the close, from 106.427 this morning); EURUSD up to 1.0720 from 1.0692; spot gold 3,685.6 (+0.75%) and AUDUSD 0.6436 also firmer as the dollar slipped."
  },
  {
-  "when": "17 Dec, overnight",
-  "source": "Cointelegraph and Dow Jones via TradingView (headline only)",
-  "headline": "Bitcoin climbs back above $45,000 as tech stocks rally",
-  "moves": "BTCUSD 45,095.15 now, +2.52% on the 43,988.54 close; it followed NAS100 futures (NQH2027 +1.36% overnight)."
- },
- {
-  "when": "17 Dec 02:39 SAST",
-  "source": "Eurasia Business News, close report; Saxo",
-  "headline": "Nasdaq jumps as Micron's Apple memory deal sparks a chip rebound",
-  "moves": "NAS100 +2.04% to 26,252.68 and NVDA +3.41% to 123.28, while US30 rose only 0.43% to 47,916.42 and IYT fell to 76.33: the rally was chips, not broad. Micron +7.9% and the semiconductor index +6% are as reported."
- },
- {
-  "when": "16 Dec 15:32 SAST",
-  "source": "Yahoo Finance live blog; Saxo",
-  "headline": "Anthropic gains on analyst notes as four states sue AI developers; Goldman named on Anthropic's chip financing",
-  "moves": "ANT +1.69% to 131.40, above 128.27; GS +2.48% to 792.94 with a second spring at 772.74. The financing role is as reported."
+  "when": "17 Dec 12:34 SAST",
+  "source": "Kraken via Eurasia Business News",
+  "headline": "Bitcoin back above $45,000, up about 4% in 24 hours",
+  "moves": "BTCUSD 45,541.92 (+3.53% on the 43,988.54 close), moving with the tech futures."
  },
  {
   "when": "\u2014",
   "source": "\u2014",
   "headline": "No specific headline found",
-  "moves": "TSLA -0.72% to 363.56, UNP -1.35% to 275.75, SPCX -1.37% to 147.21 and NKE -0.62% to 33.59 (results due after Thursday's US close) fell on an up day; USDZAR +0.34% to 17.6837 since its bar."
+  "moves": "USDZAR +0.29% to 17.6759 against a softer dollar elsewhere; oil up about 1.8% as reported, while XOM has no premarket figure."
  }
 ]
