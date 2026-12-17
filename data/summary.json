@@ -1,21 +1,21 @@
 [
 {
 "asof": "2026-12-16",
-"headline": "Live at 16:39 SAST, nine minutes into the US session: an AI-led bounce lifts NAS100 1.39% to 26,085.34 while the Dow slips 0.14% to 47,646.48 and gold drops 1.54% to 3,639.865 on a stronger dollar (DXY 106.302) and firmer yields; the Dow downturn confirmed at Tuesday's close still stands, the backdrop is RISK-OFF, levels count only at the close, and there is nothing to do.",
+"headline": "As of 10:40 SAST Thursday, before the US open: read of Wednesday 16 Dec's close. A chip-led bounce (NAS100 +2.04%) did not repair the Dow: US30 closed at 47,916.42, still under broken support 47,998.86, and the Transports (IYT 76.33) made a new closing low, so the confirmed downturn stands and the backdrop stays RISK-OFF into today's BoE and ECB decisions.",
 "backdrop": "RISK-OFF",
-"vix": 24.52,
+"vix": 23.77,
 "dollar_up": true,
 "yield10_up": false,
 "vix_above_20": true,
-"dow": "DOWN (secondary, both)",
-"prepared": "2026-12-16 16:39 SAST",
-"generated": "2026-12-16 16:39 SAST",
-"us_cash": "open",
-"last_close": "2026-12-15",
-"basis": "LIVE intraday, prices as of 2026-12-16 16:39 SAST",
-"lesson": "A bounce inside a confirmed downtrend has to prove itself: when the Nasdaq rallies 1.39% but the Industrials fall and both Dow averages stay below their September lows, it is a test of supply, not a turn, until breadth joins and the close holds.",
-"top_setup": "nothing to do (the US30 short practice test is open from the 15 Dec close 47,713.51; live 47,646.48 is provisional and only the close scores it)",
-"biggest_risk": "A broad short-covering rally that closes SPX500 well above its 6,882.66 support and lifts IYT back toward 78.52 would undercut the Dow signal, while the BoE (Thu 14:00 SAST, forecast 4.25% from 4.00%), the ECB (Thu 15:15 SAST, 2.90% from 2.65%) and the BOJ (Fri 05:30 SAST) can each swing the dollar.",
+"dow": "DOWN CONFIRMED",
+"prepared": "2026-12-17 10:39 SAST",
+"generated": "2026-12-17 10:39 SAST",
+"us_cash": "closed",
+"last_close": "2026-12-16",
+"basis": "last cash close 2026-12-16 (biggest weight); 'now' shows moves since, as of 2026-12-17 10:39 SAST",
+"lesson": "A rally in one sector is not a change of trend: Dow theory asks whether both averages recover, and on Wednesday the Industrials bounced while the Transports kept falling.",
+"top_setup": "nothing to do",
+"biggest_risk": "The BoE (14:00 SAST) and ECB (15:15 SAST) decisions land with the dollar at a 21-month high and the BoJ due at 05:30 SAST Friday: a surprise in any of the three can move DXY, GBPUSD, EURUSD and GBPJPY through their levels in minutes.",
 "us_holiday": "",
 "us_early_close": "",
 "us_next_holiday": "2026-12-25",
@@ -23,6 +23,6 @@
 "test_phase": "practice",
 "test_session": null,
 "test_sessions": 251,
-"test_days_to_start": 16
+"test_days_to_start": 15
 }
 ]

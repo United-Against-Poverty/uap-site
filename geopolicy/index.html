@@ -152,6 +152,10 @@ Sources: FRED (Federal Reserve H.4.1: WALCL, WTREGEN, WRESBAL; NY Fed RRPONTSYD;
 </div></footer>
 
 <script>
+if(window.self!==window.top){document.documentElement.classList.add('inshell')}
+</script>
+<style>.inshell .brand{display:none}.inshell .top{padding-top:1.6rem}</style>
+<script>
 const fmtD=s=>new Date(s+"T12:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
 const fmt=(v,d=0)=>v==null?'—':Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const sg=(v,d=1)=>(v>0?'+':'')+fmt(v,d);

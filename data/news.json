@@ -1,11 +1,56 @@
 [
- {"when": "16:34 SAST", "source": "Reuters via TradingView (headline and free preview)", "headline": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom", "moves": "XAUUSD −1.54% live to 3,639.865 and GOLDG2027 −2.07%, while DXY is +0.55% to 106.302 and US10Y +0.6% to 4.869%: a rising dollar and rising yields together are the likely cause. Reuters' key points cite Fed's Williams on further tightening in 2027 (as reported). Provisional until the close."},
- {"when": "16:33 SAST", "source": "Reuters via TradingView (headline and free preview)", "headline": "Wall St opens higher as AI sector recovers", "moves": "NAS100 +1.39% to 26,085.34 and SPX500 +0.45%, but US30 −0.14% to 47,646.48: the rebound is tech-led (NVDA +3.28%, META +1.38%) while UNP −0.53% and GOOGL −0.50% lag. Reuters puts the Dow open at 47,767.64 and the S&P 500 at 6,929.51 (as reported)."},
- {"when": "16:10 SAST", "source": "Seeking Alpha via TradingView (headline)", "headline": "Anthropic in focus as Piper Sandler starts coverage at Overweight", "moves": "ANT +3.0% live to 133.10, above its 128.27 breakout; the initiation and the broad AI rebound are both likely causes and cannot be separated. Conflict of interest: Anthropic makes the model writing this desk."},
- {"when": "16:03 SAST", "source": "Reuters via TradingView (headline and free preview)", "headline": "New York AG probes Nvidia board over what it knew about the CEO, source says", "moves": "NVDA is still +3.28% to 123.13 after the headline: so far the AI rebound outweighs the probe, but NVDA remains under its 124.50 support. Provisional."},
- {"when": "15:59 SAST", "source": "Dow Jones Newswires (WSJ) via TradingView (headline and free preview); also Reuters", "headline": "Four US states sue AI developers including OpenAI, Anthropic and Meta, seeking independent safety oversight", "moves": "No visible damage yet: ANT +3.0% and META +1.38% live. A legal headline can matter later even when the first reaction is nil. Conflict of interest noted for ANT."},
- {"when": "15:50 SAST", "source": "Dow Jones Newswires via TradingView (headline and free preview)", "headline": "Bitcoin falls below $44,000 as rate-hike bets fuel selloff", "moves": "BTCUSD −1.78% live to 43,444.86 while NAS100 rises 1.39%: today bitcoin trades with the rate story and the dollar, not with tech. The article's 43,885 (−2.9%) is as reported at that time."},
- {"when": "15:30 SAST", "source": "Mace News via TradingView (headlines); official Census release not checked", "headline": "US November retail sales flat, as expected; ex-autos and gas +0.7% vs +0.6% expected", "moves": "Figures as reported. A small upside in the core does little to explain the day: the dollar was already at new highs before the data (next row), so the release is at most a minor part of DXY's +0.55%."},
- {"when": "14:41 SAST", "source": "Reuters via TradingView (headline)", "headline": "Dollar scales new highs before economic data", "moves": "EURUSD −0.33%, GBPUSD −0.58%, AUDUSD −0.76%, USDZAR +0.42%. GBPUSD fell 0.25 points more than EURUSD, so part of the pound's drop is its own (UK CPI day; the actual is not checked). GBPJPY −0.46% is smaller than GBPUSD −0.58%, so USDJPY is up about 0.12%: GBPJPY's fall is pound weakness, not yen strength."},
- {"when": "—", "source": "—", "headline": "No specific headline found", "moves": "AUDUSD −0.76%, the weakest currency on the list, beyond the dollar move (Australian jobs data at 02:30 SAST tonight); GBPAUD +0.21% follows from that; XOM +0.31% inside a breakdown; GS +0.83% after Tuesday's spring."}
+ {
+  "when": "17 Dec 07:47 SAST",
+  "source": "Reuters via AOL (headline also on TradingView)",
+  "headline": "Dollar holds near a 21-month high before the ECB and BoE decisions",
+  "moves": "DXY closed 106.62 (+0.85%) on Wednesday and is 106.427 now (-0.18%), so the overnight move is a small pause. EURUSD 1.0692 and GBPUSD 1.2767 sit near 18- and 20-month lows; most of their drop since Yahoo's 16 Dec bar came in Wednesday's session, as TradingView shows them up 0.29% and 0.15% today as reported (TradingView, 10:36 SAST)."
+ },
+ {
+  "when": "17 Dec, morning (Asia)",
+  "source": "Reuters via TradingView (preview read)",
+  "headline": "Gold rebounds from a two-week low as markets weigh the Fed outlook",
+  "moves": "XAUUSD is 3,673.29 now, +0.42% on the 3,657.995 Stooq close, after Wednesday's low of 3,613.635 (lowest since 2 Dec). Feb gold futures are 3,692.40, +1.47% on their earlier settlement. A likely cause is dip-buying; the dollar's pause (DXY -0.18%) helps."
+ },
+ {
+  "when": "17 Dec 06:31 SAST",
+  "source": "investingLive, Asia-Pacific wrap",
+  "headline": "Chip shares lead Asia higher; Australian unemployment falls to 4.8%",
+  "moves": "AUDUSD is 0.6404 now; TradingView shows +0.30% today as reported (10:36 SAST). GBPAUD slipped to 1.994 (-0.13%), so the aussie's gain, not sterling, explains that move. Jobs figures as reported, not checked against the ABS."
+ },
+ {
+  "when": "17 Dec 05:46 SAST",
+  "source": "Saxo, Asia Market Quick Take",
+  "headline": "Sterling at a 20-month low after softer UK inflation; BoE decision today",
+  "moves": "GBPUSD 1.2767 (-0.57% since Yahoo's bar); GBPJPY 206.938 (-0.39%), now under support 207.081. Implied USDJPY rose about 0.2%, so sterling's fall drove all of GBPJPY's drop and a weaker yen cushioned about a third of it. UK CPI 3.6% is as reported."
+ },
+ {
+  "when": "17 Dec (Asia hours)",
+  "source": "Reuters and Dow Jones via TradingView (headline only)",
+  "headline": "ExxonMobil approves the $14.5 billion Papua LNG project, start-up targeted for 2031",
+  "moves": "XOM closed 146.90 (+0.18%) before the news, under broken support 156.67; oil rose about 3% on Wednesday as reported, yet XOM barely moved. No cash reaction yet."
+ },
+ {
+  "when": "17 Dec, overnight",
+  "source": "Cointelegraph and Dow Jones via TradingView (headline only)",
+  "headline": "Bitcoin climbs back above $45,000 as tech stocks rally",
+  "moves": "BTCUSD 45,095.15 now, +2.52% on the 43,988.54 close; it followed NAS100 futures (NQH2027 +1.36% overnight)."
+ },
+ {
+  "when": "17 Dec 02:39 SAST",
+  "source": "Eurasia Business News, close report; Saxo",
+  "headline": "Nasdaq jumps as Micron's Apple memory deal sparks a chip rebound",
+  "moves": "NAS100 +2.04% to 26,252.68 and NVDA +3.41% to 123.28, while US30 rose only 0.43% to 47,916.42 and IYT fell to 76.33: the rally was chips, not broad. Micron +7.9% and the semiconductor index +6% are as reported."
+ },
+ {
+  "when": "16 Dec 15:32 SAST",
+  "source": "Yahoo Finance live blog; Saxo",
+  "headline": "Anthropic gains on analyst notes as four states sue AI developers; Goldman named on Anthropic's chip financing",
+  "moves": "ANT +1.69% to 131.40, above 128.27; GS +2.48% to 792.94 with a second spring at 772.74. Conflict of interest: Anthropic makes the model writing this. The financing role is as reported."
+ },
+ {
+  "when": "\u2014",
+  "source": "\u2014",
+  "headline": "No specific headline found",
+  "moves": "TSLA -0.72% to 363.56, UNP -1.35% to 275.75, SPCX -1.37% to 147.21 and NKE -0.62% to 33.59 (results due after Thursday's US close) fell on an up day; USDZAR +0.34% to 17.6837 since its bar."
+ }
 ]

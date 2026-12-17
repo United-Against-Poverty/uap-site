@@ -210,7 +210,7 @@ footer b{color:var(--ink)}
 #uapview iframe{border:0;width:100%;height:100%;display:block;background:#0a0f10}
 body.uapin{overflow:hidden}
 </style>
-<nav class="uapnav" aria-label="UAP"><img src="assets/uap-mark.jpg" alt=""><a href="#home" data-v="home">Home</a><a href="#desk" data-v="desk">Desk newsletter</a><a href="#geopolicy" data-v="geopolicy">Geopolicy Reader</a><a href="#flex" data-v="flex">UAP Flex</a></nav>
+<nav class="uapnav" aria-label="UAP"><div class="uapin-w"><a href="#home" data-v="home">Home</a><a href="#desk" data-v="desk"><span class="lg">Desk newsletter</span><span class="sh">Desk</span></a><a href="#geopolicy" data-v="geopolicy"><span class="lg">Geopolicy Reader</span><span class="sh">Geopolicy</span></a><a href="#flex" data-v="flex"><span class="lg">UAP Flex</span><span class="sh">Flex</span></a></div></nav>
 <div id="uapview" hidden></div>
 <script>
 {
@@ -219,7 +219,7 @@ const box=document.getElementById('uapview'),nav=document.querySelector('.uapnav
 function show(){
  const v=location.hash.slice(1);
  const inView=Object.prototype.hasOwnProperty.call(V,v);
- nav.querySelectorAll('a').forEach(a=>a.setAttribute('aria-current',(inView?a.dataset.v===v:a.dataset.v==='home')?'page':'false'));
+ nav.querySelectorAll('a[data-v]').forEach(a=>a.setAttribute('aria-current',(inView?a.dataset.v===v:a.dataset.v==='home')?'page':'false'));
  box.hidden=!inView;document.body.classList.toggle('uapin',inView);
  if(!inView){if(v==='home')scrollTo(0,0);return}
  box.style.top=nav.getBoundingClientRect().bottom+'px';
@@ -237,8 +237,9 @@ addEventListener('hashchange',show);addEventListener('resize',()=>{if(!box.hidde
 <header class="top gut"><div class="wrap bar">
 <a class="logo" href="#watchlist" aria-label="United Against Poverty, UAP Website"><img src="assets/uap-mark.jpg" alt="" width="44" height="44"><span class="wm"><span class="u">United</span> <span class="a">Against</span> <span class="p">Poverty</span><small>UAP Website</small></span></a>
 <form class="search" id="sform" role="search"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 4 4"/></svg><input id="q" type="search" list="symlist" placeholder="Search NAS100, Nasdaq, NQ, gold, cable… ( / )" aria-label="Search the watchlist by symbol, name or abbreviation" autocomplete="off" enterkeyhint="search"><datalist id="symlist"></datalist></form><label class="afil"><select id="asel" aria-label="Read everything about one asset"><option value="">Read one asset…</option></select></label>
-<nav class="links" aria-label="Sections"><a href="#watchlist">Watchlist</a><a href="#futures">Futures</a><a href="#method">Method</a><a href="#rules">Engine rules</a><a href="#library">Library</a><a href="#newsletter">2027 test</a></nav>
-</div></header>
+
+</div>
+<nav class="links belt" aria-label="Sections"><a href="#watchlist">Watchlist</a><a href="#futures">Futures</a><a href="#method">Method</a><a href="#rules">Engine rules</a><a href="#library">Library</a><a href="#newsletter">2027 test</a></nav></header>
 
 <main class="gut"><div class="wrap layout">
 <div class="colm">
@@ -739,4 +740,25 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('apanel').hidden){history
 addEventListener('hashchange',route);load().then(options);route();
 }
 </script>
+<style>
+/* layout polish, 17 Dec 2026: one left edge for every row, belt spread edge to edge */
+.uapnav{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.uapnav .uapin-w{display:flex;align-items:center;gap:6px;max-width:1240px;margin:0 auto;width:100%}
+.uapnav a{padding:9px 16px}
+.uapnav .uapin-w a:first-child{margin-left:-16px}
+.uapnav .uapin-w a[aria-current=page]:first-child{margin-left:0}
+.uapnav .sh{display:none}
+@media(max-width:600px){.uapnav .lg{display:none}.uapnav .sh{display:inline}.uapnav .uapin-w{justify-content:space-between;gap:2px}.uapnav a{padding:9px 12px}.uapnav .uapin-w a:first-child{margin-left:0}}
+.tape .asof{position:relative;z-index:1;background:var(--soft);align-self:stretch;display:flex;align-items:center}
+header.top .bar{flex-wrap:nowrap;gap:14px 20px;padding-block:14px 12px}
+header.top .logo{flex:none}
+header.top .search{flex:1 1 auto;max-width:none}
+header.top .afil{flex:0 0 240px}
+@media(max-width:760px){header.top .bar{flex-wrap:wrap}header.top .search{flex:1 1 100%;order:2}header.top .afil{flex:1 1 100%;order:3}}
+.links.belt{display:flex;flex-wrap:nowrap;justify-content:space-between;gap:0 24px;max-width:1240px;margin:0 auto;padding:0;border-top:1px solid var(--rule);overflow-x:auto;scrollbar-width:none;font-size:15px}
+.links.belt::-webkit-scrollbar{display:none}
+.links.belt a{flex:none;padding:12px 0;color:var(--mute);font-weight:500;border-bottom:2px solid transparent}
+.links.belt a:hover,.links.belt a:focus-visible{color:var(--ink);border-bottom-color:var(--brand)}
+@media(max-width:600px){.links.belt{display:flex;justify-content:flex-start;gap:0 22px;font-size:14px}}
+</style>
 </body></html>

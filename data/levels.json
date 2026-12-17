@@ -2,49 +2,49 @@
 {
 "symbol": "US30",
 "level": "47,998.86",
-"meaning": "Broken support; a close back above repairs the break and pressures the practice short",
+"meaning": "Broken support; a close above repairs it and pressures the logged short test",
 "step": "Dow"
 },
 {
 "symbol": "IYT",
 "level": "78.52",
-"meaning": "30 Sep closing low; a close back above would weaken the Dow signal",
+"meaning": "30 Sep closing low; a close back above would undo the Transports' confirmation",
 "step": "Dow"
-},
-{
-"symbol": "SPX500",
-"level": "6,882.66",
-"meaning": "Support; a close below shows the bounce failed",
-"step": "Wyckoff"
 },
 {
 "symbol": "NVDA",
 "level": "124.50",
-"meaning": "Broken support; a close above makes the AI bounce a repair",
+"meaning": "Broken support; a close back above is the first repair in the chip leader",
 "step": "Wyckoff"
 },
 {
-"symbol": "XAUUSD",
-"level": "3,424.18",
-"meaning": "Range low (25 Nov); the next support if the dollar keeps rising",
+"symbol": "GS",
+"level": "772.74",
+"meaning": "Support under two springs; a quiet retest that holds would be a Phase C sign",
+"step": "Wyckoff"
+},
+{
+"symbol": "GBPJPY",
+"level": "207.081",
+"meaning": "Support, already broken intraday (now 206.938); provisional until a close",
 "step": "Wyckoff"
 },
 {
 "symbol": "USDZAR",
 "level": "17.7197",
-"meaning": "Resistance; a close above extends the rand's slide",
+"meaning": "Resistance just above the close; rand longs are crowded",
 "step": "Macro"
 },
 {
-"symbol": "GBPUSD",
-"level": "Thu 14:00 SAST",
-"meaning": "BoE decision, forecast 4.25% from 4.00%",
+"symbol": "BoE / ECB",
+"level": "14:00 / 15:15 SAST",
+"meaning": "Rate decisions for GBP and EUR pairs and DXY",
 "step": "Macro"
 },
 {
-"symbol": "EURUSD",
-"level": "Thu 15:15 SAST",
-"meaning": "ECB decision, forecast 2.90% from 2.65%",
+"symbol": "BoJ",
+"level": "Fri 05:30 SAST",
+"meaning": "Policy rate (forecast <1.50%) for GBPJPY and the yen",
 "step": "Macro"
 }
 ]

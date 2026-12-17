@@ -65,9 +65,9 @@
 "ccy": "AUD",
 "event": "Employment Change",
 "impact": "High",
-"forecast": "23.0K",
+"forecast": "21.5K",
 "previous": "-43.5K",
-"status": "upcoming"
+"status": "past"
 },
 {
 "time": "2026-12-17 02:30 SAST",
@@ -77,7 +77,7 @@
 "impact": "High",
 "forecast": "4.9%",
 "previous": "4.9%",
-"status": "upcoming"
+"status": "past"
 },
 {
 "time": "2026-12-17 14:00 SAST",
