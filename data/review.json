@@ -1,26 +1,22 @@
 [
 {
-"kind": "Ask yourself",
-"text": "Since this morning GBPJPY fell about 0.45% while GBPUSD was flat and implied USDJPY fell about 0.5%: which leg moved, and what does that say about the market's BoJ expectations?"
-},
-{
-"kind": "Ask yourself",
-"text": "NVDA rose 3.41% and still closed under 124.50. Does a big up day that fails to reclaim a broken level count as strength or as a test of supply?"
-},
-{
-"kind": "Ask yourself",
-"text": "Chips rallied, the Dow rose only 0.43% and IYT made a new low. Which of these three would you trust to tell you the trend, and why?"
+"kind": "Review",
+"text": "US30 short test (logged 14 Dec, triggered 15 Dec at 47,713.51): -0.16R on Wednesday's close. Live, US30 is back above the 47,998.86 trigger level at 48,552.05; it is scored only at today's close, and a close above 48,993.88 would end it."
 },
 {
 "kind": "Review",
-"text": "US30 short test (logged 14 Dec, triggered 15 Dec at 47,713.51, invalid on a close above 48,993.88): Wednesday's close 47,916.42 puts it at -0.16R, still open. USDZAR long (needs a close below 16.98) has not triggered; price is 17.6245. Nothing logged today."
+"text": "UAP Flex (16 Dec close): FX sleeve short AUDUSD, NZDCAD and ZARJPY, held since 15 Dec, no rotation until the month end. Strongest currencies USD, CAD, JPY; weakest NZD, ZAR, AUD. NVDA is the one drained stock; the rule would swap it for RKT, but the stock sleeve stays the UAP10 until 31 Mar 2027. Flex 100.62 against UAP10 100.81. NVDA's +7.83% today is not in these numbers yet."
 },
 {
-"kind": "Review",
-"text": "UAP Flex (scan on the 16 Dec close, nothing applied): currency sleeve short AUDUSD (+0.36%), short NZDCAD (-0.20%), short ZARJPY (+0.06%); strongest USD, CAD, JPY and weakest NZD, ZAR, AUD. Only NVDA is severely drained; the stock sleeve stays the UAP10 until the 31 Mar 2027 quarter end. Flex 100.62 against UAP10 100.81."
+"kind": "Ask yourself",
+"text": "GBPJPY is down 0.62% and GBPUSD only 0.22% (as reported): most of the cross's fall is the yen. If the BoJ hikes at 05:30 SAST, which leg moves next, and does the level 207.081 still matter if it is the yen doing the work?"
+},
+{
+"kind": "Ask yourself",
+"text": "NVDA has rallied 7.83% on one company's planned chip purchase. If the close holds above 124.50, is that demand absorbing supply, or one buyer's headline that the next headline can undo?"
 },
 {
 "kind": "Data note",
-"text": "Refresh run at 15:18 SAST on the same Wed 16 Dec close as this morning; no new completed close, so no scenario was scored or logged and the stored Stooq gold history (to 16 Dec) was reused. New: FRED series via the key, and the Geopolicy Reader and UAP Flex data refreshed (FRED 8/8, CFTC, no gaps). 'Now' prices are Yahoo and gold-api.com at about 15:18 SAST. The ECB decision was due at 15:15 SAST and is not included. BoE details, Nikkei, futures and premarket moves are as reported (StockAnalysis, Company Chronicle, Eurasia Business News). Yahoo FX bars lag the New York close."
+"text": "Yahoo's FX daily bars close at about their open (EURUSD 16 Dec: open 1.07595, close 1.07596, low 1.06733), so the engine's FX % changes overstate today's moves; FX moves above use TradingView's figures (17:21 SAST, as reported). Spot gold now comes from Twelve Data (new key): its 16 Dec close 3,645.39 sits below Stooq's 3,657.995 because of a different cut-off, so gold's % change differs from TradingView's. 17 Dec 5Y, 10Y and 30Y yields are Cboe fills until the Treasury publishes. BoE, ECB and pending home sales figures are as reported, not yet checked against the official releases. No new scenario: nothing logged from an intraday price."
 }
 ]

@@ -5,46 +5,46 @@
 "question": "Do the averages agree on the trend?",
 "verdict": "Down, confirmed",
 "tone": "bad",
-"what_happened": "On Wednesday the Industrials (DIA) closed at 479.43, up from 477.56, but still 5.73% below their 30 Sep closing low of 508.55. The Transports (IYT) fell again to 76.33, a new closing low and 2.79% below their 30 Sep low of 78.52. UNP, the Transports stock on the watchlist, fell 1.35% while the chip rally lifted NAS100 2.04%.",
-"what_it_means": "The downturn confirmed on Tuesday still holds. Wednesday's bounce came from chips, not from the broad economy: the Transports, which move goods, did not join it. US30 at 47,916.42 is still under its broken support 47,998.86.",
-"lesson": "Dow theory treats the Transports as the check on the Industrials. If industry is truly recovering, the companies that ship its goods should recover too. A bounce in one average while the other makes a new low is a non-confirmation of the bounce, not of the downtrend.",
-"watch": "Two closes would change the read: DIA back above 508.55 and IYT back above 78.52. Short of that, a US30 close above 47,998.86 only repairs the level, not the trend.",
-"asof": "2026-12-16"
+"what_happened": "Live at 17:20 SAST the Industrials (DIA) trade at 485.94, up from Wednesday's 479.43 close but still 4.45% below the 30 Sep closing low of 508.55. The Transports (IYT) are at 77.24, up from 76.33 but 1.63% below their 30 Sep low of 78.52. US30 is up 1.33% to 48,552.05 while UNP, the watchlist's Transports stock, is up only 0.79%.",
+"what_it_means": "Both averages are bouncing, but neither has recovered its 30 Sep low, so the downturn confirmed on 15 Dec stands. The bounce is led by chips (NAS100 +3.12%), not by the companies that move goods.",
+"lesson": "Dow theory never acts on intraday prices: a primary trend changes only when both averages close above the levels that confirmed it. Today's numbers are a question the close will answer.",
+"watch": "Closes above 508.55 (DIA) and 78.52 (IYT) would undo the confirmation. A US30 close above 47,998.86 only repairs a level, not the trend.",
+"asof": "2026-12-17"
 },
 {
 "step": 2,
 "lens": "Wyckoff",
-"question": "Who is in control, and in which phase?",
-"verdict": "Markdown, tests in tech",
+"question": "Who is in control at the levels that matter?",
+"verdict": "Demand testing supply",
 "tone": "warn",
-"what_happened": "GS printed a second spring (a dip under 772.74 that closed back above) and GOOGL a spring under 262.73. NVDA rose 3.41% to 123.28 but closed just under its broken support 124.50. META closed 677.91, above the 648.45 level it failed at on 4 Dec. SPCX stalled at 147.21 under resistance 147.60, where it upthrust on 14 Dec. Micron's +7.9% on an Apple deal lit the chip group (as reported).",
-"what_it_means": "Supply still controls the indices, but demand is testing in single names. Springs in GS and GOOGL are the first sign buyers absorb selling near support; they mean little until a later test holds on lighter volume.",
-"lesson": "A spring is a shakeout: price slips under support to trigger stops, then closes back inside. Wyckoff counted it as useful only if the next test of that low comes on smaller volume and holds. Two springs on consecutive days, like GS, show demand at the level but not yet a markup.",
-"watch": "NVDA's open against 124.50 (only a close counts); GS holding 772.74 on a quiet retest; META holding 648.45. In UAP Flex the scan now flags only NVDA as drained, but no stock changes before the 31 Mar 2027 quarter end.",
-"asof": "2026-12-16"
+"what_happened": "Demand is reclaiming broken levels during the session: US30 above 47,998.86, NVDA above 124.50 (+7.83% on Anthropic's planned chip purchase, as reported), SPCX above 147.60 after three upthrusts there, META 2.0 ATR above 648.45. NAS100 (+3.12%) is near its range top 27,747.08. UNP and XOM stay under broken supports 286.25 and 156.67.",
+"what_it_means": "This is what a sign of strength looks like if it holds into the close: wide up bars back through levels where supply won before. SPCX's three failed tests at 147.60 are the warning that supply can return late in the day.",
+"lesson": "In Wyckoff terms an upthrust is a push through resistance that closes back below it. The same bar shape seen live can end as a breakout or an upthrust; only the close tells you which.",
+"watch": "Closes above 124.50 (NVDA), 147.60 (SPCX) and 47,998.86 (US30) confirm demand; a close back below any of them turns today into an upthrust.",
+"asof": "2026-12-17"
 },
 {
 "step": 3,
 "lens": "Macro",
-"question": "Is the backdrop a headwind or a tailwind?",
-"verdict": "RISK-OFF (2 of 3)",
-"tone": "bad",
-"what_happened": "Two of three signals are on: the dollar trend (DXY closed 106.62; now 106.135) and the VIX close of 23.77. The 10Y closed 4.90% and its 50-day trend is not rising. New from FRED: the US high-yield credit spread is 3.91%, 0.48 points wider over 20 readings, the broad dollar 125.16 (+2.6 over 20 readings), 10Y breakeven inflation 2.09% (-0.12) and the TIPS real yield 2.77% (-0.15). BLS, November: payrolls -6k, unemployment 4.0%, CPI 3.7% y/y. The Bank of England held at 4.00% in a 5-4 vote, with four members for a hike, and said a February move is possible (as reported, StockAnalysis).",
-"what_it_means": "Credit is now confirming the RISK-OFF backdrop: wider junk spreads, lower breakevens and lower real yields point to growth worry rather than inflation worry. The BoE's hold removes one source of sterling support, but today's FX moves came more from a softer dollar and a firmer yen.",
-"lesson": "Credit spreads are the market's price for default risk. When they widen while stocks bounce, the bond market is the more cautious of the two, and Dow theory's caution about a one-sector rally has company.",
-"watch": "ECB decision (15:15 SAST) and press conference (15:45) for EURUSD and DXY; Philly Fed 15:30 SAST (forecast 12.3, previous 6.3); US open 16:30 SAST; Micron results after the US close; BoJ 05:30 SAST Friday (forecast <1.50%, previous <1.25%) for GBPJPY. US cash closes early on 24 Dec and is shut on 25 Dec.",
-"asof": "2026-12-16"
+"question": "Is money flowing toward risk or away from it?",
+"verdict": "Risk-off, easing",
+"tone": "warn",
+"what_happened": "Backdrop RISK-OFF, 2 of 3 signals: the dollar is above its rising 50-day average (DXY 106.337, -0.27% today) and the VIX is 21.4, above 20 but down from 23.77. The 10Y yield (4.979%, Cboe) is up about 8bp but not trending up. The BoE held at 4.00% on a 5-4 vote against a 4.25% forecast; the ECB raised 25bp (as reported); US pending home sales fell 0.6% in November against -1.1% expected (NAR, as reported). 10Y real yield 2.81% (-8bp in 20 days, Treasury), 2s10s +19bp, high-yield spread 3.89% (+0.42 in 20 days, FRED). Payrolls -6k, unemployment 4.0%, CPI 3.7% y/y in November (BLS).",
+"what_it_means": "Money is leaning back toward risk today, but the backdrop rule is about closes and trends, not one session. A VIX close under 20 would turn one signal off and leave only the dollar. Widening credit spreads over 20 days say the stress has not gone away.",
+"lesson": "Divergent central banks move currencies: a hike in Frankfurt and a hold in London lifted EURUSD (+0.31%) while GBPUSD fell (-0.22%), as reported. The rate gap matters more than the level.",
+"watch": "BoJ decision 05:30 SAST Fri (forecast <1.50%, previous <1.25%) for GBPJPY; revised UoM sentiment 17:00 SAST Fri (forecast 55.8, previous 55.7). US cash closes 20:00 SAST on 24 Dec and is shut on 25 Dec.",
+"asof": "2026-12-17"
 },
 {
 "step": 4,
 "lens": "Decision",
-"question": "Do the layers line up enough to act?",
+"question": "Is there anything to do?",
 "verdict": "Nothing to do",
-"tone": "ok",
-"what_happened": "Nothing new passes the checklist. US30's short test (triggered 15 Dec at 47,713.51) sits at -0.16R on Wednesday's close and a gap higher at the open would press it. USDZAR sits just under resistance 17.7197 with rand longs crowded. A pre-open futures gap is not a level: scenarios are logged and scored only on closes.",
-"what_it_means": "No new scenario: nothing genuinely new passed the checklist, and a central-bank day is a poor day to log levels. Standing aside is the decision.",
-"lesson": "Practice phase, 15 days before the 2027 test starts: the skill is waiting for a level to be tested on a close, not reacting to the biggest move of the day. Wednesday's biggest move (chips) was the least confirmed by the Dow.",
-"watch": "Revisit after the US close if US30 closes above 47,998.86 (repair) or IYT closes below 76.33 again (deeper markdown).",
-"asof": "2026-12-16"
+"tone": "warn",
+"what_happened": "No logged scenario changes on a live price. The US30 short test (triggered 15 Dec at 47,713.51) is scored only at the close: on the live 48,552.05 it would be about -0.65R; it was -0.16R on Wednesday's close.",
+"what_it_means": "The trend says down; today's session says up. When the two disagree, the desk waits for the close rather than acting on the live tape. NAS100 offers only 0.31 reward to risk below resistance.",
+"lesson": "Nothing to do is a decision: the risk ceiling protects against acting twice on one theme, and a live rally inside a confirmed downtrend is exactly where a second short or a first long is most often wrong.",
+"watch": "US30 close above 48,993.88 invalidates the short test; a close back below 47,998.86 keeps it alive.",
+"asof": "2026-12-17"
 }
 ]

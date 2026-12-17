@@ -1,56 +1,44 @@
 [
 {
 "symbol": "US30",
-"level": "47,998.86",
-"meaning": "Broken support; a close above repairs it and pressures the logged short test",
-"step": "Dow"
+"level": "48,993.88",
+"meaning": "A close above invalidates the logged short test",
+"step": "Decision"
 },
 {
-"symbol": "IYT",
-"level": "78.52",
-"meaning": "30 Sep closing low; a close back above would undo the Transports' confirmation",
+"symbol": "US30",
+"level": "47,998.86",
+"meaning": "Broken support, reclaimed live; the close decides the repair",
 "step": "Dow"
 },
 {
 "symbol": "NVDA",
 "level": "124.50",
-"meaning": "Broken support; a close back above is the first repair in the chip leader",
+"meaning": "Broken support, reclaimed +7.83% live; a close above repairs it",
 "step": "Wyckoff"
 },
 {
-"symbol": "GS",
-"level": "772.74",
-"meaning": "Support under two springs; a quiet retest that holds would be a Phase C sign",
+"symbol": "NAS100",
+"level": "27,747.08",
+"meaning": "Range top close to the live price; reward to risk 0.31",
 "step": "Wyckoff"
 },
 {
-"symbol": "GBPJPY",
-"level": "207.081",
-"meaning": "Support, already broken intraday (now 206.938); provisional until a close",
-"step": "Wyckoff"
+"symbol": "VIX",
+"level": "20",
+"meaning": "A close below turns one backdrop signal off",
+"step": "Macro"
 },
 {
 "symbol": "USDZAR",
 "level": "17.7197",
-"meaning": "Resistance just above the close; rand longs are crowded",
-"step": "Macro"
-},
-{
-"symbol": "ECB",
-"level": "15:15 / 15:45 SAST",
-"meaning": "Rate decision and press conference for EURUSD and DXY",
-"step": "Macro"
-},
-{
-"symbol": "BoJ",
-"level": "Fri 05:30 SAST",
-"meaning": "Policy rate (forecast <1.50%) for GBPJPY and the yen",
-"step": "Macro"
-},
-{
-"symbol": "Micron",
-"level": "after the US close",
-"meaning": "Results that can extend or reverse the chip rally (NVDA, NAS100)",
+"meaning": "Provisional breakout; a close above confirms",
 "step": "Wyckoff"
+},
+{
+"symbol": "GBPJPY",
+"level": "05:30 SAST Fri",
+"meaning": "BoJ decision, hike expected; GBPJPY sits under support 207.081",
+"step": "Macro"
 }
 ]

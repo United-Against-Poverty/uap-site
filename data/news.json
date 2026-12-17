@@ -1,44 +1,56 @@
 [
  {
-  "when": "17 Dec 14:42 SAST",
-  "source": "StockAnalysis (BoE statement as reported)",
-  "headline": "Bank of England holds at 4.00% in a 5-4 vote; four members wanted a hike, February move possible",
-  "moves": "GBPUSD 1.2777, barely changed from 1.2767 this morning, so a weaker dollar absorbed the dovish surprise; GBPJPY fell from 206.938 to 206.008 (-0.45%) on yen strength, not sterling; GBPAUD back below 1.9928 at 1.9857."
+  "when": "17 Dec 17:17 SAST",
+  "source": "Seeking Alpha via TradingView (preview read)",
+  "headline": "Nasdaq up about 3% as US stocks try to extend the December rally",
+  "moves": "NAS100 +3.12% to 27,071.51, SPX500 +2.24% and US30 +1.33% live at 17:20 SAST; the Nasdaq outpacing the Dow by more than two to one shows the rally is led by chips, not by the broad economy."
  },
  {
-  "when": "17 Dec 14:32 SAST",
-  "source": "Eurasia Business News, futures report",
-  "headline": "Nasdaq futures up nearly 2% as the chip rally resumes ahead of Micron's results and the ECB",
-  "moves": "NQH2027 27,034.75 (+1.94% on its settle), ESH2027 7,125.50 (+1.32%), YMH2027 48,658 (+0.70%), back above its broken support 48,515 (provisional). The Dow contract lags again: the same chips-over-industry pattern as Wednesday."
+  "when": "17 Dec 17:03 SAST",
+  "source": "Dow Jones Market Talk via TradingView (preview read)",
+  "headline": "Bitcoin rebounds as pressure from the dollar eases",
+  "moves": "BTCUSD +3.65% to 45,593.55 while DXY is -0.27% to 106.337; a bounce inside a primary downtrend, still WEAK."
  },
  {
-  "when": "17 Dec 13:39 SAST",
-  "source": "Company Chronicle, before the bell",
-  "headline": "Nvidia up about 5% premarket; Micron reports after the close; Lutnick testifies on chip exports",
-  "moves": "NVDA closed 123.28, just under broken support 124.50; a 5% gain (as reported) would open it above that level, which only a close can confirm."
+  "when": "17 Dec 17:00 SAST",
+  "source": "Mace News via TradingView (headline)",
+  "headline": "US pending home sales fall 0.6% in November, less than the 1.1% drop expected (NAR, as reported)",
+  "moves": "No clear move: US10Y was already up about 8bp at 4.979% and stocks already rallying before the release."
  },
  {
-  "when": "17 Dec, Asia and Europe",
-  "source": "Eurasia Business News; desk prices",
-  "headline": "Yen firms and the Nikkei rises about 3% before Friday's expected BoJ hike",
-  "moves": "Implied USDJPY eased from about 162.09 this morning to about 161.23 (GBPJPY 206.008 / GBPUSD 1.2777); that yen strength is the whole GBPJPY move since 10:39 SAST. Nikkei +3% and the 70-economist BoJ poll are as reported."
+  "when": "17 Dec 16:49 SAST",
+  "source": "Barron's via TradingView (preview read)",
+  "headline": "Nvidia gains as a possible Anthropic chip purchase outweighs the Lutnick export-control hearing",
+  "moves": "NVDA +7.83% to 132.93, back above broken support 124.50 (provisional); Barron's put it at +8.6% early, as reported. ANT -0.28% to 131.035, the only UAP10 name down."
  },
  {
-  "when": "17 Dec, Europe",
-  "source": "Desk prices (Yahoo, gold-api.com)",
-  "headline": "Dollar eases from its 21-month high before the ECB decision",
-  "moves": "DXY 106.135 (-0.45% since the close, from 106.427 this morning); EURUSD up to 1.0720 from 1.0692; spot gold 3,685.6 (+0.75%) and AUDUSD 0.6436 also firmer as the dollar slipped."
+  "when": "17 Dec 16:38 SAST",
+  "source": "Mace News via TradingView (headline)",
+  "headline": "ECB raises rates by 25bp; Lagarde stresses uncertainty and gives no guidance (as reported)",
+  "moves": "EURUSD +0.31% as reported (TradingView, 17:21 SAST) while GBPUSD is -0.22%: the hike in Frankfurt against the hold in London explains most of the euro's edge over sterling."
  },
  {
-  "when": "17 Dec 12:34 SAST",
-  "source": "Kraken via Eurasia Business News",
-  "headline": "Bitcoin back above $45,000, up about 4% in 24 hours",
-  "moves": "BTCUSD 45,541.92 (+3.53% on the 43,988.54 close), moving with the tech futures."
+  "when": "17 Dec 16:29 SAST",
+  "source": "Reuters via TradingView (preview read)",
+  "headline": "Gold rises from a two-week low as the dollar eases; prospects of further Fed hikes cap gains",
+  "moves": "XAUUSD 3,674.08 live, +0.79% on Twelve Data's 16 Dec close (+0.44% as reported, TradingView, 17:21 SAST); DXY -0.27%. Still inside 3,426.73 to 3,854.64."
  },
  {
-  "when": "\u2014",
-  "source": "\u2014",
+  "when": "17 Dec 14:00 SAST",
+  "source": "Bank of England via Forex Factory calendar (forecast) and wire reports (as reported)",
+  "headline": "BoE holds Bank Rate at 4.00% on a 5-4 vote against a 4.25% forecast",
+  "moves": "GBPUSD -0.22% and GBPJPY -0.62% as reported (TradingView, 17:21 SAST): about a third of GBPJPY's fall is sterling, the rest yen strength before the BoJ."
+ },
+ {
+  "when": "17 Dec 13:44 SAST",
+  "source": "Barron's via TradingView (preview read)",
+  "headline": "Anthropic's plan to raise about $17 billion in debt for Nvidia chips revives chip and memory stocks",
+  "moves": "Context for the chip rally: NVDA +7.83%, NQH2027 +3.12%, NAS100 +3.12% by 17:20 SAST."
+ },
+ {
+  "when": "17 Dec 17:20 SAST",
+  "source": "—",
   "headline": "No specific headline found",
-  "moves": "USDZAR +0.29% to 17.6759 against a softer dollar elsewhere; oil up about 1.8% as reported, while XOM has no premarket figure."
+  "moves": "TSLA +4.09%, SPCX +2.04% (above 147.60), USDZAR above 17.7197 (+0.14% as reported) and AUDUSD +0.51% (as reported) have no specific headline beyond the broad risk bid."
  }
 ]

@@ -82,10 +82,10 @@
 {
 "key": "BAMLH0A0HYM2",
 "label": "US high-yield credit spread (%)",
-"value": 3.91,
+"value": 3.89,
 "unit": "",
-"date": "2026-12-15",
-"change": 0.48,
+"date": "2026-12-16",
+"change": 0.42,
 "change_unit": "over 20 observations",
 "source": "FRED BAMLH0A0HYM2"
 },

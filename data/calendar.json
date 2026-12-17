@@ -137,7 +137,7 @@
 "impact": "Medium",
 "forecast": "12.3",
 "previous": "6.3",
-"status": "upcoming"
+"status": "past"
 },
 {
 "time": "2026-12-17 15:45 SAST",
@@ -147,7 +147,7 @@
 "impact": "High",
 "forecast": "",
 "previous": "",
-"status": "upcoming"
+"status": "past"
 },
 {
 "time": "2026-12-18 05:30 SAST",
