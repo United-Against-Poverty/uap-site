@@ -1,56 +1,56 @@
 [
  {
-  "when": "17 Dec 17:17 SAST",
-  "source": "Seeking Alpha via TradingView (preview read)",
-  "headline": "Nasdaq up about 3% as US stocks try to extend the December rally",
-  "moves": "NAS100 +3.12% to 27,071.51, SPX500 +2.24% and US30 +1.33% live at 17:20 SAST; the Nasdaq outpacing the Dow by more than two to one shows the rally is led by chips, not by the broad economy."
+  "when": "2026-12-18 09:44 SAST",
+  "source": "Dow Jones Newswires via TradingView",
+  "headline": "Asian stocks give back gains after Micron's guidance disappoints",
+  "moves": "Micron about -7% in Asian hours (as reported). NQH2027 27,455.5, -0.77% since the close, against YMH2027 -0.17% and ESH2027 -0.44%: the fade is concentrated in tech, so NAS100 carries most of the risk at the open."
  },
  {
-  "when": "17 Dec 17:03 SAST",
-  "source": "Dow Jones Market Talk via TradingView (preview read)",
-  "headline": "Bitcoin rebounds as pressure from the dollar eases",
-  "moves": "BTCUSD +3.65% to 45,593.55 while DXY is -0.27% to 106.337; a bounce inside a primary downtrend, still WEAK."
+  "when": "2026-12-18 09:43 SAST",
+  "source": "Dow Jones Newswires via TradingView",
+  "headline": "Bitcoin slips back under 45,000 as Nasdaq futures fall",
+  "moves": "BTCUSD 44,792.82 now, +0.05% against the Yahoo close 44,772.54 after a reported high above 46,000: it gave back the rally day's intraday gains in step with NQ futures."
  },
  {
-  "when": "17 Dec 17:00 SAST",
-  "source": "Mace News via TradingView (headline)",
-  "headline": "US pending home sales fall 0.6% in November, less than the 1.1% drop expected (NAR, as reported)",
-  "moves": "No clear move: US10Y was already up about 8bp at 4.979% and stocks already rallying before the release."
+  "when": "2026-12-18 09:23 SAST",
+  "source": "Dow Jones Newswires via TradingView",
+  "headline": "Dollar's strong run pauses as risk appetite improves",
+  "moves": "DXY 106.037 now, -0.01% since the 106.05 close, after a reported 21-month high of 106.650 on Wednesday; AUDUSD +0.33% and EURUSD -0.09% (as reported TradingView, 10:15 SAST): the pause shows up mostly in the Australian dollar."
  },
  {
-  "when": "17 Dec 16:49 SAST",
-  "source": "Barron's via TradingView (preview read)",
-  "headline": "Nvidia gains as a possible Anthropic chip purchase outweighs the Lutnick export-control hearing",
-  "moves": "NVDA +7.83% to 132.93, back above broken support 124.50 (provisional); Barron's put it at +8.6% early, as reported. ANT -0.28% to 131.035, the only UAP10 name down."
+  "when": "2026-12-18 09:03 SAST",
+  "source": "Reuters via TradingView",
+  "headline": "Rand under pressure as oil climbs and year-end trading thins",
+  "moves": "USDZAR 17.7264 now, above resistance 17.7197 (provisional); +0.39% as reported (TradingView, 10:15 SAST). Rand specs are crowded long (CFTC 90% of range), which adds to the downside risk for the rand."
  },
  {
-  "when": "17 Dec 16:38 SAST",
-  "source": "Mace News via TradingView (headline)",
-  "headline": "ECB raises rates by 25bp; Lagarde stresses uncertainty and gives no guidance (as reported)",
-  "moves": "EURUSD +0.31% as reported (TradingView, 17:21 SAST) while GBPUSD is -0.22%: the hike in Frankfurt against the hold in London explains most of the euro's edge over sterling."
+  "when": "2026-12-18 08:41 SAST",
+  "source": "Reuters via TradingView",
+  "headline": "Gold heads for a second weekly loss as Fed-hike expectations firm",
+  "moves": "XAUUSD 3,673.49 now, -1.08% against Twelve Data's 3,713.48 close; -0.61% as reported (TradingView, 10:15 SAST) on its 17:00 New York basis. GOLDG2027 -1.3% since its close. A likely cause: a Fed official's hike comments and about 85% January-hike odds (as reported)."
  },
  {
-  "when": "17 Dec 16:29 SAST",
-  "source": "Reuters via TradingView (preview read)",
-  "headline": "Gold rises from a two-week low as the dollar eases; prospects of further Fed hikes cap gains",
-  "moves": "XAUUSD 3,674.08 live, +0.79% on Twelve Data's 16 Dec close (+0.44% as reported, TradingView, 17:21 SAST); DXY -0.27%. Still inside 3,426.73 to 3,854.64."
+  "when": "2026-12-18 06:51 SAST",
+  "source": "Stocktwits via TradingView",
+  "headline": "Nike slips after hours on another quarterly sales decline",
+  "moves": "NKE closed 34.01 (+1.25%) before the report; about -1% overnight (as reported). Revenue fell 11% (as reported, TradingView key facts). Support 32.89 is 3.3% below the close."
  },
  {
-  "when": "17 Dec 14:00 SAST",
-  "source": "Bank of England via Forex Factory calendar (forecast) and wire reports (as reported)",
-  "headline": "BoE holds Bank Rate at 4.00% on a 5-4 vote against a 4.25% forecast",
-  "moves": "GBPUSD -0.22% and GBPJPY -0.62% as reported (TradingView, 17:21 SAST): about a third of GBPJPY's fall is sterling, the rest yen strength before the BoJ."
+  "when": "2026-12-18 06:42 SAST",
+  "source": "Mace News via TradingView",
+  "headline": "BOJ lifts its policy rate to 1.50% from 1.25% on a 7-2 vote",
+  "moves": "GBPJPY 206.215 now, -0.33% since the Yahoo close; -0.16% as reported (TradingView, 10:15 SAST) while GBPUSD was only -0.05%, so about two-thirds of the GBPJPY fall is yen strength. It stays under broken support 207.081."
  },
  {
-  "when": "17 Dec 13:44 SAST",
-  "source": "Barron's via TradingView (preview read)",
-  "headline": "Anthropic's plan to raise about $17 billion in debt for Nvidia chips revives chip and memory stocks",
-  "moves": "Context for the chip rally: NVDA +7.83%, NQH2027 +3.12%, NAS100 +3.12% by 17:20 SAST."
+  "when": "2026-12-17 23:00 SAST",
+  "source": "The Motley Fool; Yahoo Finance (AP)",
+  "headline": "Chip stocks lead a broad rally; Nvidia jumps on reported Anthropic chip financing",
+  "moves": "NVDA +11.75% to 137.77, NAS100 +4.39%, SPX500 +3.19%, US30 +2.21% (engine closes; US30 and SPX500 match the Fool's rounded closes). ANT +4.64% and META +3.82% rode the same AI trade; GOOGL +5.23% also had its own FTC settlement news (TradingView key facts)."
  },
  {
-  "when": "17 Dec 17:20 SAST",
-  "source": "—",
+  "when": "\u2014",
+  "source": "\u2014",
   "headline": "No specific headline found",
-  "moves": "TSLA +4.09%, SPCX +2.04% (above 147.60), USDZAR above 17.7197 (+0.14% as reported) and AUDUSD +0.51% (as reported) have no specific headline beyond the broad risk bid."
+  "moves": "GS +2.72%, UNP +1.10% and XOM +2.20% look like broad-rally and oil moves rather than company news; EURUSD's weakness despite the ECB hike is left unexplained."
  }
 ]

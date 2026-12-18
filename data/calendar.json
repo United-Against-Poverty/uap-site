@@ -150,24 +150,24 @@
 "status": "past"
 },
 {
-"time": "2026-12-18 05:30 SAST",
-"utc": "2026-12-18T03:30:00Z",
+"time": "2026-12-18 04:53 SAST",
+"utc": "2026-12-18T02:53:00Z",
 "ccy": "JPY",
 "event": "BOJ Policy Rate",
 "impact": "High",
 "forecast": "<1.50%",
 "previous": "<1.25%",
-"status": "upcoming"
+"status": "past"
 },
 {
-"time": "2026-12-18 05:30 SAST",
-"utc": "2026-12-18T03:30:00Z",
+"time": "2026-12-18 04:53 SAST",
+"utc": "2026-12-18T02:53:00Z",
 "ccy": "JPY",
 "event": "Monetary Policy Statement",
 "impact": "High",
 "forecast": "",
 "previous": "",
-"status": "upcoming"
+"status": "past"
 },
 {
 "time": "2026-12-18 08:30 SAST",
@@ -177,7 +177,7 @@
 "impact": "High",
 "forecast": "",
 "previous": "",
-"status": "upcoming"
+"status": "past"
 },
 {
 "time": "2026-12-18 17:00 SAST",

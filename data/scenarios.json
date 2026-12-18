@@ -61,7 +61,7 @@
 "stop": "16.7361",
 "status": "open",
 "since": "2026-11-18",
-"last": "17.6245",
+"last": "17.7055",
 "r": ""
 },
 {
@@ -126,7 +126,20 @@
 "stop": "48993.88",
 "status": "triggered",
 "since": "2026-12-15",
-"last": "47916.42",
-"r": "-0.16"
+"last": "48973.79",
+"r": "-0.98"
+},
+{
+"id": "2026-12-17-NAS100-L",
+"phase": "practice",
+"symbol": "NAS100",
+"direction": "long",
+"label": "AR breakout test: cash close above resistance 27,747.08; invalid on a close below the 16 Dec close 26,252.68 (backdrop RISK-OFF, Dow down confirmed)",
+"trigger": "close above 27747.08",
+"stop": "26252.68",
+"status": "open",
+"since": "2026-12-17",
+"last": "",
+"r": ""
 }
 ]

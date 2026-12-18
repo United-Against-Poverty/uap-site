@@ -1,44 +1,50 @@
 [
 {
-"symbol": "US30",
-"level": "48,993.88",
-"meaning": "A close above invalidates the logged short test",
-"step": "Decision"
-},
-{
-"symbol": "US30",
-"level": "47,998.86",
-"meaning": "Broken support, reclaimed live; the close decides the repair",
+"symbol": "IYT",
+"level": "78.52",
+"meaning": "30 Sep closing low; a close above is the first crack in the confirmed downtrend",
 "step": "Dow"
 },
 {
-"symbol": "NVDA",
-"level": "124.50",
-"meaning": "Broken support, reclaimed +7.83% live; a close above repairs it",
-"step": "Wyckoff"
+"symbol": "US30",
+"level": "48,993.88",
+"meaning": "Invalid level of the open short test; a close above stops it",
+"step": "Dow"
 },
 {
 "symbol": "NAS100",
 "level": "27,747.08",
-"meaning": "Range top close to the live price; reward to risk 0.31",
+"meaning": "Resistance, top of the automatic rally; a close above triggers the new logged test",
+"step": "Wyckoff"
+},
+{
+"symbol": "NAS100",
+"level": "26,252.68",
+"meaning": "16 Dec close; a close below fails the rally and invalidates the test",
 "step": "Wyckoff"
 },
 {
 "symbol": "VIX",
 "level": "20",
-"meaning": "A close below turns one backdrop signal off",
+"meaning": "A close below turns the backdrop MIXED (1 of 3)",
 "step": "Macro"
 },
 {
 "symbol": "USDZAR",
 "level": "17.7197",
-"meaning": "Provisional breakout; a close above confirms",
+"meaning": "Resistance; above now, needs a close to count",
 "step": "Wyckoff"
 },
 {
 "symbol": "GBPJPY",
-"level": "05:30 SAST Fri",
-"meaning": "BoJ decision, hike expected; GBPJPY sits under support 207.081",
+"level": "207.081",
+"meaning": "Broken support; the BOJ hike keeps it below",
+"step": "Macro"
+},
+{
+"symbol": "USD",
+"level": "17:00 SAST",
+"meaning": "Revised UoM sentiment (f 55.8, p 55.7) and inflation expectations (p 3.5%)",
 "step": "Macro"
 }
 ]

@@ -1,21 +1,21 @@
 [
 {
 "asof": "2026-12-17",
-"headline": "US open read, live at 17:20 SAST: London and New York in session, US cash live since 16:30; levels provisional until the close; last close Wed 16 Dec. A chip-led rally (NAS100 +3.12%, NVDA +7.83%) has lifted US30 to 48,552.05, back above its broken support 47,998.86, but both Dow averages are still below their 30 Sep lows, so the confirmed downturn stands and the backdrop stays RISK-OFF (2 of 3) unless today's close says otherwise.",
+"headline": "London open read, 10:12 SAST Fri 18 Dec: London in session, US cash closed; read of the Thu 17 Dec close. A chip-led relief rally (NAS100 +4.39%, NVDA +11.75%) lifted everything, but the Dow downtrend stays confirmed and the backdrop stays RISK-OFF, and overnight Micron's guidance and a BOJ hike took some of it back.",
 "backdrop": "RISK-OFF",
-"vix": 21.4,
+"vix": 20.38,
 "dollar_up": true,
 "yield10_up": false,
 "vix_above_20": true,
 "dow": "DOWN CONFIRMED",
-"prepared": "2026-12-17 17:20 SAST",
-"generated": "2026-12-17 17:20 SAST",
-"us_cash": "open",
-"last_close": "2026-12-16",
-"basis": "LIVE intraday, prices as of 2026-12-17 17:20 SAST",
-"lesson": "A broken level reclaimed during the session is only a test: it becomes a repair when the day closes above it, and in Dow theory a repair of one average means little until the Transports confirm it.",
-"top_setup": "nothing to do: the rally is live and unconfirmed; the close decides whether US30 47,998.86 and NVDA 124.50 are repaired",
-"biggest_risk": "The Bank of Japan decides at 05:30 SAST Friday with a hike expected (forecast <1.50% from <1.25%, Forex Factory); the yen is already firming (GBPJPY -0.62% today as reported), and a hawkish surprise could hit GBPJPY and the risk rally together.",
+"prepared": "2026-12-18 10:12 SAST",
+"generated": "2026-12-18 10:12 SAST",
+"us_cash": "closed",
+"last_close": "2026-12-17",
+"basis": "last cash close 2026-12-17 (biggest weight); 'now' shows moves since, as of 2026-12-18 10:12 SAST",
+"lesson": "The first big up day after a decline is an automatic rally: it shows sellers ran out, not that buyers took control, and the proof comes only when a later pullback holds on lighter volume.",
+"top_setup": "nothing to do: NAS100 closed 341 points under resistance 27,747.08 (reward:risk 0.14) with the Dow downtrend confirmed; the new NAS100 breakout test is logged for the scorecard only.",
+"biggest_risk": "If the chip rally fades at today's cash open (NQH2027 already -0.77% at 10:00 SAST after Micron's guidance), Thursday's jump becomes a one-day rally inside a confirmed Dow downtrend; a close back near 26,252.68 on NAS100 would say so.",
 "us_holiday": "",
 "us_early_close": "",
 "us_next_holiday": "2026-12-25",
@@ -23,6 +23,6 @@
 "test_phase": "practice",
 "test_session": null,
 "test_sessions": 251,
-"test_days_to_start": 15
+"test_days_to_start": 14
 }
 ]

@@ -1,22 +1,26 @@
 [
 {
-"kind": "Review",
-"text": "US30 short test (logged 14 Dec, triggered 15 Dec at 47,713.51): -0.16R on Wednesday's close. Live, US30 is back above the 47,998.86 trigger level at 48,552.05; it is scored only at today's close, and a close above 48,993.88 would end it."
-},
-{
-"kind": "Review",
-"text": "UAP Flex (16 Dec close): FX sleeve short AUDUSD, NZDCAD and ZARJPY, held since 15 Dec, no rotation until the month end. Strongest currencies USD, CAD, JPY; weakest NZD, ZAR, AUD. NVDA is the one drained stock; the rule would swap it for RKT, but the stock sleeve stays the UAP10 until 31 Mar 2027. Flex 100.62 against UAP10 100.81. NVDA's +7.83% today is not in these numbers yet."
+"kind": "Ask yourself",
+"text": "NVDA rose 11.75% on financing news about one buyer (Anthropic's reported $17B chip plan), and Micron's guidance cooled the chip trade within hours. Is Thursday a change in demand or a reaction to one headline? What would a secondary test have to look like to convince you?"
 },
 {
 "kind": "Ask yourself",
-"text": "GBPJPY is down 0.62% and GBPUSD only 0.22% (as reported): most of the cross's fall is the yen. If the BoJ hikes at 05:30 SAST, which leg moves next, and does the level 207.081 still matter if it is the yen doing the work?"
+"text": "GBPJPY is 206.215 now, -0.16% on TradingView while GBPUSD is only -0.05% (as reported TradingView, 10:15 SAST): roughly two-thirds of the fall is yen strength after the BOJ hike. If the yen keeps firming, which watchlist pairs carry that risk?"
 },
 {
-"kind": "Ask yourself",
-"text": "NVDA has rallied 7.83% on one company's planned chip purchase. If the close holds above 124.50, is that demand absorbing supply, or one buyer's headline that the next headline can undo?"
+"kind": "Review",
+"text": "US30 short test (logged 14 Dec, triggered 15 Dec at 47,713.51) is still open at -0.98R: the 17 Dec close 48,973.79 is 20 points under its 48,993.88 invalid level. The USDZAR pullback long (needs a close below 16.98) has not triggered. New: NAS100 breakout test, trigger 27,747.08, invalid 26,252.68."
+},
+{
+"kind": "Review",
+"text": "UAP Flex (close of 17 Dec): no change applied. Currency sleeve holds AUDUSD short, NZDCAD short and ZARJPY short; today's pick would swap ZARJPY for EURJPY short, but rotation waits for the month end (31 Dec). Strongest currencies USD, CAD, JPY; weakest EUR, NZD, AUD. No stock is severely drained and no stock change is possible before 31 Mar 2027. Flex 103.75 against UAP10 104.84 since 15 Dec: the stock rally beat the currency sleeve (100.50)."
 },
 {
 "kind": "Data note",
-"text": "Yahoo's FX daily bars close at about their open (EURUSD 16 Dec: open 1.07595, close 1.07596, low 1.06733), so the engine's FX % changes overstate today's moves; FX moves above use TradingView's figures (17:21 SAST, as reported). Spot gold now comes from Twelve Data (new key): its 16 Dec close 3,645.39 sits below Stooq's 3,657.995 because of a different cut-off, so gold's % change differs from TradingView's. 17 Dec 5Y, 10Y and 30Y yields are Cboe fills until the Treasury publishes. BoE, ECB and pending home sales figures are as reported, not yet checked against the official releases. No new scenario: nothing logged from an intraday price."
+"text": "US30 and SPX500 match the Motley Fool's rounded 17 Dec closes (about 48,974 and 7,197); NAS100 and DXY closes are not web-cited. Yahoo's daily FX bars close almost at their open (EURUSD 17 Dec open 1.067213, close 1.067168), so engine FX closes and 'since close' moves differ from TradingView (AUDUSD engine +1.25% vs TradingView +0.33%); FX levels carry that caveat. XAUUSD uses Twelve Data's UTC day (close 3,713.48), so it differs from TradingView's 17:00 New York close by about 18 dollars; gold-import not needed (Twelve Data key)."
+},
+{
+"kind": "Data note",
+"text": "TradingView now lists Cryptocurrency (BTCUSD) before US indices; the desk's engine order puts US indices first. Same 23 symbols. The TradingView session showed 'Session disconnected' (account in use on another device); the news list and free previews still loaded and the desk did not reconnect. WTOP, Seattle Times, Chron and StockMarketWatch refused automated reading. Next week's Forex Factory calendar is not published yet."
 }
 ]
