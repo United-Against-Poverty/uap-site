@@ -1,0 +1,593 @@
+//@version=6
+// UAP Desk Engine v3 (18 Dec 2026; v2 1 Dec 2026)
+// "Engine" mode mirrors brief_engine.py v5 (UAP Market Desk), so the chart, the dashboard
+// and the scorecard read a symbol the same way. "Adaptive" mode re-bases the same rules on
+// the chart's own timeframe.
+//   swings: PIVOT bars each side | primary = weekly swings, secondary = daily swings
+//   UP / DOWN / MIXED; a close through live support/resistance flips it early
+//   Wyckoff marks: SC BC demand supply SP UT | backdrop: $, 10Y, VIX | Dow: DIA vs IYT
+// v2 adds: support-broken / breakout states with the next level and distance in ATRs,
+//   compact output for tools (one-line table + numeric data-window codes), adaptive
+//   timeframes, auto Dow references, tunable thresholds, one dynamic alert.
+// v3 (18 Dec 2026): table trimmed (status first) and ordered as the system flows:
+//   1 Dow (trend), 2 Wyckoff (mark + footprint POC), 3 Buffett (risk management); reward:risk for long and short;
+//   volume footprint (buy/sell split by close position) with POC; Wyckoff supply and demand zones.
+indicator("UAP Desk Engine", shorttitle = "UAP", overlay = true, max_bars_back = 1500, max_boxes_count = 500, max_lines_count = 50, max_labels_count = 50)
+
+// ---------------------------------------------------------------- inputs
+grpE = "Engine"
+mode     = input.string("Engine (W/D)", "Mode", options = ["Engine (W/D)", "Adaptive (chart TF)"], group = grpE, tooltip = "Engine: weekly primary, daily secondary, as brief_engine.py.\nAdaptive: secondary on the chart timeframe, primary one step higher.")
+PIVOT    = input.int(5, "Swing bars each side", minval = 2, group = grpE)
+liveWeek = input.bool(true, "Primary includes the unfinished higher-TF bar (engine does; repaints)", group = grpE)
+heavyX   = input.float(2.0, "Heavy volume = x average", minval = 1, step = 0.1, group = grpE)
+wideX    = input.float(1.5, "Wide range = x ATR", minval = 0.5, step = 0.1, group = grpE)
+markLook = input.int(60, "Marks for the last N bars (0 = all)", minval = 0, group = grpE)
+oneSP    = input.bool(false, "One SP/UT per swing level (engine marks every bar)", group = grpE)
+
+grpB = "Backdrop"
+dollarSym = input.symbol("TVC:DXY", "Dollar (engine uses DXY)", group = grpB)
+y10Sym    = input.symbol("TVC:US10Y", "10-year yield", group = grpB)
+vixSym    = input.symbol("TVC:VIX", "VIX", group = grpB)
+vixLvl    = input.float(20, "VIX risk-off above", group = grpB)
+
+grpD = "Dow check"
+diaSym  = input.symbol("AMEX:DIA", "Industrials", group = grpD)
+iytSym  = input.symbol("BATS:IYT", "Transports", group = grpD)
+refMode = input.string("Manual (levels.json)", "References", options = ["Manual (levels.json)", "Auto (last closing swing)"], group = grpD)
+diaLow  = input.float(508.55, "DIA closing low (0 = unset)", group = grpD)
+iytLow  = input.float(78.52, "IYT closing low (0 = unset)", group = grpD)
+diaHigh = input.float(0.0, "DIA closing high (0 = unset)", group = grpD)
+iytHigh = input.float(0.0, "IYT closing high (0 = unset)", group = grpD)
+
+grpV = "Display"
+showSR    = input.bool(true, "Support / resistance lines", group = grpV)
+showSw    = input.bool(true, "Swing points (chart bars)", group = grpV)
+showMarks = input.bool(true, "Wyckoff marks", group = grpV)
+tableMode = input.string("Full", "Table", options = ["Full", "Compact", "Off"], group = grpV, tooltip = "Compact = one line, cheapest for tools to read.")
+tablePos  = input.string("Top right", "Table position", options = ["Top right", "Bottom right", "Top left", "Bottom left"], group = grpV)
+tableTheme = input.string("Slate", "Table colours", options = ["Slate", "Light", "Dark"], group = grpV, tooltip = "Slate: blue-grey, readable on dark charts. Light: white card with dark text, readable on any chart. Dark: the old near-black look.")
+tableText  = input.string("Small", "Table text size", options = ["Small", "Normal"], group = grpV)
+
+grpA = "Arrow colours"
+colSupply = input.color(color.white, "Supply bar ▼", group = grpA)
+colDemand = input.color(#FFD600, "Demand bar ▲", group = grpA)
+colUpSw   = input.color(#4ADE80, "Higher high / higher low (Dow up)", group = grpA)
+colDnSw   = input.color(#FF5252, "Lower high / lower low (Dow down)", group = grpA)
+colFlatSw = input.color(#9AA3B5, "First or equal swing", group = grpA)
+colSC     = input.color(#00BFA5, "Selling climax (SC)", group = grpA)
+colBC     = input.color(#E040FB, "Buying climax (BC)", group = grpA)
+colSP     = input.color(#00C853, "Spring (SP)", group = grpA)
+colUT     = input.color(#FF6D00, "Upthrust (UT)", group = grpA)
+showLegend = input.bool(true, "Show arrow key", group = grpA)
+legendPos  = input.string("Bottom left", "Arrow key position", options = ["Bottom left", "Bottom right", "Top left", "Top right"], group = grpA)
+stopBuf   = input.float(0.0, "Stop buffer beyond the level (x ATR)", minval = 0, step = 0.05, group = grpV, tooltip = "0 = stop exactly at the level, as brief_engine.py. A buffer makes both R:R figures more conservative.")
+
+grpF = "Volume footprint"
+showFP    = input.bool(true, "Show volume footprint", group = grpF)
+fpLook    = input.int(150, "Bars in the footprint", minval = 20, maxval = 1000, group = grpF)
+fpBins    = input.int(40, "Price rows", minval = 10, maxval = 80, group = grpF)
+fpWidth   = input.int(40, "Histogram width (bars)", minval = 10, maxval = 150, group = grpF)
+fpOff     = input.int(5, "Gap after the last bar", minval = 1, maxval = 50, group = grpF)
+showZones = input.bool(true, "Wyckoff supply / demand zones", group = grpF, tooltip = "Demand: the latest SC, spring or demand bar, from its low to its body. Supply: the latest BC, upthrust or supply bar, from its high to its body. A zone is dropped once a close goes through it; then the swing support / resistance (±0.25 ATR) stands in.")
+hvnX      = input.float(1.3, "POC row: high-volume node ≥ x average row", minval = 1.0, step = 0.1, group = grpF)
+lvnX      = input.float(0.5, "POC row: low-volume node ≤ x average row", minval = 0.1, maxval = 1.0, step = 0.05, group = grpF)
+
+// ---------------------------------------------------------------- timeframes
+eng      = mode == "Engine (W/D)"
+chartSec = timeframe.in_seconds()
+secTF    = eng ? "D" : timeframe.period
+priTF    = eng ? "W" : chartSec < 900 ? "60" : chartSec < 3600 ? "240" : chartSec < 86400 ? "D" : chartSec < 604800 ? "W" : chartSec < 2592000 ? "M" : "3M"
+secSec   = timeframe.in_seconds(secTF)
+// periods per year for annualised volatility (intraday assumes a 24h session; approximate)
+ppy      = secSec >= 2592000 ? 12.0 : secSec >= 604800 ? 52.0 : 252.0 * 86400 / secSec
+
+// ---------------------------------------------------------------- engine functions
+// Returns [trend, support (last swing low), resistance (last swing high), prior low, prior high].
+// trend: 1 = UP, -1 = DOWN, 0 = MIXED, na = not enough bars (engine: < 2n+3 bars = N/A).
+f_trend(int n) =>
+    var float h1 = na
+    var float h2 = na
+    var float l1 = na
+    var float l2 = na
+    ph = ta.pivothigh(high, n, n)
+    pl = ta.pivotlow(low, n, n)
+    if not na(ph)
+        h2 := h1
+        h1 := ph
+    if not na(pl)
+        l2 := l1
+        l1 := pl
+    float t = na
+    if bar_index >= 2 * n + 2
+        t := 0.0
+        if not na(h2) and not na(l2)
+            if h1 > h2 and l1 > l2
+                t := 1.0
+            else if h1 < h2 and l1 < l2
+                t := -1.0
+        // a close beyond the live level flips it early (the manual's "broken")
+        if not na(l1) and close < l1 and t != -1
+            t := t == 0 ? -1.0 : 0.0
+        if not na(h1) and close > h1 and t != 1
+            t := t == 0 ? 1.0 : 0.0
+    [t, l1, h1, l2, h2]
+
+// primary: n-bar swings, plus the engine's 2-bar fallback for short histories
+f_pri(int n) =>
+    [t5, a1, b1, c1, d1] = f_trend(n)
+    [t2, a2, b2, c2, d2] = f_trend(2)
+    [t5, t2, bar_index + 1]
+
+f_pri_prev(int n) =>
+    [t5, t2, nb] = f_pri(n)
+    [t5[1], t2[1], nb[1]]
+
+// secondary: trend, levels, ATR (simple mean of true range, as the engine), annualised vol20
+f_sec(int n, float p) =>
+    [t, s, r, s2, r2] = f_trend(n)
+    [t, s, r, s2, r2, ta.sma(ta.tr(true), 14), ta.stdev(math.log(close / close[1]), 20) * math.sqrt(p) * 100, close]
+
+// close above a rising 50-bar average (slope over 10 bars); second value = enough data
+f_smaUp() =>
+    s = ta.sma(close, 50)
+    [close > s and s > s[10], not na(s[10])]
+
+// Dow: secondary trend, close, last closing swing low/high (for Auto references)
+f_dow(int n) =>
+    [t, s, r, s2, r2] = f_trend(n)
+    cl = ta.pivotlow(close, n, n)
+    ch = ta.pivothigh(close, n, n)
+    var float cLo = na
+    var float cHi = na
+    if not na(cl)
+        cLo := cl
+    if not na(ch)
+        cHi := ch
+    [t, close, cLo, cHi]
+
+f_txt(float t) =>
+    na(t) ? "N/A" : t == 1 ? "UP" : t == -1 ? "DOWN" : "MIXED"
+f_ab(float t) =>
+    na(t) ? "NA" : t == 1 ? "UP" : t == -1 ? "DN" : "MX"
+f_col(float t) =>
+    na(t) ? color.gray : t == 1 ? color.green : t == -1 ? color.red : color.orange
+f_num(float x) =>
+    na(x) ? "—" : str.tostring(x, format.mintick)
+f_x(float x, string f) =>
+    na(x) ? "—" : str.tostring(x, f)
+
+// ---------------------------------------------------------------- trend data
+[dT, dSup, dRes, dSup2, dRes2, dAtr, dVol, dClose] = request.security(syminfo.tickerid, secTF, f_sec(PIVOT, ppy))
+[w5L, w2L, nbL] = request.security(syminfo.tickerid, priTF, f_pri(PIVOT))
+[w5C, w2C, nbC] = request.security(syminfo.tickerid, priTF, f_pri_prev(PIVOT), lookahead = barmerge.lookahead_on)
+w5    = liveWeek ? w5L : w5C
+w2    = liveWeek ? w2L : w2C
+wBars = liveWeek ? nbL : nbC
+primApprox   = na(w5) and not na(w2)
+pT           = na(w5) ? w2 : w5
+shortHistory = wBars < 2 * PIVOT + 3
+
+statusCode = not na(pT) and pT == dT and pT != 0 ? pT : 0.0
+status     = statusCode == 1 ? "CONSTRUCTIVE" : statusCode == -1 ? "WEAK" : "MIXED"
+statusCol  = statusCode == 1 ? color.green : statusCode == -1 ? color.red : color.orange
+
+// ---------------------------------------------------------------- levels: inside / support broken / breakout
+supBroken = not na(dSup) and dClose < dSup
+resBroken = not na(dRes) and dClose > dRes
+lvlState  = supBroken ? -1 : resBroken ? 1 : 0
+// next level beyond a broken one = the swing before it, if it is still on the right side of price
+nextSup  = supBroken ? (dSup2 < dClose ? dSup2 : na) : dSup
+nextRes  = resBroken ? (dRes2 > dClose ? dRes2 : na) : dRes
+brokeAtr = dAtr > 0 ? (supBroken ? (dSup - dClose) / dAtr : resBroken ? (dClose - dRes) / dAtr : na) : na
+// engine formulas, but only where they mean something (engine prints a negative stop when broken)
+rr      = lvlState == 0 and not na(dSup) and not na(dRes) ? (dRes - dClose) / (dClose - dSup) : na
+stopAtr = not supBroken and not na(dSup) and dAtr > 0 ? (dClose - dSup) / dAtr : na
+
+lvlTxt = supBroken ? "SUPPORT BROKEN " + f_num(dSup) + " (" + f_x(brokeAtr, "#.#") + " ATR below) · next S " + (na(nextSup) ? "none (new low)" : f_num(nextSup)) : resBroken ? "BREAKOUT over " + f_num(dRes) + " (+" + f_x(brokeAtr, "#.#") + " ATR) · next R " + (na(nextRes) ? "none (new high)" : f_num(nextRes)) : f_num(dSup) + " / " + f_num(dRes)
+lvlCol = supBroken ? color.red : resBroken ? color.green : color.white
+// reward:risk both ways, from the nearest level on each side of the close.
+// A broken level flips role: broken support becomes the level above, a cleared resistance the level below.
+// Long: stop under the level below, target the level above. Short: stop over the level above, target the level below.
+lvlBelow = supBroken ? nextSup : resBroken ? dRes : dSup
+lvlAbove = resBroken ? nextRes : supBroken ? dSup : dRes
+bufAmt   = nz(stopBuf * dAtr)
+riskL    = dClose - lvlBelow + bufAmt
+riskS    = lvlAbove - dClose + bufAmt
+rrLong   = not na(lvlBelow) and not na(lvlAbove) and riskL > 0 ? (lvlAbove - dClose) / riskL : na
+rrShort  = not na(lvlBelow) and not na(lvlAbove) and riskS > 0 ? (dClose - lvlBelow) / riskS : na
+stopL    = lvlBelow - bufAmt
+stopS    = lvlAbove + bufAmt
+f_rrTxt(float r, float stp, float tgt, float rsk) =>
+    na(r) ? (na(tgt) ? "n/a: no level " : "n/a: no stop level") : str.tostring(r, "0.00") + "  ·  stop " + f_num(stp) + " (" + f_x(dAtr > 0 ? rsk / dAtr : na, "0.0") + " ATR)  ·  target " + f_num(tgt)
+rrLongTxt  = na(lvlAbove) and not na(lvlBelow) ? "n/a: no level above (new high)" : f_rrTxt(rrLong, stopL, lvlAbove, riskL)
+rrShortTxt = na(lvlBelow) and not na(lvlAbove) ? "n/a: no level below (new low)" : f_rrTxt(rrShort, stopS, lvlBelow, riskS)
+f_rrCol(float r) =>
+    na(r) ? color.gray : r >= 2 ? color.green : r >= 1 ? color.white : color.orange
+
+// ---------------------------------------------------------------- backdrop
+[usdUp, usdKnown] = request.security(dollarSym, "D", f_smaUp())
+[y10Up, y10Known] = request.security(y10Sym, "D", f_smaUp())
+vixC     = request.security(vixSym, "D", close)
+vixOn    = not na(vixC) and vixC > vixLvl
+onCount  = (usdUp ? 1 : 0) + (y10Up ? 1 : 0) + (vixOn ? 1 : 0)
+known    = (usdKnown ? 1 : 0) + (y10Known ? 1 : 0) + (not na(vixC) ? 1 : 0)
+backdrop = onCount >= 2 ? "RISK-OFF" : onCount == 0 and known == 3 ? "RISK-ON" : "MIXED"
+backCol  = backdrop == "RISK-OFF" ? color.red : backdrop == "RISK-ON" ? color.green : color.orange
+backTxt  = backdrop + " " + str.tostring(onCount) + "/3 ($" + (usdUp ? "↑" : "–") + " 10Y" + (y10Up ? "↑" : "–") + " VIX " + f_x(vixC, "#.#") + ")"
+
+// ---------------------------------------------------------------- Dow check
+[diaT, diaC, diaCLo, diaCHi] = request.security(diaSym, "D", f_dow(PIVOT))
+[iytT, iytC, iytCLo, iytCHi] = request.security(iytSym, "D", f_dow(PIVOT))
+autoRef = refMode == "Auto (last closing swing)"
+dLo = autoRef ? diaCLo : diaLow > 0 ? diaLow : na
+iLo = autoRef ? iytCLo : iytLow > 0 ? iytLow : na
+dHi = autoRef ? diaCHi : diaHigh > 0 ? diaHigh : na
+iHi = autoRef ? iytCHi : iytHigh > 0 ? iytHigh : na
+diaBelow = diaC < dLo
+iytBelow = iytC < iLo
+diaAbove = diaC > dHi
+iytAbove = iytC > iHi
+dowVerdict = diaBelow and iytBelow ? "DOWN CONFIRMED" : diaAbove and iytAbove ? "UP CONFIRMED" : diaBelow or iytBelow or diaAbove or iytAbove ? "NOT CONFIRMED" : not na(diaT) and diaT == iytT and diaT != 0 ? f_txt(diaT) + " (secondary, both)" : "NO SIGNAL"
+dowCol  = str.startswith(dowVerdict, "DOWN") ? color.red : str.startswith(dowVerdict, "UP") ? color.green : color.orange
+dowRefs = "DIA " + (na(dLo) ? "—" : str.tostring((diaC / dLo - 1) * 100, "+#.##;-#.##") + "%") + "  IYT " + (na(iLo) ? "—" : str.tostring((iytC / iLo - 1) * 100, "+#.##;-#.##") + "%") + (autoRef ? " (auto)" : "")
+
+// ---------------------------------------------------------------- volume tier
+cumVol   = ta.cum(nz(volume))  // global, so it runs on every bar
+noVolume = na(volume) or cumVol == 0
+tickVol  = syminfo.volumetype == "tick" or syminfo.type == "forex" or syminfo.type == "cfd"
+volTier  = noVolume ? "No volume: Dow structure only" : tickVol ? "Tick volume: lower confidence" : "Exchange volume: full read"
+volCol   = noVolume ? color.gray : tickVol ? color.orange : color.green
+
+// ---------------------------------------------------------------- chart-bar swings and Wyckoff marks
+ph = ta.pivothigh(high, PIVOT, PIVOT)
+pl = ta.pivotlow(low, PIVOT, PIVOT)
+var float lastH  = na
+var float lastL  = na
+var float spUsed = na
+var float utUsed = na
+
+// engine: no volume = no marks at all (SP/UT included); first 20 bars skipped
+inLook = markLook == 0 or last_bar_index - bar_index < markLook
+canMark = not noVolume and inLook and bar_index >= 20
+
+// 50-bar average volume; under 50 bars, the average of what exists (engine: min 20)
+// ta.* calls stay global so they run on every bar
+av50  = ta.sma(volume, 50)
+atr14 = ta.sma(ta.tr(true), 14)
+lo20  = ta.lowest(low, 20)
+hi20  = ta.highest(high, 20)
+av    = bar_index < 49 ? cumVol / (bar_index + 1) : av50
+rng   = high - low
+pos   = rng > 0 ? (close - low) / rng : 0.5
+heavy = av > 0 and volume >= heavyX * av
+wide  = rng >= wideX * atr14[1]
+
+mSC  = canMark and heavy and wide and low <= lo20 and pos >= 0.5
+mBC  = canMark and heavy and wide and high >= hi20 and pos <= 0.5
+mDem = canMark and heavy and pos >= 0.75 and not mSC
+mSup = canMark and heavy and pos <= 0.25 and not mBC
+// spring / upthrust test the last CONFIRMED swing before this bar (no look-ahead)
+mSP = canMark and not na(lastL) and low < lastL and close > lastL and (not oneSP or lastL != spUsed)
+mUT = canMark and not na(lastH) and high > lastH and close < lastH and (not oneSP or lastH != utUsed)
+if mSP
+    spUsed := lastL
+if mUT
+    utUsed := lastH
+// swing colours by Dow structure, judged against the previous swing before it is replaced
+swHCol = na(lastH) or na(ph) or ph == lastH ? colFlatSw : ph > lastH ? colUpSw : colDnSw
+swLCol = na(lastL) or na(pl) or pl == lastL ? colFlatSw : pl > lastL ? colUpSw : colDnSw
+// update swings after the marks are tested, so a bar is compared with earlier swings only
+if not na(ph)
+    lastH := ph
+if not na(pl)
+    lastL := pl
+
+// marks draw on the chart only (kept out of the data window so tool reads stay small)
+// colour-coded arrows: triangles = swings (green = higher, red = lower, Dow structure);
+// thin arrows = Wyckoff effort bars (white = supply, yellow = demand); labels = SC / BC / SP / UT
+plotshape(showSw and not na(ph), "Swing high", shape.triangledown, location.abovebar, swHCol, offset = -PIVOT, size = size.tiny, display = display.pane)
+plotshape(showSw and not na(pl), "Swing low", shape.triangleup, location.belowbar, swLCol, offset = -PIVOT, size = size.tiny, display = display.pane)
+plotshape(showMarks and mSC, "SC", shape.labelup, location.belowbar, colSC, text = "SC", textcolor = color.black, size = size.small, display = display.pane)
+plotshape(showMarks and mBC, "BC", shape.labeldown, location.abovebar, colBC, text = "BC", textcolor = color.white, size = size.small, display = display.pane)
+plotshape(showMarks and mSP, "SP", shape.labelup, location.belowbar, colSP, text = "SP", textcolor = color.black, size = size.small, display = display.pane)
+plotshape(showMarks and mUT, "UT", shape.labeldown, location.abovebar, colUT, text = "UT", textcolor = color.black, size = size.small, display = display.pane)
+plotshape(showMarks and mDem, "Demand bar", shape.arrowup, location.belowbar, colDemand, size = size.small, display = display.pane)
+plotshape(showMarks and mSup, "Supply bar", shape.arrowdown, location.abovebar, colSupply, size = size.small, display = display.pane)
+
+// levels: a broken support turns gray and the next level below is drawn; same for a breakout
+plot(showSR ? dSup : na, "Support", supBroken ? color.new(color.gray, 40) : color.new(color.green, 20), 1, plot.style_stepline)
+plot(showSR ? dRes : na, "Resistance", resBroken ? color.new(color.gray, 40) : color.new(color.red, 20), 1, plot.style_stepline)
+plot(showSR and supBroken ? nextSup : na, "Next support", color.new(color.green, 50), 1, plot.style_stepline)
+plot(showSR and resBroken ? nextRes : na, "Next resistance", color.new(color.red, 50), 1, plot.style_stepline)
+
+// numeric codes for tools (data window only): 1 up / -1 down / 0 mixed; lvl -1 = support broken, 1 = breakout
+plot(pT, "pri", display = display.data_window)
+plot(dT, "sec", display = display.data_window)
+plot(statusCode, "status", display = display.data_window)
+plot(lvlState, "lvl", display = display.data_window)
+plot(rr, "rr", display = display.data_window)
+plot(rrLong, "rrLong", display = display.data_window)
+plot(rrShort, "rrShort", display = display.data_window)
+plot(stopAtr, "stopATR", display = display.data_window)
+plot(brokeAtr, "brokeATR", display = display.data_window)
+plot(dVol, "vol20", display = display.data_window)
+plot(onCount, "riskOff", display = display.data_window)
+
+// last mark, for the table
+var string lastMark = "none"
+var string lastMarkDate = ""
+if mSC or mBC or mSP or mUT or mDem or mSup
+    lastMark := mSC ? "SC" : mBC ? "BC" : mSP ? "SP" : mUT ? "UT" : mDem ? "demand" : "supply"
+    lastMarkDate := str.format("{0,number,0000}-{1,number,00}-{2,number,00}", year, month, dayofmonth)
+markTxt = noVolume ? "n/a (no volume)" : lastMark + (lastMarkDate == "" ? "" : " " + lastMarkDate)
+
+// ---------------------------------------------------------------- Wyckoff supply / demand zones
+// Two small boxes, one each side of price, from Wyckoff's own events (not the volume profile):
+//   demand = the latest SC, spring (SP) or demand bar: from its low up to the bottom of its body
+//   supply = the latest BC, upthrust (UT) or supply bar: from its high down to the top of its body
+// (at least 0.25 ATR deep). A zone ends when a bar closes through it (demand: below its low;
+// supply: above its high). With no live event zone, the swing support / resistance ±0.25 ATR stands in.
+var float dzTop = na
+var float dzBot = na
+var int   dzBar = na
+var string dzTag = ""
+var float szTop = na
+var float szBot = na
+var int   szBar = na
+var string szTag = ""
+zMin = nz(0.25 * atr14)
+evDate = str.format("{0,date,d MMM}", time)
+if mSC or mSP or mDem
+    dzBot := low
+    dzTop := math.max(math.min(open, close), low + zMin)
+    dzBar := bar_index
+    dzTag := (mSC ? "SC" : mSP ? "spring" : "demand bar") + " " + evDate
+if mBC or mUT or mSup
+    szTop := high
+    szBot := math.min(math.max(open, close), high - zMin)
+    szBar := bar_index
+    szTag := (mBC ? "BC" : mUT ? "upthrust" : "supply bar") + " " + evDate
+if not na(dzBot) and bar_index > dzBar and close < dzBot
+    dzBot := na
+    dzTop := na
+    dzBar := na
+if not na(szTop) and bar_index > szBar and close > szTop
+    szBot := na
+    szTop := na
+    szBar := na
+
+var box dBox = na
+var box sBox = na
+if barstate.islast
+    box.delete(dBox)
+    box.delete(sBox)
+    if showZones
+        int xR = last_bar_index + (showFP ? fpOff - 1 : 10)
+        float dT_ = dzTop
+        float dB_ = dzBot
+        int dL_ = dzBar
+        string dTx = "DEMAND · " + dzTag
+        if na(dzBot) and not na(dSup) and dSup < close
+            dT_ := dSup + zMin
+            dB_ := dSup - zMin
+            dL_ := last_bar_index - 30
+            dTx := "DEMAND · swing support " + f_num(dSup)
+        if not na(dB_)
+            dBox := box.new(dL_, dT_, xR, dB_, border_color = color.new(color.green, 30), border_width = 1, bgcolor = color.new(color.green, 82), text = dTx, text_size = size.tiny, text_color = color.new(color.green, 10), text_halign = text.align_right, text_valign = text.align_bottom)
+        float sT_ = szTop
+        float sB_ = szBot
+        int sL_ = szBar
+        string sTx = "SUPPLY · " + szTag
+        if na(szTop) and not na(dRes) and dRes > close
+            sT_ := dRes + zMin
+            sB_ := dRes - zMin
+            sL_ := last_bar_index - 30
+            sTx := "SUPPLY · swing resistance " + f_num(dRes)
+        if not na(sT_)
+            sBox := box.new(sL_, sT_, xR, sB_, border_color = color.new(color.red, 30), border_width = 1, bgcolor = color.new(color.red, 82), text = sTx, text_size = size.tiny, text_color = color.new(color.red, 10), text_halign = text.align_right, text_valign = text.align_top)
+
+// one-line summary: the compact table and the alert both use it
+summary = syminfo.ticker + " " + secTF + " | P " + f_ab(pT) + " S " + f_ab(dT) + " " + status + " | " + lvlTxt + " | RR long " + f_x(rrLong, "#.##") + " short " + f_x(rrShort, "#.##") + " | vol " + f_x(dVol, "#.#") + "% | " + (noVolume ? "no vol" : "mark " + markTxt) + " | " + backdrop + " " + str.tostring(onCount) + "/3 | Dow " + dowVerdict
+
+// ---------------------------------------------------------------- volume footprint
+// A simple footprint over the last N chart bars: each bar's volume is spread evenly across the
+// price rows its range covers, and split into buying and selling by where it closed in its range
+// (close at the high = all buying, at the low = all selling). Teal = buying, red = selling.
+// Rows are smoothed over 3 rows; the table's POC row says whether the close sits in a high-volume
+// node (row >= hvnX x average: price accepted) or a low-volume node (<= lvnX: thin, fast).
+// On forex and CFDs this is tick volume (activity, not size), so read it with lower confidence.
+var box[] fpDraw = array.new<box>()
+var line fpPoc = na
+var label fpLbl = na
+var float fpPocVal = na
+var string fpWhere = ""
+
+if barstate.islast
+    while array.size(fpDraw) > 0
+        box.delete(array.pop(fpDraw))
+    line.delete(fpPoc)
+    label.delete(fpLbl)
+    fpPocVal := na
+    fpWhere := ""
+    if showFP and not noVolume
+        int n = math.min(fpLook, bar_index + 1)
+        float hi = high
+        float lo = low
+        for i = 0 to n - 1
+            hi := math.max(hi, high[i])
+            lo := math.min(lo, low[i])
+        float step = (hi - lo) / fpBins
+        if step > 0
+            buyV = array.new_float(fpBins, 0.0)
+            sellV = array.new_float(fpBins, 0.0)
+            for i = 0 to n - 1
+                float h = high[i]
+                float l = low[i]
+                float v = nz(volume[i])
+                float rg = h - l
+                float bf = rg > 0 ? (close[i] - l) / rg : 0.5
+                int b0 = math.max(0, math.min(fpBins - 1, math.floor((l - lo) / step)))
+                int b1 = math.max(0, math.min(fpBins - 1, math.floor((h - lo) / step)))
+                for b = b0 to b1
+                    float share = 1.0 / (b1 - b0 + 1)
+                    if rg > 0
+                        share := math.max(0.0, math.min(h, lo + (b + 1) * step) - math.max(l, lo + b * step)) / rg
+                    array.set(buyV, b, array.get(buyV, b) + v * share * bf)
+                    array.set(sellV, b, array.get(sellV, b) + v * share * (1 - bf))
+            tot = array.new_float(fpBins, 0.0)
+            for b = 0 to fpBins - 1
+                array.set(tot, b, array.get(buyV, b) + array.get(sellV, b))
+            float mx = array.max(tot)
+            if mx > 0
+                int pocB = array.indexof(tot, mx)
+                float avgRow = array.avg(tot)
+                int x0 = last_bar_index + fpOff
+                int xL = last_bar_index - n + 1
+                // rows smoothed over 3 rows: used for the zones and for where the close sits
+                sm = array.new_float(fpBins, 0.0)
+                for b = 0 to fpBins - 1
+                    float s = array.get(tot, b)
+                    int k = 1
+                    if b > 0
+                        s += array.get(tot, b - 1)
+                        k += 1
+                    if b < fpBins - 1
+                        s += array.get(tot, b + 1)
+                        k += 1
+                    array.set(sm, b, s / k)
+                // histogram: teal = buying, red = selling, width scaled to the busiest row
+                for b = 0 to fpBins - 1
+                    float bot = lo + b * step
+                    float top = bot + step
+                    int wB = math.round(array.get(buyV, b) / mx * fpWidth)
+                    int wT = math.round(array.get(tot, b) / mx * fpWidth)
+                    if wB > 0
+                        array.push(fpDraw, box.new(x0, top, x0 + wB, bot, border_width = 0, bgcolor = color.new(color.teal, 40)))
+                    if wT > wB
+                        array.push(fpDraw, box.new(x0 + wB, top, x0 + wT, bot, border_width = 0, bgcolor = color.new(color.red, 50)))
+                float pocP = lo + (pocB + 0.5) * step
+                fpPocVal := pocP
+                int bc = math.max(0, math.min(fpBins - 1, math.floor((close - lo) / step)))
+                float sc = array.get(sm, bc)
+                string node = sc >= hvnX * avgRow ? "in an HVN (accepted)" : sc <= lvnX * avgRow ? "in an LVN (thin, fast)" : "between nodes"
+                float dP = atr14 > 0 ? (close - pocP) / atr14 : na
+                fpWhere := f_num(pocP) + "  ·  price " + (na(dP) ? "" : str.tostring(math.abs(dP), "0.0") + " ATR " + (dP >= 0 ? "above" : "below") + "  ·  ") + node
+                fpPoc := line.new(xL, pocP, x0 + fpWidth, pocP, color = color.yellow, width = 1, style = line.style_dashed)
+                fpLbl := label.new(x0, hi, "Footprint · " + str.tostring(n) + " bars · POC " + f_num(pocP) + (tickVol ? " · tick volume" : ""), style = label.style_label_lower_left, color = color.new(color.black, 100), textcolor = color.gray, size = size.small)
+
+// ---------------------------------------------------------------- table
+posMap = tablePos == "Top right" ? position.top_right : tablePos == "Bottom right" ? position.bottom_right : tablePos == "Top left" ? position.top_left : position.bottom_left
+// table palette: background, alternate row, stage-header row, border, label text, and the
+// semantic colours (good / bad / caution / muted / POC / plain) tuned for contrast on each background
+isLight = tableTheme == "Light"
+isDark  = tableTheme == "Dark"
+cBg   = isLight ? color.new(#F7F9FC, 0) : isDark ? color.new(#131722, 5) : color.new(#2A3142, 5)
+cAlt  = isLight ? color.new(#EAEFF6, 0) : isDark ? color.new(#1C2230, 5) : color.new(#333B4F, 5)
+cHead = isLight ? color.new(#D6DEEA, 0) : isDark ? color.new(#262C3A, 0) : color.new(#1E2433, 0)
+cLine = isLight ? color.new(#B8C2D2, 0) : isDark ? color.new(#363C4A, 0) : color.new(#4A5470, 0)
+cKey  = isLight ? #2E3440 : #C9D1E0
+cHeadTx = isLight ? #4A5568 : #8FA3C7
+cGood = isLight ? #0B7A3B : #4ADE80
+cBad  = isLight ? #C62828 : #FF7B7B
+cWarn = isLight ? #B45309 : #FBBF24
+cMute = isLight ? #6B7280 : #9AA3B5
+cPoc  = isLight ? #8A6D00 : #FDE047
+cTxt  = isLight ? #1E222D : #F1F4F9
+tSize = tableText == "Normal" ? size.normal : size.small
+
+// map the script's plain colours onto the theme palette
+f_map(color c) =>
+    c == color.green ? cGood : c == color.red ? cBad : c == color.orange ? cWarn : c == color.gray ? cMute : c == color.yellow ? cPoc : cTxt
+
+var table tb = tableMode == "Off" ? na : table.new(posMap, 2, 16, bgcolor = cBg, frame_color = cLine, frame_width = 1, border_width = 1, border_color = cLine)
+
+f_row(table t, int r, string k, string v, color c) =>
+    color bg = r % 2 == 0 ? cBg : cAlt
+    table.cell(t, 0, r, k, text_color = cKey, text_size = tSize, text_halign = text.align_left, bgcolor = bg)
+    table.cell(t, 1, r, v, text_color = f_map(c), text_size = tSize, text_halign = text.align_left, bgcolor = bg)
+
+// stage header: one merged row in muted text
+f_head(table t, int r, string k, bool doMerge) =>
+    table.cell(t, 0, r, k, text_color = cHeadTx, text_size = size.tiny, text_halign = text.align_left, bgcolor = cHead)
+    table.cell(t, 1, r, "", text_size = size.tiny, bgcolor = cHead)
+    if doMerge
+        table.merge_cells(t, 0, r, 1, r)
+
+varip bool tbMerged = false
+if barstate.islast and tableMode != "Off"
+    if tableMode == "Compact"
+        table.cell(tb, 0, 0, summary, text_color = f_map(statusCol), text_size = tSize, text_halign = text.align_left, bgcolor = cBg)
+    else
+        // the system's flow: 1 Dow (trend) -> 2 Wyckoff (where volume sits) -> 3 Buffett (risk first)
+        int r = 0
+        f_row(tb, r, "Status", status, statusCol)
+        r += 1
+        f_head(tb, r, "1  DOW · TREND", not tbMerged)
+        r += 1
+        f_row(tb, r, "Primary (" + priTF + ")", shortHistory and na(pT) ? "N/A: insufficient history" : f_txt(pT) + (primApprox ? " (approx, 2-bar swings)" : ""), f_col(pT))
+        r += 1
+        f_row(tb, r, "Secondary (" + secTF + ")", f_txt(dT), f_col(dT))
+        r += 1
+        f_row(tb, r, "Dow (DIA vs IYT)", dowVerdict, dowCol)
+        r += 1
+        f_head(tb, r, "2  WYCKOFF · POC", not tbMerged)
+        r += 1
+        f_row(tb, r, "Last Wyckoff mark", markTxt, noVolume ? color.gray : color.white)
+        r += 1
+        f_row(tb, r, "POC (footprint)", noVolume ? "n/a (no volume)" : not showFP ? "footprint off" : na(fpPocVal) ? "—" : fpWhere, noVolume or na(fpPocVal) ? color.gray : color.yellow)
+        r += 1
+        f_head(tb, r, "3  BUFFETT · RISK MANAGEMENT", not tbMerged)
+        r += 1
+        f_row(tb, r, "Backdrop", backTxt, backCol)
+        r += 1
+        f_row(tb, r, supBroken or resBroken ? "Levels" : "Support / resistance", lvlTxt, lvlCol)
+        r += 1
+        f_row(tb, r, "R:R long", rrLongTxt, f_rrCol(rrLong))
+        r += 1
+        f_row(tb, r, "R:R short", rrShortTxt, f_rrCol(rrShort))
+        tbMerged := true
+
+// ---------------------------------------------------------------- arrow key
+legMap = legendPos == "Bottom left" ? position.bottom_left : legendPos == "Bottom right" ? position.bottom_right : legendPos == "Top left" ? position.top_left : position.top_right
+var table lg = showLegend ? table.new(legMap, 2, 9, bgcolor = cBg, frame_color = cLine, frame_width = 1, border_width = 0) : na
+f_key(table t, int r, string sym, color c, string txt) =>
+    table.cell(t, 0, r, sym, text_color = c, text_size = size.small, bgcolor = cBg)
+    table.cell(t, 1, r, txt, text_color = cKey, text_size = size.tiny, text_halign = text.align_left, bgcolor = cBg)
+varip bool lgMerged = false
+if barstate.islast and showLegend
+    f_key(lg, 0, "▼ ▲", colUpSw, "higher high / higher low")
+    f_key(lg, 1, "▼ ▲", colDnSw, "lower high / lower low")
+    f_key(lg, 2, "⬇", colSupply, "supply bar")
+    f_key(lg, 3, "⬆", colDemand, "demand bar")
+    f_key(lg, 4, "SC", colSC, "selling climax")
+    f_key(lg, 5, "BC", colBC, "buying climax")
+    f_key(lg, 6, "SP", colSP, "spring")
+    f_key(lg, 7, "UT", colUT, "upthrust")
+    if noVolume
+        table.cell(lg, 0, 8, "", text_size = size.tiny, bgcolor = cBg)
+        table.cell(lg, 1, 8, "No volume here: Wyckoff marks off", text_color = cMute, text_size = size.tiny, text_halign = text.align_left, bgcolor = cBg)
+        if not lgMerged
+            table.merge_cells(lg, 0, 8, 1, 8)
+            lgMerged := true
+
+// ---------------------------------------------------------------- alerts
+// fixed conditions (pick one in the alert dialog)
+alertcondition(supBroken and not supBroken[1], "Support broken", "UAP: {{ticker}} closed below support")
+alertcondition(resBroken and not resBroken[1], "Breakout", "UAP: {{ticker}} closed above resistance")
+alertcondition(status != status[1], "Status changed", "UAP: {{ticker}} status changed")
+alertcondition(dT != dT[1], "Secondary trend changed", "UAP: {{ticker}} secondary trend changed")
+alertcondition(mSC or mBC, "Climax (SC/BC)", "UAP: {{ticker}} climax bar")
+alertcondition(mSP or mUT, "Spring / upthrust", "UAP: {{ticker}} spring or upthrust")
+alertcondition(dowVerdict != dowVerdict[1], "Dow verdict changed", "UAP: Dow verdict changed")
+
+// one dynamic alert ("Any alert() function call"): lists what changed, then the summary line
+if barstate.isconfirmed
+    string ev = ""
+    ev += supBroken and not supBroken[1] ? "support broken; " : ""
+    ev += resBroken and not resBroken[1] ? "breakout; " : ""
+    ev += status != status[1] ? "status " + status + "; " : ""
+    ev += mSC or mBC ? "climax; " : ""
+    ev += mSP or mUT ? (mSP ? "spring; " : "upthrust; ") : ""
+    ev += dowVerdict != dowVerdict[1] ? "Dow " + dowVerdict + "; " : ""
+    if ev != ""
+        alert("UAP " + ev + summary, alert.freq_once_per_bar_close)
