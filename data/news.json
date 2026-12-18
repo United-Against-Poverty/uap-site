@@ -1,56 +1,56 @@
 [
- {
-  "when": "2026-12-18 09:44 SAST",
-  "source": "Dow Jones Newswires via TradingView",
-  "headline": "Asian stocks give back gains after Micron's guidance disappoints",
-  "moves": "Micron about -7% in Asian hours (as reported). NQH2027 27,455.5, -0.77% since the close, against YMH2027 -0.17% and ESH2027 -0.44%: the fade is concentrated in tech, so NAS100 carries most of the risk at the open."
- },
- {
-  "when": "2026-12-18 09:43 SAST",
-  "source": "Dow Jones Newswires via TradingView",
-  "headline": "Bitcoin slips back under 45,000 as Nasdaq futures fall",
-  "moves": "BTCUSD 44,792.82 now, +0.05% against the Yahoo close 44,772.54 after a reported high above 46,000: it gave back the rally day's intraday gains in step with NQ futures."
- },
- {
-  "when": "2026-12-18 09:23 SAST",
-  "source": "Dow Jones Newswires via TradingView",
-  "headline": "Dollar's strong run pauses as risk appetite improves",
-  "moves": "DXY 106.037 now, -0.01% since the 106.05 close, after a reported 21-month high of 106.650 on Wednesday; AUDUSD +0.33% and EURUSD -0.09% (as reported TradingView, 10:15 SAST): the pause shows up mostly in the Australian dollar."
- },
- {
-  "when": "2026-12-18 09:03 SAST",
-  "source": "Reuters via TradingView",
-  "headline": "Rand under pressure as oil climbs and year-end trading thins",
-  "moves": "USDZAR 17.7264 now, above resistance 17.7197 (provisional); +0.39% as reported (TradingView, 10:15 SAST). Rand specs are crowded long (CFTC 90% of range), which adds to the downside risk for the rand."
- },
- {
-  "when": "2026-12-18 08:41 SAST",
-  "source": "Reuters via TradingView",
-  "headline": "Gold heads for a second weekly loss as Fed-hike expectations firm",
-  "moves": "XAUUSD 3,673.49 now, -1.08% against Twelve Data's 3,713.48 close; -0.61% as reported (TradingView, 10:15 SAST) on its 17:00 New York basis. GOLDG2027 -1.3% since its close. A likely cause: a Fed official's hike comments and about 85% January-hike odds (as reported)."
- },
- {
-  "when": "2026-12-18 06:51 SAST",
-  "source": "Stocktwits via TradingView",
-  "headline": "Nike slips after hours on another quarterly sales decline",
-  "moves": "NKE closed 34.01 (+1.25%) before the report; about -1% overnight (as reported). Revenue fell 11% (as reported, TradingView key facts). Support 32.89 is 3.3% below the close."
- },
- {
-  "when": "2026-12-18 06:42 SAST",
-  "source": "Mace News via TradingView",
-  "headline": "BOJ lifts its policy rate to 1.50% from 1.25% on a 7-2 vote",
-  "moves": "GBPJPY 206.215 now, -0.33% since the Yahoo close; -0.16% as reported (TradingView, 10:15 SAST) while GBPUSD was only -0.05%, so about two-thirds of the GBPJPY fall is yen strength. It stays under broken support 207.081."
- },
- {
-  "when": "2026-12-17 23:00 SAST",
-  "source": "The Motley Fool; Yahoo Finance (AP)",
-  "headline": "Chip stocks lead a broad rally; Nvidia jumps on reported Anthropic chip financing",
-  "moves": "NVDA +11.75% to 137.77, NAS100 +4.39%, SPX500 +3.19%, US30 +2.21% (engine closes; US30 and SPX500 match the Fool's rounded closes). ANT +4.64% and META +3.82% rode the same AI trade; GOOGL +5.23% also had its own FTC settlement news (TradingView key facts)."
- },
- {
-  "when": "\u2014",
-  "source": "\u2014",
-  "headline": "No specific headline found",
-  "moves": "GS +2.72%, UNP +1.10% and XOM +2.20% look like broad-rally and oil moves rather than company news; EURUSD's weakness despite the ECB hike is left unexplained."
- }
+{
+"when": "2026-12-18 16:32 SAST",
+"source": "Reuters via TradingView",
+"headline": "S&P 500 and Nasdaq open subdued as Micron's results halt the AI rally",
+"moves": "US30 opened 49,158.93 (engine open matches) and trades 49,100.86, +0.26%, while NAS100 is -0.36% and NVDA -1.10%: the selling is in chips. Provisional until the close."
+},
+{
+"when": "2026-12-18 16:26 SAST",
+"source": "Reuters via TradingView",
+"headline": "Gold heads for a second weekly fall as a hawkish Fed keeps buyers wary",
+"moves": "XAUUSD 3,637.75, -2.04% against Twelve Data's 3,713.48 close (-1.51% as reported, TradingView 16:45 SAST); GOLDG2027 -2.01%. DXY +0.23% explains only a small part; Reuters cites about 85% odds of a January hike (as reported)."
+},
+{
+"when": "2026-12-18 16:06 SAST",
+"source": "Stocktwits via TradingView",
+"headline": "Hassett says the Fed may be overplaying its hand on rates",
+"moves": "No visible effect: US10Y 4.983% (-0.14%) and DXY +0.23% since the close. Dovish words did not change the pricing of the policy path."
+},
+{
+"when": "2026-12-18 15:52 SAST",
+"source": "Reuters via TradingView",
+"headline": "Wall Street set for a lower open as Micron stalls the chip rally; Nike slides",
+"moves": "NQH2027 -0.25% and ESH2027 +0.02% live against YMH2027 +0.21%: the futures had the same tech-led split before the bell."
+},
+{
+"when": "2026-12-18 15:46 SAST",
+"source": "Mace News via TradingView",
+"headline": "NY Fed's Williams: falling energy prices and less tariff pressure will help cool inflation",
+"moves": "Headline only. EURUSD -0.35% and DXY +0.26% (as reported, TradingView 16:45 SAST): the dollar firmed anyway."
+},
+{
+"when": "2026-12-18 15:45 SAST",
+"source": "Crypto Briefing via TradingView",
+"headline": "Bitcoin dips under 44,000, forcing out about $215M of leveraged longs",
+"moves": "BTCUSD 44,317, -1.02% since the close; reported intraday lows near 43,600 to 43,700. Forced selling of leveraged longs is the likely cause of the dip, in step with the Nasdaq fade."
+},
+{
+"when": "2026-12-18 15:33 SAST",
+"source": "BayStreet via TradingView",
+"headline": "Nike's results miss estimates as sales fall in every major market",
+"moves": "NKE 32.57, -4.23%, under support 32.89 (provisional). Revenue $11.02B against $11.10B expected, down 11%; Greater China -29% (as reported). RBC kept Sector Perform with a $40 target (TradingView)."
+},
+{
+"when": "2026-12-18 15:30 SAST",
+"source": "Mace News via TradingView",
+"headline": "US Q3 current-account deficit $361.4B against $300.0B expected",
+"moves": "As reported, not checked against BEA. DXY rose anyway (+0.23% since the close): a wider deficit did not weigh on the dollar today."
+},
+{
+"when": "—",
+"source": "—",
+"headline": "No specific headline found",
+"moves": "XOM +1.27%, TSLA +0.84%, META +0.81% and GOOGL -1.21% have no specific headline; USDZAR +0.58% (as reported, TradingView 16:45 SAST) and AUDUSD +0.26% against a firmer dollar are left unexplained."
+}
 ]

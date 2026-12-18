@@ -1,26 +1,32 @@
 [
 {
+"symbol": "US30",
+"level": "48,993.88",
+"meaning": "Invalid level of the open short test; trading above now, a close above stops it",
+"step": "Dow"
+},
+{
 "symbol": "IYT",
 "level": "78.52",
 "meaning": "30 Sep closing low; a close above is the first crack in the confirmed downtrend",
 "step": "Dow"
 },
 {
-"symbol": "US30",
-"level": "48,993.88",
-"meaning": "Invalid level of the open short test; a close above stops it",
-"step": "Dow"
-},
-{
 "symbol": "NAS100",
 "level": "27,747.08",
-"meaning": "Resistance, top of the automatic rally; a close above triggers the new logged test",
+"meaning": "Resistance at the AR high; a close above triggers the logged test",
 "step": "Wyckoff"
 },
 {
 "symbol": "NAS100",
 "level": "26,252.68",
-"meaning": "16 Dec close; a close below fails the rally and invalidates the test",
+"meaning": "16 Dec close; a heavy close below fails the AR and the test",
+"step": "Wyckoff"
+},
+{
+"symbol": "NKE",
+"level": "32.89",
+"meaning": "Support, under it now after results; needs a close to count",
 "step": "Wyckoff"
 },
 {
@@ -30,16 +36,10 @@
 "step": "Macro"
 },
 {
-"symbol": "USDZAR",
-"level": "17.7197",
-"meaning": "Resistance; above now, needs a close to count",
+"symbol": "XAUUSD",
+"level": "3,426.73",
+"meaning": "Support far below; gold is in markdown with no floor nearby",
 "step": "Wyckoff"
-},
-{
-"symbol": "GBPJPY",
-"level": "207.081",
-"meaning": "Broken support; the BOJ hike keeps it below",
-"step": "Macro"
 },
 {
 "symbol": "USD",

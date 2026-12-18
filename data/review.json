@@ -1,26 +1,22 @@
 [
 {
 "kind": "Ask yourself",
-"text": "NVDA rose 11.75% on financing news about one buyer (Anthropic's reported $17B chip plan), and Micron's guidance cooled the chip trade within hours. Is Thursday a change in demand or a reaction to one headline? What would a secondary test have to look like to convince you?"
+"text": "US30 is above the 48,993.88 invalid level of your short test while NAS100 is down. If the Dow closes up and the Nasdaq down, which index tells you more about the confirmed Dow downtrend, and why?"
 },
 {
 "kind": "Ask yourself",
-"text": "GBPJPY is 206.215 now, -0.16% on TradingView while GBPUSD is only -0.05% (as reported TradingView, 10:15 SAST): roughly two-thirds of the fall is yen strength after the BOJ hike. If the yen keeps firming, which watchlist pairs carry that risk?"
+"text": "Micron's warning cut NVDA 1.10% and NAS100 0.36% while TradingView shows US30 +0.19%: the selling is in chips, not the whole market. Is a sector-only pullback after an AR a failed rally or a normal secondary test?"
 },
 {
 "kind": "Review",
-"text": "US30 short test (logged 14 Dec, triggered 15 Dec at 47,713.51) is still open at -0.98R: the 17 Dec close 48,973.79 is 20 points under its 48,993.88 invalid level. The USDZAR pullback long (needs a close below 16.98) has not triggered. New: NAS100 breakout test, trigger 27,747.08, invalid 26,252.68."
+"text": "Open tests: the US30 short (triggered 15 Dec at 47,713, -0.98R at Thursday's close) is threatened live, as US30 trades 49,100.86 above its 48,993.88 invalid level; only today's close decides. The NAS100 breakout long has not triggered (27,308.98 against 27,747.08). The USDZAR pullback still waits for a close below 16.98 with price at 17.7575."
 },
 {
 "kind": "Review",
-"text": "UAP Flex (close of 17 Dec): no change applied. Currency sleeve holds AUDUSD short, NZDCAD short and ZARJPY short; today's pick would swap ZARJPY for EURJPY short, but rotation waits for the month end (31 Dec). Strongest currencies USD, CAD, JPY; weakest EUR, NZD, AUD. No stock is severely drained and no stock change is possible before 31 Mar 2027. Flex 103.75 against UAP10 104.84 since 15 Dec: the stock rally beat the currency sleeve (100.50)."
+"text": "UAP Flex (scan of the 17 Dec close, no changes on this run): currency sleeve short AUDUSD (+0.95%), short NZDCAD (+0.26%) and short ZARJPY (+0.28%), no rotation until the month end; the scan now ranks EURJPY short above ZARJPY. Strongest currencies USD, CAD, JPY; weakest EUR, NZD, AUD. No UAP10 stock is drained and no swap is due before the 31 Mar 2027 quarter end. Flex index 103.75 against UAP10 104.84."
 },
 {
 "kind": "Data note",
-"text": "US30 and SPX500 match the Motley Fool's rounded 17 Dec closes (about 48,974 and 7,197); NAS100 and DXY closes are not web-cited. Yahoo's daily FX bars close almost at their open (EURUSD 17 Dec open 1.067213, close 1.067168), so engine FX closes and 'since close' moves differ from TradingView (AUDUSD engine +1.25% vs TradingView +0.33%); FX levels carry that caveat. XAUUSD uses Twelve Data's UTC day (close 3,713.48), so it differs from TradingView's 17:00 New York close by about 18 dollars; gold-import not needed (Twelve Data key)."
-},
-{
-"kind": "Data note",
-"text": "TradingView now lists Cryptocurrency (BTCUSD) before US indices; the desk's engine order puts US indices first. Same 23 symbols. The TradingView session showed 'Session disconnected' (account in use on another device); the news list and free previews still loaded and the desk did not reconnect. WTOP, Seattle Times, Chron and StockMarketWatch refused automated reading. Next week's Forex Factory calendar is not published yet."
+"text": "Live prices are provisional until the 16:00 New York close. Treasury yields for 18 Dec are filled from Cboe (Treasury not yet published). Yahoo's FX daily bars start the day earlier than the New York close, so the engine's FX changes differ from TradingView's (AUDUSD +1.15% against +0.26%, GBPAUD -0.96% against -0.32%); FX attributions use TradingView's figures, as reported 16:45 SAST. Twelve Data's gold close 3,713.48 differs from TradingView's implied 17:00 New York close by about 18. FRED VIX runs to 16 Dec, the broad dollar to 11 Dec. TradingView lists Cryptocurrency before US indices (same 23 symbols); the desk keeps the engine's order. Web search returned only stale pages, so news comes from TradingView previews; no new web-cited 17 Dec closes this run (the London-open read cited US30 and SPX500 matches)."
 }
 ]
