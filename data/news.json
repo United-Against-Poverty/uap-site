@@ -1,56 +1,11 @@
 [
-{
-"when": "2026-12-18 16:32 SAST",
-"source": "Reuters via TradingView",
-"headline": "S&P 500 and Nasdaq open subdued as Micron's results halt the AI rally",
-"moves": "US30 opened 49,158.93 (engine open matches) and trades 49,100.86, +0.26%, while NAS100 is -0.36% and NVDA -1.10%: the selling is in chips. Provisional until the close."
-},
-{
-"when": "2026-12-18 16:26 SAST",
-"source": "Reuters via TradingView",
-"headline": "Gold heads for a second weekly fall as a hawkish Fed keeps buyers wary",
-"moves": "XAUUSD 3,637.75, -2.04% against Twelve Data's 3,713.48 close (-1.51% as reported, TradingView 16:45 SAST); GOLDG2027 -2.01%. DXY +0.23% explains only a small part; Reuters cites about 85% odds of a January hike (as reported)."
-},
-{
-"when": "2026-12-18 16:06 SAST",
-"source": "Stocktwits via TradingView",
-"headline": "Hassett says the Fed may be overplaying its hand on rates",
-"moves": "No visible effect: US10Y 4.983% (-0.14%) and DXY +0.23% since the close. Dovish words did not change the pricing of the policy path."
-},
-{
-"when": "2026-12-18 15:52 SAST",
-"source": "Reuters via TradingView",
-"headline": "Wall Street set for a lower open as Micron stalls the chip rally; Nike slides",
-"moves": "NQH2027 -0.25% and ESH2027 +0.02% live against YMH2027 +0.21%: the futures had the same tech-led split before the bell."
-},
-{
-"when": "2026-12-18 15:46 SAST",
-"source": "Mace News via TradingView",
-"headline": "NY Fed's Williams: falling energy prices and less tariff pressure will help cool inflation",
-"moves": "Headline only. EURUSD -0.35% and DXY +0.26% (as reported, TradingView 16:45 SAST): the dollar firmed anyway."
-},
-{
-"when": "2026-12-18 15:45 SAST",
-"source": "Crypto Briefing via TradingView",
-"headline": "Bitcoin dips under 44,000, forcing out about $215M of leveraged longs",
-"moves": "BTCUSD 44,317, -1.02% since the close; reported intraday lows near 43,600 to 43,700. Forced selling of leveraged longs is the likely cause of the dip, in step with the Nasdaq fade."
-},
-{
-"when": "2026-12-18 15:33 SAST",
-"source": "BayStreet via TradingView",
-"headline": "Nike's results miss estimates as sales fall in every major market",
-"moves": "NKE 32.57, -4.23%, under support 32.89 (provisional). Revenue $11.02B against $11.10B expected, down 11%; Greater China -29% (as reported). RBC kept Sector Perform with a $40 target (TradingView)."
-},
-{
-"when": "2026-12-18 15:30 SAST",
-"source": "Mace News via TradingView",
-"headline": "US Q3 current-account deficit $361.4B against $300.0B expected",
-"moves": "As reported, not checked against BEA. DXY rose anyway (+0.23% since the close): a wider deficit did not weigh on the dollar today."
-},
-{
-"when": "—",
-"source": "—",
-"headline": "No specific headline found",
-"moves": "XOM +1.27%, TSLA +0.84%, META +0.81% and GOOGL -1.21% have no specific headline; USDZAR +0.58% (as reported, TradingView 16:45 SAST) and AUDUSD +0.26% against a firmer dollar are left unexplained."
-}
+ {"when": "Mon 21 Dec 10:00 SAST", "source": "Reuters, Stocktwits via TradingView key facts", "headline": "Nike's Greater China revenue fell 32%; Truist cuts target to 24", "moves": "Follows Nike's quarterly report: NKE fell 6.65% on Friday to 31.75 on twice-normal volume, below support 32.89, while the S&P 500 rose 1.46%. The whole move is stock-specific."},
+ {"when": "Mon 21 Dec 09:47 SAST", "source": "Reuters via TradingView", "headline": "US Senate passes AI chip export-control bill amid Nvidia smuggling concerns", "moves": "No cash session since: NVDA last closed 141.22 (+2.50%). NQH2027 is +0.58% since the close, so futures are not pricing it as a threat yet."},
+ {"when": "Mon 21 Dec 09:41 SAST", "source": "Dow Jones Newswires via TradingView", "headline": "Dollar firm as markets price about an 82% chance of a January Fed hike (LSEG, as reported)", "moves": "DXY 106.389 now, +0.09% on the 106.29 close, near the 106.650 21-month high (as reported). GBPUSD -0.09% and EURUSD +0.06% on TradingView: the dollar is holding, not running."},
+ {"when": "Mon 21 Dec 09:11 SAST", "source": "TradingView News", "headline": "Anthropic enters the Nasdaq 100 before Monday's open; index funds need about $12.7bn of shares (JPMorgan, as reported)", "moves": "ANT +12.78% on Friday to 155.07 on 564m shares against a 168m 10-day average (TradingView). It added to NAS100's +1.53% close above 27,747.08."},
+ {"when": "Mon 21 Dec 09:07 SAST", "source": "Dow Jones Newswires via TradingView", "headline": "Bitcoin slips back below $46,000 as the weekend bounce fades", "moves": "BTCUSD 45,862.26 now on Yahoo (+0.35% on the 18 Dec close of 45,702.83), -1.23% on TradingView's day: the weekend gain above 47,000 (as reported) is gone."},
+ {"when": "Mon 21 Dec 08:46 SAST", "source": "TradingView News", "headline": "S&P 500 futures steady after a 5.9% three-day surge", "moves": "ESH2027 7,394 (+0.30%) and NQH2027 28,282 (+0.58%) since the close; YMH2027 flat (+0.02%). Tech still leads the Dow."},
+ {"when": "Mon 21 Dec 08:16 SAST", "source": "Reuters via TradingView", "headline": "Gold holds steady as markets await US PCE inflation data", "moves": "XAUUSD 3,645.94 now (-0.25%) after Friday's -1.57% to 3,655.01; GOLDG2027 -0.31%. Hike pricing (83%, as reported) keeps gold on the back foot."},
+ {"when": "Fri 18 Dec 23:27 SAST", "source": "Schaeffer's via Finviz", "headline": "Dow adds about 600 points as consumer sentiment hits a 10-month high; Fed's Hammack says more hikes may be needed", "moves": "US30 +1.23% to 49,574.63, SPX500 +1.46%, NAS100 +1.53%, VIX 17.39. Hammack's remarks are the likely cause of gold's -1.57%; Micron fell 6.22% (as reported) without stopping the chip names (NVDA +2.50%)."},
+ {"when": "—", "source": "—", "headline": "No specific headline found", "moves": "GBPAUD 1.9708 now (-0.69% on Yahoo, -0.28% on TradingView); TSLA +4.60% and XOM +2.78% on Friday beyond broker notes; UNP +1.13% while still under broken support."}
 ]

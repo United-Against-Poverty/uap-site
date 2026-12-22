@@ -61,7 +61,7 @@
 "stop": "16.7361",
 "status": "open",
 "since": "2026-11-18",
-"last": "17.7055",
+"last": "17.6622",
 "r": ""
 },
 {
@@ -124,10 +124,10 @@
 "label": "Dow breakdown test: cash close below support 47,998.86; invalid on a close above the 11 Dec close 48,993.88 (backdrop RISK-OFF, Dow not confirmed)",
 "trigger": "close below 47998.86",
 "stop": "48993.88",
-"status": "triggered",
-"since": "2026-12-15",
-"last": "48973.79",
-"r": "-0.98"
+"status": "stopped",
+"since": "2026-12-18",
+"last": "49574.63",
+"r": "-1.45"
 },
 {
 "id": "2026-12-17-NAS100-L",
@@ -137,9 +137,9 @@
 "label": "AR breakout test: cash close above resistance 27,747.08; invalid on a close below the 16 Dec close 26,252.68 (backdrop RISK-OFF, Dow down confirmed)",
 "trigger": "close above 27747.08",
 "stop": "26252.68",
-"status": "open",
-"since": "2026-12-17",
-"last": "",
-"r": ""
+"status": "triggered",
+"since": "2026-12-18",
+"last": "27826.76",
+"r": "0.00"
 }
 ]

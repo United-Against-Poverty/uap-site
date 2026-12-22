@@ -1,22 +1,26 @@
 [
 {
-"kind": "Ask yourself",
-"text": "US30 is above the 48,993.88 invalid level of your short test while NAS100 is down. If the Dow closes up and the Nasdaq down, which index tells you more about the confirmed Dow downtrend, and why?"
-},
-{
-"kind": "Ask yourself",
-"text": "Micron's warning cut NVDA 1.10% and NAS100 0.36% while TradingView shows US30 +0.19%: the selling is in chips, not the whole market. Is a sector-only pullback after an AR a failed rally or a normal secondary test?"
+"kind": "Review",
+"text": "US30 short (logged 14 Dec, triggered 15 Dec at 47,713.51) was stopped on Friday's 49,574.63 close for -1.45R. The NAS100 AR breakout test (logged 17 Dec) triggered at 27,826.76. USDZAR pullback test (19 Nov) is still open: price never came back to 16.98."
 },
 {
 "kind": "Review",
-"text": "Open tests: the US30 short (triggered 15 Dec at 47,713, -0.98R at Thursday's close) is threatened live, as US30 trades 49,100.86 above its 48,993.88 invalid level; only today's close decides. The NAS100 breakout long has not triggered (27,308.98 against 27,747.08). The USDZAR pullback still waits for a close below 16.98 with price at 17.7575."
+"text": "UAP Flex (asof Fri 18 Dec): currency sleeve held AUDUSD short, NZDCAD short and ZARJPY short; no rotation (month end is 31 Dec; no early exit met). Strongest currencies USD, CAD, JPY; weakest NZD, ZAR, AUD. No severely drained stock; no swap before 31 Mar 2027. Flex 105.39 against UAP10 107.13 since 15 Dec: stocks 107.13, currencies 100.17, so the currency sleeve is lagging so far."
 },
 {
-"kind": "Review",
-"text": "UAP Flex (scan of the 17 Dec close, no changes on this run): currency sleeve short AUDUSD (+0.95%), short NZDCAD (+0.26%) and short ZARJPY (+0.28%), no rotation until the month end; the scan now ranks EURJPY short above ZARJPY. Strongest currencies USD, CAD, JPY; weakest EUR, NZD, AUD. No UAP10 stock is drained and no swap is due before the 31 Mar 2027 quarter end. Flex index 103.75 against UAP10 104.84."
+"kind": "Ask yourself",
+"text": "ANT rose 12.78% on index-inclusion buying estimated at $12.7bn (as reported). How much of Friday's NAS100 breakout was this one-off flow, and how would you tell on the next pullback?"
+},
+{
+"kind": "Ask yourself",
+"text": "NKE fell 6.65% on China sales while the indices rallied. When one name breaks on its own news in a rising market, is that stock-specific supply or an early sign of the rally narrowing?"
+},
+{
+"kind": "Ask yourself",
+"text": "The backdrop went MIXED on a VIX at 17.39 in Christmas week. Would you trust the same reading in the second week of January?"
 },
 {
 "kind": "Data note",
-"text": "Live prices are provisional until the 16:00 New York close. Treasury yields for 18 Dec are filled from Cboe (Treasury not yet published). Yahoo's FX daily bars start the day earlier than the New York close, so the engine's FX changes differ from TradingView's (AUDUSD +1.15% against +0.26%, GBPAUD -0.96% against -0.32%); FX attributions use TradingView's figures, as reported 16:45 SAST. Twelve Data's gold close 3,713.48 differs from TradingView's implied 17:00 New York close by about 18. FRED VIX runs to 16 Dec, the broad dollar to 11 Dec. TradingView lists Cryptocurrency before US indices (same 23 symbols); the desk keeps the engine's order. Web search returned only stale pages, so news comes from TradingView previews; no new web-cited 17 Dec closes this run (the London-open read cited US30 and SPX500 matches)."
+"text": "US30 and SPX500 closes match AP (via La Nacion); NAS100 and DXY closes not web-cited. Spot gold from Twelve Data (3,655.01; TradingView-implied 3,657.90). Yahoo FX daily closes differ from TradingView's basis (EURUSD 1.07307 vs implied 1.06667), so FX 'now' moves use TradingView where they disagree. BLS hit its shared daily limit on the first call; the retry succeeded. FRED graph CSV refused (403), so the Geopolicy flow page has no net-liquidity block today. TradingView lists Cryptocurrency before US indices; same 23 symbols. News previews read in TradingView; Forex Factory news not tried."
 }
 ]

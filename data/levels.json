@@ -1,50 +1,50 @@
 [
 {
-"symbol": "US30",
-"level": "48,993.88",
-"meaning": "Invalid level of the open short test; trading above now, a close above stops it",
+"symbol": "IYT",
+"level": "78.52",
+"meaning": "30 Sep closing low; a close above starts to undo the Dow confirmation",
 "step": "Dow"
 },
 {
-"symbol": "IYT",
-"level": "78.52",
-"meaning": "30 Sep closing low; a close above is the first crack in the confirmed downtrend",
+"symbol": "DIA",
+"level": "508.55",
+"meaning": "30 Sep closing low; still 2.6% away",
 "step": "Dow"
 },
 {
 "symbol": "NAS100",
 "level": "27,747.08",
-"meaning": "Resistance at the AR high; a close above triggers the logged test",
+"meaning": "Broken resistance; holding it confirms the AR breakout",
 "step": "Wyckoff"
 },
 {
 "symbol": "NAS100",
 "level": "26,252.68",
-"meaning": "16 Dec close; a heavy close below fails the AR and the test",
+"meaning": "Invalid level of the live long test",
+"step": "Decision"
+},
+{
+"symbol": "US30",
+"level": "47,998.86",
+"meaning": "Broken support, now below price; a close under it restarts markdown",
 "step": "Wyckoff"
 },
 {
 "symbol": "NKE",
 "level": "32.89",
-"meaning": "Support, under it now after results; needs a close to count",
+"meaning": "Broken support, now resistance",
 "step": "Wyckoff"
+},
+{
+"symbol": "USD Core PCE",
+"level": "Wed 23 Dec 15:30 SAST",
+"meaning": "f 0.2% m/m, p 0.3%; drives the January hike odds",
+"step": "Macro"
 },
 {
 "symbol": "VIX",
 "level": "20",
-"meaning": "A close below turns the backdrop MIXED (1 of 3)",
-"step": "Macro"
-},
-{
-"symbol": "XAUUSD",
-"level": "3,426.73",
-"meaning": "Support far below; gold is in markdown with no floor nearby",
-"step": "Wyckoff"
-},
-{
-"symbol": "USD",
-"level": "17:00 SAST",
-"meaning": "Revised UoM sentiment (f 55.8, p 55.7) and inflation expectations (p 3.5%)",
+"meaning": "A close back above turns the third signal on again",
 "step": "Macro"
 }
 ]

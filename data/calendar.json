@@ -1,202 +1,122 @@
 [
 {
-"time": "2026-12-15 09:00 SAST",
-"utc": "2026-12-15T07:00:00Z",
-"ccy": "GBP",
-"event": "Unemployment Rate",
-"impact": "High",
-"forecast": "4.6%",
-"previous": "4.6%",
-"status": "past"
-},
-{
-"time": "2026-12-15 15:30 SAST",
-"utc": "2026-12-15T13:30:00Z",
+"time": "2026-12-22 17:00 SAST",
+"utc": "2026-12-22T15:00:00Z",
 "ccy": "USD",
-"event": "Core PPI m/m",
-"impact": "High",
-"forecast": "0.2%",
-"previous": "0.3%",
-"status": "past"
-},
-{
-"time": "2026-12-15 15:30 SAST",
-"utc": "2026-12-15T13:30:00Z",
-"ccy": "USD",
-"event": "PPI m/m",
-"impact": "High",
-"forecast": "-0.1%",
-"previous": "0.3%",
-"status": "past"
-},
-{
-"time": "2026-12-16 09:00 SAST",
-"utc": "2026-12-16T07:00:00Z",
-"ccy": "GBP",
-"event": "CPI y/y",
-"impact": "High",
-"forecast": "3.7%",
-"previous": "3.6%",
-"status": "past"
-},
-{
-"time": "2026-12-16 15:30 SAST",
-"utc": "2026-12-16T13:30:00Z",
-"ccy": "USD",
-"event": "Core Retail Sales m/m",
-"impact": "High",
-"forecast": "-0.1%",
-"previous": "0.6%",
-"status": "past"
-},
-{
-"time": "2026-12-16 15:30 SAST",
-"utc": "2026-12-16T13:30:00Z",
-"ccy": "USD",
-"event": "Retail Sales m/m",
-"impact": "High",
-"forecast": "0.0%",
-"previous": "0.2%",
-"status": "past"
-},
-{
-"time": "2026-12-17 02:30 SAST",
-"utc": "2026-12-17T00:30:00Z",
-"ccy": "AUD",
-"event": "Employment Change",
-"impact": "High",
-"forecast": "21.5K",
-"previous": "-43.5K",
-"status": "past"
-},
-{
-"time": "2026-12-17 02:30 SAST",
-"utc": "2026-12-17T00:30:00Z",
-"ccy": "AUD",
-"event": "Unemployment Rate",
-"impact": "High",
-"forecast": "4.9%",
-"previous": "4.9%",
-"status": "past"
-},
-{
-"time": "2026-12-17 14:00 SAST",
-"utc": "2026-12-17T12:00:00Z",
-"ccy": "GBP",
-"event": "Monetary Policy Summary",
-"impact": "High",
-"forecast": "",
-"previous": "",
-"status": "past"
-},
-{
-"time": "2026-12-17 14:00 SAST",
-"utc": "2026-12-17T12:00:00Z",
-"ccy": "GBP",
-"event": "MPC Official Bank Rate Votes",
-"impact": "High",
-"forecast": "5-0-4",
-"previous": "9-0-0",
-"status": "past"
-},
-{
-"time": "2026-12-17 14:00 SAST",
-"utc": "2026-12-17T12:00:00Z",
-"ccy": "GBP",
-"event": "Official Bank Rate",
-"impact": "High",
-"forecast": "4.25%",
-"previous": "4.00%",
-"status": "past"
-},
-{
-"time": "2026-12-17 15:15 SAST",
-"utc": "2026-12-17T13:15:00Z",
-"ccy": "EUR",
-"event": "Main Refinancing Rate",
-"impact": "High",
-"forecast": "2.90%",
-"previous": "2.65%",
-"status": "past"
-},
-{
-"time": "2026-12-17 15:15 SAST",
-"utc": "2026-12-17T13:15:00Z",
-"ccy": "EUR",
-"event": "Monetary Policy Statement",
-"impact": "High",
-"forecast": "",
-"previous": "",
-"status": "past"
-},
-{
-"time": "2026-12-17 15:30 SAST",
-"utc": "2026-12-17T13:30:00Z",
-"ccy": "USD",
-"event": "Philly Fed Manufacturing Index",
+"event": "CB Consumer Confidence",
 "impact": "Medium",
-"forecast": "12.3",
-"previous": "6.3",
-"status": "past"
-},
-{
-"time": "2026-12-17 15:45 SAST",
-"utc": "2026-12-17T13:45:00Z",
-"ccy": "EUR",
-"event": "ECB Press Conference",
-"impact": "High",
-"forecast": "",
-"previous": "",
-"status": "past"
-},
-{
-"time": "2026-12-18 04:53 SAST",
-"utc": "2026-12-18T02:53:00Z",
-"ccy": "JPY",
-"event": "BOJ Policy Rate",
-"impact": "High",
-"forecast": "<1.50%",
-"previous": "<1.25%",
-"status": "past"
-},
-{
-"time": "2026-12-18 04:53 SAST",
-"utc": "2026-12-18T02:53:00Z",
-"ccy": "JPY",
-"event": "Monetary Policy Statement",
-"impact": "High",
-"forecast": "",
-"previous": "",
-"status": "past"
-},
-{
-"time": "2026-12-18 08:30 SAST",
-"utc": "2026-12-18T06:30:00Z",
-"ccy": "JPY",
-"event": "BOJ Press Conference",
-"impact": "High",
-"forecast": "",
-"previous": "",
-"status": "past"
-},
-{
-"time": "2026-12-18 17:00 SAST",
-"utc": "2026-12-18T15:00:00Z",
-"ccy": "USD",
-"event": "Revised UoM Consumer Sentiment",
-"impact": "Medium",
-"forecast": "55.8",
-"previous": "55.7",
+"forecast": "101.6",
+"previous": "103.3",
 "status": "upcoming"
 },
 {
-"time": "2026-12-18 17:00 SAST",
-"utc": "2026-12-18T15:00:00Z",
+"time": "2026-12-23 15:30 SAST",
+"utc": "2026-12-23T13:30:00Z",
 "ccy": "USD",
-"event": "Revised UoM Inflation Expectations",
+"event": "Core PCE Price Index m/m",
+"impact": "High",
+"forecast": "0.2%",
+"previous": "0.3%",
+"status": "upcoming"
+},
+{
+"time": "2026-12-23 15:30 SAST",
+"utc": "2026-12-23T13:30:00Z",
+"ccy": "USD",
+"event": "Final GDP q/q",
+"impact": "High",
+"forecast": "4.3%",
+"previous": "4.3%",
+"status": "upcoming"
+},
+{
+"time": "2026-12-23 15:30 SAST",
+"utc": "2026-12-23T13:30:00Z",
+"ccy": "USD",
+"event": "Final GDP Price Index q/q",
 "impact": "Medium",
+"forecast": "1.9%",
+"previous": "1.9%",
+"status": "upcoming"
+},
+{
+"time": "2026-12-24 03:05 SAST",
+"utc": "2026-12-24T01:05:00Z",
+"ccy": "JPY",
+"event": "BOJ Gov Ueda Speaks",
+"impact": "High",
 "forecast": "",
-"previous": "3.5%",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2026-12-24 (all day)",
+"utc": "2026-12-24T07:02:00Z",
+"ccy": "EUR",
+"event": "German Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2026-12-24 (all day)",
+"utc": "2026-12-24T21:00:00Z",
+"ccy": "AUD",
+"event": "Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2026-12-25 (all day)",
+"utc": "2026-12-25T07:01:00Z",
+"ccy": "EUR",
+"event": "French Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2026-12-25 (all day)",
+"utc": "2026-12-25T07:02:00Z",
+"ccy": "EUR",
+"event": "German Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2026-12-25 (all day)",
+"utc": "2026-12-25T07:03:00Z",
+"ccy": "EUR",
+"event": "Italian Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2026-12-25 (all day)",
+"utc": "2026-12-25T08:00:00Z",
+"ccy": "GBP",
+"event": "Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2026-12-25 (all day)",
+"utc": "2026-12-25T13:00:00Z",
+"ccy": "USD",
+"event": "Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
 "status": "upcoming"
 }
 ]

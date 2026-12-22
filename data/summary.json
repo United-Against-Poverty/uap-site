@@ -1,21 +1,21 @@
 [
 {
 "asof": "2026-12-18",
-"headline": "US open read, live at 16:36 SAST Fri 18 Dec: London and New York in session, US cash live since 16:30; levels provisional until the close; last close Thu 17 Dec. Micron's demand warning has stalled Thursday's chip rally (NAS100 -0.36%, NVDA -1.10%) while the Dow edges up (US30 +0.26%) and gold drops 2.04%; the backdrop stays RISK-OFF and the Dow downtrend stays confirmed.",
-"backdrop": "RISK-OFF",
-"vix": 20.21,
+"headline": "London open read, 10:12 SAST Mon 21 Dec: London in session, US cash closed; read of the Fri 18 Dec close. A third straight rally day (US30 +1.23%, SPX500 +1.46%, NAS100 +1.53%) pushed the VIX down to 17.39 and lifted the backdrop from RISK-OFF to MIXED, but the Dow downtrend stays confirmed, with IYT 0.14 under its 78.52 line.",
+"backdrop": "MIXED",
+"vix": 17.39,
 "dollar_up": true,
 "yield10_up": false,
-"vix_above_20": true,
+"vix_above_20": false,
 "dow": "DOWN CONFIRMED",
-"prepared": "2026-12-18 16:36 SAST",
-"generated": "2026-12-18 16:36 SAST",
-"us_cash": "open",
-"last_close": "2026-12-17",
-"basis": "LIVE intraday, prices as of 2026-12-18 16:36 SAST",
-"lesson": "A stop is a close, not a print: US30 is trading above the 48,993.88 invalid level of the open short test, but the scorecard only stops the test if the cash close stays there.",
-"top_setup": "nothing to do: NAS100 trades 438 points under its 27,747.08 trigger (reward:risk 0.18) with the Dow downtrend confirmed and the backdrop RISK-OFF.",
-"biggest_risk": "Today is the quarterly expiry of the Dec 2026 index futures and the chip rally is fading on Micron's warning; a heavy-volume slide in NAS100 toward the 16 Dec close 26,252.68 would say Thursday's automatic rally has already failed.",
+"prepared": "2026-12-21 10:12 SAST",
+"generated": "2026-12-21 10:12 SAST",
+"us_cash": "closed",
+"last_close": "2026-12-18",
+"basis": "last cash close 2026-12-18 (biggest weight); 'now' shows moves since, as of 2026-12-21 10:12 SAST",
+"lesson": "A backdrop can improve before the trend does: one Dow average back above its line is a non-confirmation in the making, not a new uptrend.",
+"top_setup": "NAS100 AR breakout test is live: triggered at the 27,826.76 close above 27,747.08, invalid on a close below 26,252.68.",
+"biggest_risk": "Wednesday's Core PCE (15:30 SAST, forecast 0.2% m/m) with markets pricing a January Fed hike as reported at about 82%: a hot print could undo the rally in thin Christmas trade.",
 "us_holiday": "",
 "us_early_close": "",
 "us_next_holiday": "2026-12-25",
@@ -23,6 +23,6 @@
 "test_phase": "practice",
 "test_session": null,
 "test_sessions": 251,
-"test_days_to_start": 14
+"test_days_to_start": 11
 }
 ]
