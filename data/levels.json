@@ -2,49 +2,49 @@
 {
 "symbol": "IYT",
 "level": "78.52",
-"meaning": "30 Sep closing low; a close above starts to undo the Dow confirmation",
+"meaning": "30 Sep closing low; a close below re-confirms the Dow downtrend",
 "step": "Dow"
 },
 {
 "symbol": "DIA",
 "level": "508.55",
-"meaning": "30 Sep closing low; still 2.6% away",
+"meaning": "30 Sep closing low; a close above with IYT holding ends the downtrend",
 "step": "Dow"
 },
 {
 "symbol": "NAS100",
 "level": "27,747.08",
-"meaning": "Broken resistance; holding it confirms the AR breakout",
+"meaning": "Resistance and the AR test trigger; a close above puts the breakout back on",
 "step": "Wyckoff"
 },
 {
 "symbol": "NAS100",
 "level": "26,252.68",
-"meaning": "Invalid level of the live long test",
-"step": "Decision"
-},
-{
-"symbol": "US30",
-"level": "47,998.86",
-"meaning": "Broken support, now below price; a close under it restarts markdown",
+"meaning": "Invalid level of the open AR breakout test",
 "step": "Wyckoff"
 },
 {
-"symbol": "NKE",
-"level": "32.89",
-"meaning": "Broken support, now resistance",
+"symbol": "NVDA",
+"level": "124.50",
+"meaning": "Support held by the 11 Dec spring; a close below is markdown",
+"step": "Wyckoff"
+},
+{
+"symbol": "USDZAR",
+"level": "17.7197",
+"meaning": "Resistance; now above it provisionally, needs a close",
+"step": "Wyckoff"
+},
+{
+"symbol": "XAUUSD",
+"level": "3,426.73",
+"meaning": "Spot support; the WEAK trend's next test",
 "step": "Wyckoff"
 },
 {
 "symbol": "USD Core PCE",
-"level": "Wed 23 Dec 15:30 SAST",
-"meaning": "f 0.2% m/m, p 0.3%; drives the January hike odds",
-"step": "Macro"
-},
-{
-"symbol": "VIX",
-"level": "20",
-"meaning": "A close back above turns the third signal on again",
+"level": "15:30 SAST",
+"meaning": "Forecast 0.2% m/m, previous 0.3%: moves DXY, US10Y, NAS100, gold, USDZAR",
 "step": "Macro"
 }
 ]

@@ -1,21 +1,21 @@
 [
 {
-"asof": "2026-12-18",
-"headline": "London open read, 10:12 SAST Mon 21 Dec: London in session, US cash closed; read of the Fri 18 Dec close. A third straight rally day (US30 +1.23%, SPX500 +1.46%, NAS100 +1.53%) pushed the VIX down to 17.39 and lifted the backdrop from RISK-OFF to MIXED, but the Dow downtrend stays confirmed, with IYT 0.14 under its 78.52 line.",
+"asof": "2026-12-22",
+"headline": "London open read, 10:18 SAST Wed 23 Dec (refreshed): London in session, US cash closed; read of the Tue 22 Dec close. Chip stocks sold off on the export-controls bill and S&P's NVIDIA downgrade (NVDA -4.6%, NAS100 -1.33%), pushing NAS100 back under its 27,747.08 breakout level, while the Dow held flat (cited -0.04%) and IYT's 79.06 close above its 78.52 line keeps the Dow signal at NOT CONFIRMED; backdrop MIXED (1 of 3) into Core PCE at 15:30 SAST.",
 "backdrop": "MIXED",
-"vix": 17.39,
+"vix": 17.0,
 "dollar_up": true,
 "yield10_up": false,
 "vix_above_20": false,
-"dow": "DOWN CONFIRMED",
-"prepared": "2026-12-21 10:12 SAST",
-"generated": "2026-12-21 10:12 SAST",
+"dow": "NOT CONFIRMED",
+"prepared": "2026-12-23 10:18 SAST",
+"generated": "2026-12-23 10:18 SAST",
 "us_cash": "closed",
-"last_close": "2026-12-18",
-"basis": "last cash close 2026-12-18 (biggest weight); 'now' shows moves since, as of 2026-12-21 10:12 SAST",
-"lesson": "A backdrop can improve before the trend does: one Dow average back above its line is a non-confirmation in the making, not a new uptrend.",
-"top_setup": "NAS100 AR breakout test is live: triggered at the 27,826.76 close above 27,747.08, invalid on a close below 26,252.68.",
-"biggest_risk": "Wednesday's Core PCE (15:30 SAST, forecast 0.2% m/m) with markets pricing a January Fed hike as reported at about 82%: a hot print could undo the rally in thin Christmas trade.",
+"last_close": "2026-12-22",
+"basis": "last cash close 2026-12-22 (biggest weight); 'now' shows moves since, as of 2026-12-23 10:18 SAST",
+"lesson": "An upthrust is a failed breakout: NQH2027 traded above its 28,095 resistance on 22 Dec and closed back below it, and NAS100 cash closed back under 27,747.08, which tells you supply was waiting at the old high.",
+"top_setup": "nothing to do: the NAS100 AR breakout test (triggered 18 Dec at 27,826.76) closed at 27,528.26, back under its 27,747.08 trigger, at -0.19R, and no symbol lines up the backdrop, the primary trend and risk.",
+"biggest_risk": "Core PCE at 15:30 SAST (forecast 0.2% m/m, previous 0.3%) in thin pre-Christmas trade: a hot print with the 10Y at 5.02% and the real 10Y at 2.86% could push NAS100 toward 26,252.68, the open test's invalid level.",
 "us_holiday": "",
 "us_early_close": "",
 "us_next_holiday": "2026-12-25",
@@ -23,6 +23,6 @@
 "test_phase": "practice",
 "test_session": null,
 "test_sessions": 251,
-"test_days_to_start": 11
+"test_days_to_start": 9
 }
 ]

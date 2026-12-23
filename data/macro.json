@@ -2,10 +2,10 @@
 {
 "key": "real10",
 "label": "10Y real yield (TIPS)",
-"value": 2.84,
+"value": 2.86,
 "unit": "%",
-"date": "2026-12-18",
-"change": -4,
+"date": "2026-12-22",
+"change": 7,
 "change_unit": "bp over 20 days",
 "source": "US Treasury real (TIPS) par yield curve"
 },
@@ -14,7 +14,7 @@
 "label": "2s10s curve",
 "value": 17,
 "unit": "bp",
-"date": "2026-12-18",
+"date": "2026-12-22",
 "change": null,
 "change_unit": "",
 "source": "US Treasury par yields"
@@ -22,9 +22,9 @@
 {
 "key": "breakeven",
 "label": "10Y breakeven (approx.)",
-"value": 2.14,
+"value": 2.16,
 "unit": "%",
-"date": "2026-12-18",
+"date": "2026-12-22",
 "change": null,
 "change_unit": "",
 "source": "US Treasury (nominal minus real)"
@@ -82,40 +82,40 @@
 {
 "key": "BAMLH0A0HYM2",
 "label": "US high-yield credit spread (%)",
-"value": 3.71,
+"value": 3.57,
 "unit": "",
-"date": "2026-12-17",
-"change": 0.19,
+"date": "2026-12-21",
+"change": -0.06,
 "change_unit": "over 20 observations",
 "source": "FRED BAMLH0A0HYM2"
 },
 {
 "key": "DTWEXBGS",
 "label": "Broad trade-weighted dollar",
-"value": 125.1602,
+"value": 125.8799,
 "unit": "",
-"date": "2026-12-11",
-"change": 2.617,
+"date": "2026-12-18",
+"change": 2.355,
 "change_unit": "over 20 observations",
 "source": "FRED DTWEXBGS"
 },
 {
 "key": "T10YIE",
 "label": "10Y breakeven inflation (%)",
-"value": 2.14,
+"value": 2.16,
 "unit": "",
-"date": "2026-12-18",
-"change": -0.02,
+"date": "2026-12-22",
+"change": 0.03,
 "change_unit": "over 20 observations",
 "source": "FRED T10YIE"
 },
 {
 "key": "DFII10",
 "label": "10Y real yield, TIPS (%)",
-"value": 2.86,
+"value": 2.87,
 "unit": "",
-"date": "2026-12-17",
-"change": -0.02,
+"date": "2026-12-21",
+"change": 0.1,
 "change_unit": "over 20 observations",
 "source": "FRED DFII10"
 }

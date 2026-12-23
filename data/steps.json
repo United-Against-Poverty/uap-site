@@ -3,25 +3,25 @@
 "step": 1,
 "lens": "Dow theory",
 "question": "Do the averages agree on the trend?",
-"verdict": "Down, still confirmed",
-"tone": "bad",
-"what_happened": "The Industrials (DIA) closed 495.34, still 2.6% under their 30 Sep closing low of 508.55. The Transports (IYT) closed 78.38, only 0.14 (0.18%) under their 78.52 low. US30 gained 1.23% to 49,574.63 on the AP-cited close; the Dow added about 600 points as consumer sentiment hit a 10-month high (as reported, Schaeffer's).",
-"what_it_means": "Three up days have not changed the Dow verdict. Both averages remain below the lows that confirmed the downtrend. IYT is close enough that one more firm day could put it back above, while DIA stays well below.",
-"lesson": "Non-confirmation works in both directions. A downtrend is weakened when one average reclaims its line and the other does not follow. It ends only when both make a higher high after a higher low. A rally that lifts IYT alone is a warning to shorts, not a buy signal.",
-"watch": "An IYT close above 78.52 is the first crack in the confirmed downtrend. DIA would still need 508.55.",
-"asof": "2026-12-18"
+"verdict": "Not confirmed",
+"tone": "warn",
+"what_happened": "The Industrials (DIA) closed at 497.12 (-0.05%), still 2.25% under their 30 Sep closing low of 508.55. The Transports (IYT) closed at 79.06 (+0.32%), 0.69% above their 78.52 line. AP cites the Dow at 49,781.23 (-0.04%): it shrugged off a Nasdaq Composite drop of 1.1%.",
+"what_it_means": "One average is below its line and the other is above it. The confirmed downtrend from 16-17 Dec was withdrawn when IYT closed back above its line, and the 22 Dec close keeps it withdrawn: no confirmed trend either way.",
+"lesson": "Dow theory is about the industrial and transport economy, not tech. A day when NAS100 falls 1.33% and the Dow is flat tells you the selloff was a sector story (chips), not a broad liquidation.",
+"watch": "An IYT close back under 78.52 re-confirms the downtrend. A DIA close above 508.55 with IYT holding would be the first confirmed sign the decline is over.",
+"asof": "2026-12-22"
 },
 {
 "step": 2,
 "lens": "Wyckoff",
 "question": "Who is in control, and in which phase?",
-"verdict": "Automatic rally, untested",
+"verdict": "Upthrust at resistance",
 "tone": "warn",
-"what_happened": "NAS100 closed 27,826.76, 0.13 ATR above resistance 27,747.08, and ANT jumped 12.78% to 155.07 on more than three times average volume ahead of its Nasdaq 100 entry. NKE fell 6.65% to 31.75 on twice-normal volume (supply) after weak China sales. XOM printed demand (twice-normal volume, top-quarter close).",
-"what_it_means": "The three-day bounce looks like an automatic rally (AR) after the December lows. Demand is visible in tech and index-inclusion names, while supply hits single stories like Nike. Part of Friday's volume was index-rebalancing flow, which does not repeat.",
-"lesson": "The AR sets the top of a trading range; the secondary test (ST) tells you whether the low was real. An AR driven by a one-off flow, like an index inclusion, needs extra proof: watch whether volume dries up on the next pullback.",
-"watch": "A NAS100 pullback on lighter volume that holds above 27,747.08 confirms the breakout. A close back below it puts the index inside the range again.",
-"asof": "2026-12-18"
+"what_happened": "NAS100 closed 27,528.26, back under the 27,747.08 resistance it cleared on 18 Dec. NQH2027 traded above its 28,095 resistance and closed back below (engine UT mark, 22 Dec). NVDA fell 4.6% on the chip bill and S&P's downgrade (as reported); ANT fell 7.17% a day after joining the Nasdaq 100 (as reported).",
+"what_it_means": "The automatic rally off the mid-December low has met supply at the old resistance. That does not undo the rally, but the breakout is not accepted yet. Breadth was narrow: META +1.32% and XOM +1.78% rose while chips fell.",
+"lesson": "An upthrust (UT) is the mirror of a spring: price pokes above resistance, finds sellers, and closes back inside the range. Inside a trading range it is a test of supply; after a long rise it can be the first sign of distribution. Confirmation comes from the next push: lower volume and a lower high mean supply is in control.",
+"watch": "A NAS100 close back above 27,747.08 puts the breakout back on. A close under 26,252.68 cancels the AR breakout test and points back to support at 25,725.86.",
+"asof": "2026-12-22"
 },
 {
 "step": 3,
@@ -29,22 +29,22 @@
 "question": "Is the backdrop a headwind or a tailwind?",
 "verdict": "MIXED (1 of 3)",
 "tone": "warn",
-"what_happened": "The VIX closed 17.39, its lowest close since 29 Oct (as reported, Schaeffer's). The dollar trend is up (DXY 106.29), and the 10Y yield is not rising (4.98%). Real 10Y 2.84% (-4bp over 20 days), 2s10s +17bp. BLS: November payrolls -6k, unemployment 4.0%, CPI 3.7% y/y. Markets price about an 82% chance of a 25bp Fed hike in January (LSEG via Dow Jones, as reported). This morning: Asian shares edged up (Reuters), the dollar steady.",
-"what_it_means": "Only one of the three signals is on, so the backdrop moved from RISK-OFF to MIXED. That is a real change, but it rests on a falling VIX in a holiday week; the dollar is still strong and a hike is priced.",
-"lesson": "The VIX falls fastest in thin holiday markets, when fewer people hedge. A MIXED backdrop earned in Christmas week deserves a second look in the first full week of January.",
-"watch": "Tue 22 Dec 17:00 SAST CB Consumer Confidence (f 101.6, p 103.3). Wed 23 Dec 15:30 SAST Core PCE m/m (f 0.2%, p 0.3%) and Final GDP q/q (f 4.3%, p 4.3%): all USD pairs, US indices and gold. Thu 24 Dec 03:05 SAST BOJ's Ueda (GBPJPY). US cash closes 13:00 New York (20:00 SAST) on 24 Dec and is shut 25 Dec; UK, US and euro bank holidays thin FX on 24-25 Dec.",
-"asof": "2026-12-18"
+"what_happened": "One of three signals is on: the dollar trend is up (DXY 106.16 on 21 Dec, 6.14 ATR over its breakout). The 10Y yield (5.02%) is not rising over its 50-day average, and the VIX (17.0, FRED, 21 Dec) is under 20. The 10Y real yield is 2.86% (+7bp in 20 days); the 2s10s curve is +17bp; 10Y breakeven 2.16%; high-yield spread 3.57% (-0.06 in 20 days). BLS: November payrolls -6k (preliminary), unemployment 4.0%, CPI 3.7% y/y (-0.1% m/m), hourly earnings +3.0% y/y. Conference Board consumer confidence fell to 92.2 in December against a 101.6 forecast (as reported, Stocktwits).",
+"what_it_means": "The backdrop is neither headwind nor tailwind. Credit spreads are calm, so the chip selloff is not a credit event, but a 2.86% real yield keeps pressure on long-duration growth stocks, which is where 22 Dec's selling was. With CPI at 3.7% and wages at 3.0%, real pay is falling and payrolls have stalled: that is a growth worry sitting beside an inflation worry, which is why today's PCE matters.",
+"lesson": "Real yields are the price of time for growth stocks: when the inflation-adjusted 10Y rises, distant profits are worth less today. That is why NAS100 and NVDA feel a rate scare first and the Dow last.",
+"watch": "Today 15:30 SAST: Core PCE m/m (forecast 0.2%, previous 0.3%) and final GDP q/q (forecast 4.3%, previous 4.3%), moving DXY, US10Y, NAS100, XAUUSD and USDZAR. BOJ Governor Ueda speaks 03:05 SAST Thu (GBPJPY). Thu 24 Dec: US cash closes early at 13:00 New York (20:00 SAST); German and Australian bank holidays. Fri 25 Dec: US, UK and euro-area markets shut, so liquidity thins all week.",
+"asof": "2026-12-22"
 },
 {
 "step": 4,
 "lens": "Decision",
 "question": "Do the layers line up enough to act?",
-"verdict": "Let the test run",
+"verdict": "Nothing to do",
 "tone": "ok",
-"what_happened": "The US30 short test was stopped at Friday's 49,574.63 close (-1.45R; the close gapped past the 48,993.88 invalid level). The NAS100 AR breakout test triggered at 27,826.76; it is invalid on a close below 26,252.68. USDZAR's pullback test is still waiting for 16.98. No symbol has three independent layers that include the backdrop.",
-"what_it_means": "The scorecard did its job on both sides: the short was cut by its rule, the long is live. No new scenario today, because nothing new appeared that the live NAS100 test does not already cover.",
-"lesson": "A loss larger than 1R on a close rule is the cost of using closes: the market can jump past the stop between sessions. Size for the gap, not just the distance.",
-"watch": "The NAS100 test either holds above 27,747.08 through PCE or slips back into the range.",
-"asof": "2026-12-18"
+"what_happened": "No symbol passes three independent layers that include the backdrop, the primary trend and risk. The open NAS100 test is under its trigger at -0.19R. META is 3.27 ATR and DXY 6.14 ATR past their breakouts: too extended to offer reward against risk. USDZAR's move above 17.7197 is provisional until a close.",
+"what_it_means": "Standing aside into a data release in holiday trade is a decision. The scorecard keeps the NAS100 test running to its rules; nothing new is logged.",
+"lesson": "Event risk is not a setup. When a scheduled number can move price more than a day's ATR, the edge sits after the print, on the close that reacts to it.",
+"watch": "Revisit at the US-open read after Core PCE: a NAS100 close above 27,747.08 or below 26,252.68, or a USDZAR close above 17.7197.",
+"asof": "2026-12-22"
 }
 ]

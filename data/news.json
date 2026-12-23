@@ -1,11 +1,50 @@
 [
- {"when": "Mon 21 Dec 10:00 SAST", "source": "Reuters, Stocktwits via TradingView key facts", "headline": "Nike's Greater China revenue fell 32%; Truist cuts target to 24", "moves": "Follows Nike's quarterly report: NKE fell 6.65% on Friday to 31.75 on twice-normal volume, below support 32.89, while the S&P 500 rose 1.46%. The whole move is stock-specific."},
- {"when": "Mon 21 Dec 09:47 SAST", "source": "Reuters via TradingView", "headline": "US Senate passes AI chip export-control bill amid Nvidia smuggling concerns", "moves": "No cash session since: NVDA last closed 141.22 (+2.50%). NQH2027 is +0.58% since the close, so futures are not pricing it as a threat yet."},
- {"when": "Mon 21 Dec 09:41 SAST", "source": "Dow Jones Newswires via TradingView", "headline": "Dollar firm as markets price about an 82% chance of a January Fed hike (LSEG, as reported)", "moves": "DXY 106.389 now, +0.09% on the 106.29 close, near the 106.650 21-month high (as reported). GBPUSD -0.09% and EURUSD +0.06% on TradingView: the dollar is holding, not running."},
- {"when": "Mon 21 Dec 09:11 SAST", "source": "TradingView News", "headline": "Anthropic enters the Nasdaq 100 before Monday's open; index funds need about $12.7bn of shares (JPMorgan, as reported)", "moves": "ANT +12.78% on Friday to 155.07 on 564m shares against a 168m 10-day average (TradingView). It added to NAS100's +1.53% close above 27,747.08."},
- {"when": "Mon 21 Dec 09:07 SAST", "source": "Dow Jones Newswires via TradingView", "headline": "Bitcoin slips back below $46,000 as the weekend bounce fades", "moves": "BTCUSD 45,862.26 now on Yahoo (+0.35% on the 18 Dec close of 45,702.83), -1.23% on TradingView's day: the weekend gain above 47,000 (as reported) is gone."},
- {"when": "Mon 21 Dec 08:46 SAST", "source": "TradingView News", "headline": "S&P 500 futures steady after a 5.9% three-day surge", "moves": "ESH2027 7,394 (+0.30%) and NQH2027 28,282 (+0.58%) since the close; YMH2027 flat (+0.02%). Tech still leads the Dow."},
- {"when": "Mon 21 Dec 08:16 SAST", "source": "Reuters via TradingView", "headline": "Gold holds steady as markets await US PCE inflation data", "moves": "XAUUSD 3,645.94 now (-0.25%) after Friday's -1.57% to 3,655.01; GOLDG2027 -0.31%. Hike pricing (83%, as reported) keeps gold on the back foot."},
- {"when": "Fri 18 Dec 23:27 SAST", "source": "Schaeffer's via Finviz", "headline": "Dow adds about 600 points as consumer sentiment hits a 10-month high; Fed's Hammack says more hikes may be needed", "moves": "US30 +1.23% to 49,574.63, SPX500 +1.46%, NAS100 +1.53%, VIX 17.39. Hammack's remarks are the likely cause of gold's -1.57%; Micron fell 6.22% (as reported) without stopping the chip names (NVDA +2.50%)."},
- {"when": "—", "source": "—", "headline": "No specific headline found", "moves": "GBPAUD 1.9708 now (-0.69% on Yahoo, -0.28% on TradingView); TSLA +4.60% and XOM +2.78% on Friday beyond broker notes; UNP +1.13% while still under broken support."}
+ {
+  "when": "23 Dec 10:00 SAST",
+  "source": "TradingView key facts (TradingView News, preview read)",
+  "headline": "Anthropic: Nasdaq 100 inclusion took effect Monday; reportedly weighing about $17 billion of debt to buy chips; state attorneys general file an AI safety suit",
+  "moves": "ANT closed 22 Dec at 137.85 (-7.17%), the first session after the index change; still 0.79 ATR above its 128.27 breakout level. Selling after an index-inclusion run-up is a likely cause, not a proven one."
+ },
+ {
+  "when": "23 Dec 10:00 SAST",
+  "source": "TradingView key facts (TradingView News, preview read)",
+  "headline": "ExxonMobil faces a Michigan antitrust suit while Mizuho upgrades and Scotiabank starts coverage, as reported",
+  "moves": "XOM +1.78% to 158.67 on 22 Dec, just above 156.67 support; the upgrade fits the gain better than the lawsuit."
+ },
+ {
+  "when": "23 Dec 08:36 SAST",
+  "source": "TradingView News (preview read)",
+  "headline": "Bitcoin rallies after Anthropic publishes research on quantum-resistant upgrades; about $340 million of shorts liquidated, as reported",
+  "moves": "BTCUSD closed 22 Dec at 47,983.52 (+6.67%); now 47,305.35 (-1.41% since the close), so the reported push above 49,000 has faded into London."
+ },
+ {
+  "when": "23 Dec 08:35 SAST",
+  "source": "TradingView News (preview read)",
+  "headline": "NVIDIA falls 4.6% after S&P cuts its credit rating to AA- with a negative outlook, citing governance and export-control concerns",
+  "moves": "NVDA -4.6% to 134.93; NAS100 -1.33% to 27,528.26 and NQH2027 -1.29%, while US30 was -0.04% (AP): a chip-led drop, not a broad one."
+ },
+ {
+  "when": "23 Dec 07:20 SAST",
+  "source": "Business Line via TradingView (preview read)",
+  "headline": "Gold quiet as markets wait for the last US inflation data of the year; spot near $3,599 at 05:42 SAST after Tuesday's lowest since 27 Nov, as reported",
+  "moves": "XAUUSD closed 22 Dec at 3,596.25 (-0.66%), WEAK; now 3,606.93 (+0.30% since the close). GOLDG2027 -0.79% on the day."
+ },
+ {
+  "when": "23 Dec 06:34 SAST",
+  "source": "Stocktwits via TradingView (preview read)",
+  "headline": "US futures edge lower overnight on the chip export-controls act (passed 331-0, awaiting the President's signature); Conference Board confidence 92.2, as reported; PCE due Wednesday",
+  "moves": "On the 22 Dec closes ESH2027 -0.42%, NQH2027 -1.29%, YMH2027 -0.07%; since then ESH2027 +0.04%, NQH2027 +0.04%, YMH2027 +0.14%, so the overnight dip has been recovered by the London open."
+ },
+ {
+  "when": "22 Dec, after the US close",
+  "source": "AP via Yahoo Finance",
+  "headline": "Wall Street's longest winning streak since October ends as chip stocks fall on the China chip bill",
+  "moves": "Cited closes: S&P 500 7,318.07 (-0.42%), Dow 49,781.23 (-0.04%), Nasdaq Composite -1.1%. Engine NAS100 -1.33%."
+ },
+ {
+  "when": "23 Dec 10:18 SAST",
+  "source": "\u2014",
+  "headline": "No specific headline found",
+  "moves": "Since the close: USDZAR +0.56% to 17.8104 (provisionally above 17.7197 resistance), EURUSD -0.26%, GBPUSD -0.18%, GBPJPY -0.15% and DXY +0.15% (against its 21 Dec bar): a broadly firmer dollar into Core PCE. GBPJPY's drop is about the size of GBPUSD's, so it is pound weakness, not yen strength."
+ }
 ]
