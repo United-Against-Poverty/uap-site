@@ -1,56 +1,10 @@
 [
- {
-  "when": "24 Dec 10:00 SAST",
-  "source": "TradingView Key facts (GuruFocus, Benzinga, MarketBeat) via TradingView",
-  "headline": "ANT: four states sue to halt new frontier models; about 303M shares unlock on 5 Jan",
-  "moves": "ANT closed 23 Dec at 152.91 (+10.92%), 1.99 ATR above its 128.27 breakout. The unlock (about 22% of the float, as reported) is a supply risk for January, not a cause of yesterday's move."
- },
- {
-  "when": "24 Dec 09:45 SAST",
-  "source": "CNBC TV18 via TradingView",
-  "headline": "Gold and silver rise over 1% in Asian and Indian trade",
-  "moves": "XAUUSD 3,661.42 at 11:14 SAST, +1.41% from its 3,610.49 close, while DXY moved -0.03%, so almost none of it is dollar weakness. GOLDG2027 +1.5%."
- },
- {
-  "when": "24 Dec 05:01 SAST",
-  "source": "Stocktwits via TradingView",
-  "headline": "Dow and S&P futures climb, Nasdaq futures slip overnight after the China truce",
-  "moves": "Since the close (metrics.json): YMH2027 +0.31%, ESH2027 +0.17%, NQH2027 +0.12%. The overnight Nasdaq dip the article reported had reversed by the London open."
- },
- {
-  "when": "24 Dec 04:32 SAST",
-  "source": "Moneycontrol via TradingView",
-  "headline": "Oil extends losses after Trump rules out immediate Iran action",
-  "moves": "XOM closed +0.32% against the S&P's +0.82%, so the energy name lagged the market by about half a point. A likely cause, not a proven one."
- },
- {
-  "when": "24 Dec 01:58 SAST",
-  "source": "Stocktwits via TradingView",
-  "headline": "US and China extend the Busan trade truce by six months, to 10 July",
-  "moves": "NVDA +4.36% and NAS100 +1.22% on 23 Dec. SPX500 +0.82% and US30 +0.65% (cited) rose less, so chips led. The truce was announced during the US session."
- },
- {
-  "when": "24 Dec 01:16 SAST",
-  "source": "CNBC TV18 via TradingView",
-  "headline": "Wall Street rallies despite a hot inflation print; the Dow closes above 50,000",
-  "moves": "US30 50,106.46 (+0.65%), SPX500 7,378.44 (+0.82%), ANT +10.92% after its worst two-day drop since listing (as reported)."
- },
- {
-  "when": "24 Dec 00:25 SAST",
-  "source": "Seeking Alpha via TradingView",
-  "headline": "Gold ticks higher despite a hotter-than-expected PCE reading",
-  "moves": "PCE 3.8% y/y against 3.7% expected and core 3.4% against 3.3% (as reported). US10Y closed at 5.03% (+0.2%), XAUUSD +0.40% and DXY +0.25% on the close: gold rose despite both."
- },
- {
-  "when": "23 Dec 23:55 SAST",
-  "source": "Stocktwits via TradingView",
-  "headline": "SpaceX shorts lose about $700M after the Starship double catch and a report of a $250B Nvidia chip buy",
-  "moves": "SPCX +3.03% to 154.91, 1.03 ATR above its 147.60 breakout. The chip report (NYT, as reported) also fed NVDA's +4.36%."
- },
- {
-  "when": "—",
-  "source": "—",
-  "headline": "No specific headline found",
-  "moves": "GBPAUD -0.44% since the close: GBPUSD -0.29% and AUDUSD +0.18%, so roughly 60% pound weakness and 40% Aussie strength during the Sydney holiday. EURUSD -0.23% with Germany shut."
- }
+ {"when": "24 Dec 16:33 SAST", "source": "Seeking Alpha via TradingView", "headline": "LeBron James confirms his lifetime Nike deal and sells out of a rival basketball league", "moves": "NKE 33.04 (+0.08%) live, against NAS100 +0.44%: no lift, just a steadier tape a fraction above its 32.89 support."},
+ {"when": "24 Dec 15:37 SAST", "source": "dpa-AFX via TradingView", "headline": "Crypto gains extend as the US-China truce lifts sentiment", "moves": "BTCUSD 48,335.39 (+2.84%) live, about 2.4 points more than NAS100's +0.44%, so most of the move is crypto-specific; dpa-AFX gives a 24-hour range of 46,096 to 48,697 (as reported)."},
+ {"when": "24 Dec 15:27 SAST", "source": "Stocktwits via TradingView", "headline": "Dutch court orders Meta to halt smart-glasses sales in the Netherlands", "moves": "META 737.45 (+0.99%) live, more than NAS100's +0.44%: the ruling (penalties from 18 Jan, capped at EUR 10M, as reported) is not moving the stock."},
+ {"when": "24 Dec 15:04 SAST", "source": "dpa-AFX via TradingView", "headline": "Mildly positive mood in global markets on the truce; sticky US inflation and chip curbs cap gains", "moves": "US30 +0.39%, SPX500 +0.36%, NAS100 +0.44% live (metrics.json); the 10Y is 5.019% (-0.22%), so lower yields help a little. Provisional until the 20:00 SAST close."},
+ {"when": "24 Dec 14:20 SAST", "source": "GuruFocus via TradingView", "headline": "Stifel raises its SpaceX target to 225 from 190 after the Starship double catch", "moves": "SPCX 155.70 (+0.51%) live, only about 0.1 point ahead of NAS100, so the target raise adds little beyond the market today."},
+ {"when": "24 Dec 14:02 SAST", "source": "dpa-AFX (citing Bloomberg) via TradingView", "headline": "Goldman Sachs reported to buy a controlling stake in South Korea's Tmap Mobility", "moves": "GS 818.83 (+0.39%) live, exactly the Dow's +0.39%: no stock-specific reaction to the reported deal."},
+ {"when": "24 Dec 13:08 SAST", "source": "Stocktwits (citing Reuters) via TradingView", "headline": "Singapore to charge former Nvidia customer Megaspeed in the chip-diversion case", "moves": "NVDA 141.69 (+0.62%) live, ahead of NAS100's +0.44%: no visible damage from the report."},
+ {"when": "—", "source": "—", "headline": "No specific headline found", "moves": "XAUUSD 3,632.35, down from 3,661.42 at the London read while DXY is -0.26% (TradingView, 16:36 SAST, as reported), so the dollar does not explain the fade. USDZAR -0.42% against the dollar's -0.26%: about 40% of the rand gain is rand-specific. GBPJPY +0.33% versus GBPUSD +0.29% (TradingView, as reported): nearly all pound against the dollar, the yen is flat."}
 ]

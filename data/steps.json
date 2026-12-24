@@ -5,23 +5,23 @@
 "question": "Do the averages agree on the trend?",
 "verdict": "Not confirmed",
 "tone": "warn",
-"what_happened": "DIA closed at 500.17, 1.65% below its 30 Sep closing low of 508.55. IYT closed at 80.12, 2.04% above its 30 Sep low of 78.52, helped by UNP's +1.45%. The Dow itself closed at 50,106.46 (+0.65%) after the US-China truce extension.",
-"what_it_means": "The Industrials are still below their line and the Transports are well above theirs, so the averages disagree. A downturn needs both below on a close. A new uptrend needs DIA to reclaim 508.55 as well.",
-"lesson": "Non-confirmation runs both ways. On 17-18 Dec both averages were below their lows (down confirmed). Now IYT has climbed 2% clear, so that signal is undone, and the market has no Dow-theory trend until DIA picks a side.",
-"watch": "A DIA close above 508.55 with IYT holding above 78.52 would confirm an upturn. An IYT close back below 78.52 would put the averages back in agreement on the downside.",
-"asof": "2026-12-23"
+"what_happened": "Live at 16:37 SAST: DIA 502.31, 1.23% below its 30 Sep closing low of 508.55; IYT 80.23, 2.18% above its 78.52 low. The Dow is at 50,302.88 (+0.39%), with UNP +0.19% lagging the transports.",
+"what_it_means": "The Industrials are still under their line and the Transports above theirs. Until DIA closes above 508.55 or IYT closes below 78.52, Dow theory gives no trend.",
+"lesson": "Dow theory reads closes, not intraday prints. A live DIA of 502.31 changes nothing; only a close beyond 508.55 counts, and the next real close is today's early one.",
+"watch": "DIA close above 508.55 with IYT above 78.52 = upturn confirmed. IYT close below 78.52 = the averages agree again on the downside.",
+"asof": "2026-12-24"
 },
 {
 "step": 2,
 "lens": "Wyckoff",
 "question": "Who is in control, and in which phase?",
-"verdict": "Breakout retested",
+"verdict": "Back-up holding",
 "tone": "warn",
-"what_happened": "NAS100 closed at 27,865.04 (+1.22%), back above the 27,747.08 automatic-rally (AR) high it lost on 22 Dec. NQH2027 closed at 28,142.5, back above 28,095, a day after an upthrust (UT) there. Breakouts held in SPCX (147.60), ANT (128.27) and META (648.45). UNP and NKE printed springs (SP) on 23 Dec. GBPJPY, GBPUSD and EURUSD stayed below broken support.",
-"what_it_means": "Demand absorbed the 22 Dec slip, so the AR breakout is on trial rather than failed. NAS100 is only 0.18 ATR above the line, and holiday volume will be low, so neither side proves much until the first full January sessions.",
-"lesson": "In Wyckoff terms, a sign of strength (SOS) is followed by a back-up to the edge of the creek (BUEC): price returns to the old resistance and holds it on lighter volume. 22-23 Dec looked like a sloppy BUEC: under the line for one close, then back above.",
-"watch": "NAS100 closes above 27,747.08 into January. A close below it, and especially below 26,252.68, ends the test.",
-"asof": "2026-12-23"
+"what_happened": "NAS100 trades at 27,986.52, 0.4 ATR above the 27,747.08 AR high it reclaimed on 23 Dec. META (3.76 ATR above 648.45), ANT (2.55 ATR above 128.27) and SPCX (1.21 ATR above 147.60) hold their breakouts; META shrugged off a Dutch court ban on its glasses (+0.99%), and SPCX got a Stifel target raise (as reported). NKE holds a fraction above its 32.89 spring. EURUSD stays 5.84 ATR below broken support 1.111.",
+"what_it_means": "Demand still holds the edge of the creek, but on very low volume, so the holiday session tests little. A breakout proves itself when price holds on normal volume, which means the first January sessions.",
+"lesson": "Volume is the lie detector: a price that holds on low volume is not yet tested. Wyckoff wants the back-up to hold while volume dries up, then a rise on expanding volume.",
+"watch": "NAS100 close above 27,747.08 today keeps the test alive; a close below 26,252.68 ends it.",
+"asof": "2026-12-24"
 },
 {
 "step": 3,
@@ -29,11 +29,11 @@
 "question": "Is the backdrop a headwind or a tailwind?",
 "verdict": "MIXED (1 of 3)",
 "tone": "warn",
-"what_happened": "Only the dollar signal is on: DXY closed at 106.37 in an uptrend. The 10Y closed at 5.03%, not above a rising 50-day average. The VIX closed at 15.68 (FRED), well below 20. The real 10Y was 2.86% (+7bp over 20 days), 2s10s +17bp, the 10Y breakeven 2.17% and the high-yield spread 3.58% (-0.14 over 20 days). As reported (Seeking Alpha via TradingView), November PCE ran 3.8% y/y against 3.7% expected and core 3.4% against 3.3%; Forex Factory had core m/m at 0.2% forecast, 0.3% previous. Durable goods were reported -1.6% and claims 181K. BLS figures are missing today (request limit).",
-"what_it_means": "Stocks rallied through a hot inflation print because the truce extension and lower oil (Iran action deferred, as reported) outweighed rate fear. The dollar firming on Fed-hike expectations (dpa-AFX, as reported) keeps the headwind for gold and the euro and pound pairs.",
-"lesson": "Inflation surprises matter less when credit is calm: a high-yield spread falling to 3.58% says lenders are not worried, which is why a 0.1-point PCE beat did not break the rally.",
-"watch": "No high-impact data until next week. US cash closes 20:00 SAST today and is shut Friday 25 Dec. UK, French, German and Italian banks are shut Friday, and German and Australian banks today, which thins GBP, EUR and AUD pairs. Next week's Forex Factory calendar is not published yet.",
-"asof": "2026-12-23"
+"what_happened": "Only the dollar signal is on (DXY closed 23 Dec at 106.37 in an uptrend), but it is easing today: TradingView shows 106.079 (-0.26%, as reported, 16:36 SAST), and GBPUSD, EURUSD and AUDUSD are each about +0.29% there. The 10Y is 5.019% live (-0.22%), the VIX 15.39 live. Real 10Y 2.86% (+7bp over 20 days), 2s10s +17bp, 10Y breakeven 2.17%, high-yield spread 3.58% (-0.14 over 20 days). dpa-AFX describes mildly positive global sentiment on the US-China truce, held back by sticky inflation and chip-curb worries. BLS figures are missing today (request limit).",
+"what_it_means": "A softer dollar and lower yields are a mild tailwind for gold, the euro and the pound pairs today, but one live session does not switch off a dollar uptrend. Gold could not hold its Asian gain even with the dollar down, which says the gold weakness is not only about the dollar.",
+"lesson": "Backdrop signals are slow on purpose: the dollar signal needs a close below a rising 50-day average to switch off, so a -0.26% day is noise until it becomes a trend.",
+"watch": "US cash closes 20:00 SAST today and is shut Friday 25 Dec; US, UK, French, German and Italian banks are shut Friday and German and Australian banks today, so FX is thin. No high-impact data until next week; next week's Forex Factory calendar is not published yet.",
+"asof": "2026-12-24"
 },
 {
 "step": 4,
@@ -41,10 +41,10 @@
 "question": "Do the layers line up enough to act?",
 "verdict": "Nothing to do",
 "tone": "ok",
-"what_happened": "The NAS100 AR breakout test is at +0.02R (entry 27,826.76, close 27,865.04, invalid 26,252.68). USDZAR's November pullback scenario is still waiting for a close below 16.98. No new scenario: nothing genuinely new today, and SPX500 at 7,378.44 faces 7,427.36 with reward:risk 0.1.",
-"what_it_means": "A MIXED backdrop, an unconfirmed Dow and holiday volume make this a day to watch, not to act. Eight days remain before the 2027 test begins: this is practice.",
-"lesson": "A breakout logged into a holiday is judged on the first normal-volume sessions. Thin days can move price, but they say little about real supply and demand.",
-"watch": "Revisit on the first January closes: NAS100 versus 27,747.08, DIA versus 508.55 and SPX500 versus 7,427.36.",
-"asof": "2026-12-23"
+"what_happened": "The NAS100 AR breakout test is live at about +0.10R (entry 27,826.76, now 27,986.52, invalid 26,252.68); it was +0.02R on the 23 Dec close. USDZAR's November pullback scenario still needs a close below 16.98 (now 17.7177). No new scenario: nothing genuinely new since the London-open read, and none is logged from a live print. SPX500 at 7,404.82 sits under 7,427.36 with reward:risk 0.04.",
+"what_it_means": "MIXED backdrop, unconfirmed Dow and holiday volume: a day to watch the close, not to act. Eight days remain before the 2027 test begins.",
+"lesson": "Scenarios are scored on closes only. A live +0.10R is not banked; today's 20:00 SAST close decides what the scorecard records.",
+"watch": "Today's 20:00 SAST close: NAS100 versus 27,747.08, SPX500 versus 7,427.36 and DIA versus 508.55.",
+"asof": "2026-12-24"
 }
 ]

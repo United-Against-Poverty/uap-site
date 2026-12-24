@@ -1,50 +1,50 @@
 [
 {
 "symbol": "NAS100",
-"level": "27,747.08",
-"meaning": "AR high and breakout level; the open test needs closes above it",
-"step": "Wyckoff"
+"level": 27747.08,
+"meaning": "AR high: a close above keeps the breakout test alive",
+"step": 2
 },
 {
 "symbol": "NAS100",
-"level": "26,252.68",
-"meaning": "The open test's invalid level (16 Dec close)",
-"step": "Decision"
+"level": 26252.68,
+"meaning": "Invalidation of the AR breakout test (16 Dec close)",
+"step": 4
 },
 {
 "symbol": "DIA",
-"level": "508.55",
-"meaning": "30 Sep closing low; a close above, with IYT above 78.52, confirms an upturn",
-"step": "Dow"
+"level": 508.55,
+"meaning": "30 Sep closing low: a close above with IYT above 78.52 confirms an upturn",
+"step": 1
 },
 {
 "symbol": "IYT",
-"level": "78.52",
-"meaning": "30 Sep closing low; a close back below puts the averages back in agreement on the downside",
-"step": "Dow"
+"level": 78.52,
+"meaning": "30 Sep closing low: a close below puts the averages back in agreement on the downside",
+"step": 1
 },
 {
 "symbol": "SPX500",
-"level": "7,427.36",
-"meaning": "Resistance; a close above would be the cash S&P's breakout",
-"step": "Wyckoff"
+"level": 7427.36,
+"meaning": "Resistance just above the live price",
+"step": 4
 },
 {
-"symbol": "DXY",
-"level": "106.65",
-"meaning": "Resistance; a close above extends the dollar uptrend, the one backdrop signal that is on",
-"step": "Macro"
+"symbol": "XAUUSD",
+"level": 3426.73,
+"meaning": "Spot gold support of the WEAK range",
+"step": 3
 },
 {
-"symbol": "GBPAUD",
-"level": "1.955",
-"meaning": "Support, 0.0035 below this morning's price in holiday-thin trade",
-"step": "Wyckoff"
+"symbol": "USDZAR",
+"level": 17.7197,
+"meaning": "Resistance the pair is sitting on",
+"step": 3
 },
 {
-"symbol": "US cash",
-"level": "20:00 SAST today",
-"meaning": "Christmas Eve early close (13:00 New York); closed Fri 25 Dec",
-"step": "Macro"
+"symbol": "US cash close",
+"level": "20:00 SAST",
+"meaning": "Early close on Christmas Eve; the close that scores today",
+"step": 4
 }
 ]

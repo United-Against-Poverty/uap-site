@@ -1,26 +1,26 @@
 [
 {
 "kind": "Ask yourself",
-"text": "NAS100 lost 27,747.08 for one close and then reclaimed it. Is that a back-up that held, or a breakout that still has to prove itself on January volume? Which bar would change your mind?"
+"text": "Spot gold was 3,661.42 at the London read and is 3,632.35 now, while TradingView shows DXY down 0.26%. If a weaker dollar cannot hold gold up, what is driving the selling, and does it fit the WEAK primary trend?"
 },
 {
 "kind": "Ask yourself",
-"text": "Spot gold rose 1.41% overnight while DXY moved only -0.03%. If the dollar did not drive it, what did, and does one overnight move in thin holiday trade say anything about a WEAK primary trend?"
+"text": "META rose 0.99% on the day a Dutch court halted its glasses sales, and NVDA rose 0.62% despite the Megaspeed charges report. When bad company news does not move a stock, is that strength, or just a thin holiday tape that tests nothing?"
 },
 {
 "kind": "Ask yourself",
-"text": "The truce headline lifted NVDA 4.36% and NAS100 1.22%, but GOOGL closed -0.17% and META -0.25%. What does it tell you when a rally is led by a few names?"
+"text": "BTCUSD is up 2.84% and NAS100 only 0.44% on the same truce headline. Which one is telling you more about risk appetite, and how would you check on a normal-volume day?"
 },
 {
 "kind": "Review",
-"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): it closed 23 Dec at 27,865.04, +0.02R, back above the trigger after 22 Dec's -0.19R. USDZAR pullback scenario (19 Nov): still open, needs a close below 16.98; the pair closed at 17.7924."
+"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): scored +0.02R on the 23 Dec close; live at about +0.10R (provisional, not scored). USDZAR pullback scenario (19 Nov): still open, needs a close below 16.98; the pair is at 17.7177."
 },
 {
 "kind": "Review",
-"text": "UAP Flex (scan of 23 Dec, applied at the London open): no change. The currency sleeve still holds AUDUSD short (-0.8%), NZDCAD short (-0.17%) and ZARJPY short (+1.11%). The month-end rotation is due on the 31 Dec close, and the scan's current picks are USDZAR long, CADCHF long and EURJPY short. Strongest currencies: USD, CAD, JPY. Weakest: EUR, CHF, ZAR. No stock is severely drained, and the stock sleeve stays the UAP10 through Q1 2027. The Flex index is at 106.32 against 108.41 for the UAP10 since 15 Dec."
+"text": "UAP Flex (scan of the 23 Dec close; this US-open run changes nothing): the currency sleeve holds AUDUSD short (-0.8%), NZDCAD short (-0.17%) and ZARJPY short (+1.11%); the month-end rotation is due on the 31 Dec close, and the scan's picks are USDZAR long, CADCHF long and EURJPY short. Strongest currencies USD, CAD, JPY; weakest EUR, CHF, ZAR. No stock is severely drained, no quarter-end swap (the stock sleeve stays the UAP10 through Q1 2027). The Flex index is 106.32 against 108.41 for the UAP10 since 15 Dec."
 },
 {
 "kind": "Data note",
-"text": "US30 and SPX500 23 Dec closes match dpa-AFX and Stocktwits (via TradingView). NAS100 (27,865.04) and DXY (106.37) are not web-cited. BLS hit its daily request limit on two tries, so payrolls, unemployment and CPI are missing today. Spot gold is from Twelve Data: its UTC-day close (3,610.49) is about 15 below TradingView's previous close (3,625.64 implied). Yahoo FX daily closes sit near the bar open, so FX 'now' moves can differ from TradingView. TradingView lists Cryptocurrency before US indices; the desk keeps its own order, same 23 symbols. TradingView article previews were readable (signed in)."
+"text": "US30 (50,106.46) and SPX500 (7,378.44) 23 Dec closes match The Motley Fool; NAS100 (27,865.04) and DXY (106.37) are not web-cited. Yahoo has no live DXY bar, so DXY's live figure is TradingView's (as reported). The Treasury has not published 24 Dec yields, so 5Y, 10Y and 30Y are filled from Cboe. BLS hit its daily request limit, so payrolls, unemployment and CPI are missing. Futures series end on their 23 Dec bar, so no live basis. Spot gold is from Twelve Data (UTC-day bars). Yahoo FX daily changes sit near the bar open, so FX moves are quoted from TradingView where noted. TradingView lists Cryptocurrency before US indices; same 23 symbols, the desk keeps its order. TradingView article previews were readable (signed in)."
 }
 ]
