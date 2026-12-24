@@ -1,50 +1,56 @@
 [
  {
-  "when": "23 Dec 10:00 SAST",
-  "source": "TradingView key facts (TradingView News, preview read)",
-  "headline": "Anthropic: Nasdaq 100 inclusion took effect Monday; reportedly weighing about $17 billion of debt to buy chips; state attorneys general file an AI safety suit",
-  "moves": "ANT closed 22 Dec at 137.85 (-7.17%), the first session after the index change; still 0.79 ATR above its 128.27 breakout level. Selling after an index-inclusion run-up is a likely cause, not a proven one."
+  "when": "24 Dec 10:00 SAST",
+  "source": "TradingView Key facts (GuruFocus, Benzinga, MarketBeat) via TradingView",
+  "headline": "ANT: four states sue to halt new frontier models; about 303M shares unlock on 5 Jan",
+  "moves": "ANT closed 23 Dec at 152.91 (+10.92%), 1.99 ATR above its 128.27 breakout. The unlock (about 22% of the float, as reported) is a supply risk for January, not a cause of yesterday's move."
  },
  {
-  "when": "23 Dec 10:00 SAST",
-  "source": "TradingView key facts (TradingView News, preview read)",
-  "headline": "ExxonMobil faces a Michigan antitrust suit while Mizuho upgrades and Scotiabank starts coverage, as reported",
-  "moves": "XOM +1.78% to 158.67 on 22 Dec, just above 156.67 support; the upgrade fits the gain better than the lawsuit."
+  "when": "24 Dec 09:45 SAST",
+  "source": "CNBC TV18 via TradingView",
+  "headline": "Gold and silver rise over 1% in Asian and Indian trade",
+  "moves": "XAUUSD 3,661.42 at 11:14 SAST, +1.41% from its 3,610.49 close, while DXY moved -0.03%, so almost none of it is dollar weakness. GOLDG2027 +1.5%."
  },
  {
-  "when": "23 Dec 08:36 SAST",
-  "source": "TradingView News (preview read)",
-  "headline": "Bitcoin rallies after Anthropic publishes research on quantum-resistant upgrades; about $340 million of shorts liquidated, as reported",
-  "moves": "BTCUSD closed 22 Dec at 47,983.52 (+6.67%); now 47,305.35 (-1.41% since the close), so the reported push above 49,000 has faded into London."
+  "when": "24 Dec 05:01 SAST",
+  "source": "Stocktwits via TradingView",
+  "headline": "Dow and S&P futures climb, Nasdaq futures slip overnight after the China truce",
+  "moves": "Since the close (metrics.json): YMH2027 +0.31%, ESH2027 +0.17%, NQH2027 +0.12%. The overnight Nasdaq dip the article reported had reversed by the London open."
  },
  {
-  "when": "23 Dec 08:35 SAST",
-  "source": "TradingView News (preview read)",
-  "headline": "NVIDIA falls 4.6% after S&P cuts its credit rating to AA- with a negative outlook, citing governance and export-control concerns",
-  "moves": "NVDA -4.6% to 134.93; NAS100 -1.33% to 27,528.26 and NQH2027 -1.29%, while US30 was -0.04% (AP): a chip-led drop, not a broad one."
+  "when": "24 Dec 04:32 SAST",
+  "source": "Moneycontrol via TradingView",
+  "headline": "Oil extends losses after Trump rules out immediate Iran action",
+  "moves": "XOM closed +0.32% against the S&P's +0.82%, so the energy name lagged the market by about half a point. A likely cause, not a proven one."
  },
  {
-  "when": "23 Dec 07:20 SAST",
-  "source": "Business Line via TradingView (preview read)",
-  "headline": "Gold quiet as markets wait for the last US inflation data of the year; spot near $3,599 at 05:42 SAST after Tuesday's lowest since 27 Nov, as reported",
-  "moves": "XAUUSD closed 22 Dec at 3,596.25 (-0.66%), WEAK; now 3,606.93 (+0.30% since the close). GOLDG2027 -0.79% on the day."
+  "when": "24 Dec 01:58 SAST",
+  "source": "Stocktwits via TradingView",
+  "headline": "US and China extend the Busan trade truce by six months, to 10 July",
+  "moves": "NVDA +4.36% and NAS100 +1.22% on 23 Dec. SPX500 +0.82% and US30 +0.65% (cited) rose less, so chips led. The truce was announced during the US session."
  },
  {
-  "when": "23 Dec 06:34 SAST",
-  "source": "Stocktwits via TradingView (preview read)",
-  "headline": "US futures edge lower overnight on the chip export-controls act (passed 331-0, awaiting the President's signature); Conference Board confidence 92.2, as reported; PCE due Wednesday",
-  "moves": "On the 22 Dec closes ESH2027 -0.42%, NQH2027 -1.29%, YMH2027 -0.07%; since then ESH2027 +0.04%, NQH2027 +0.04%, YMH2027 +0.14%, so the overnight dip has been recovered by the London open."
+  "when": "24 Dec 01:16 SAST",
+  "source": "CNBC TV18 via TradingView",
+  "headline": "Wall Street rallies despite a hot inflation print; the Dow closes above 50,000",
+  "moves": "US30 50,106.46 (+0.65%), SPX500 7,378.44 (+0.82%), ANT +10.92% after its worst two-day drop since listing (as reported)."
  },
  {
-  "when": "22 Dec, after the US close",
-  "source": "AP via Yahoo Finance",
-  "headline": "Wall Street's longest winning streak since October ends as chip stocks fall on the China chip bill",
-  "moves": "Cited closes: S&P 500 7,318.07 (-0.42%), Dow 49,781.23 (-0.04%), Nasdaq Composite -1.1%. Engine NAS100 -1.33%."
+  "when": "24 Dec 00:25 SAST",
+  "source": "Seeking Alpha via TradingView",
+  "headline": "Gold ticks higher despite a hotter-than-expected PCE reading",
+  "moves": "PCE 3.8% y/y against 3.7% expected and core 3.4% against 3.3% (as reported). US10Y closed at 5.03% (+0.2%), XAUUSD +0.40% and DXY +0.25% on the close: gold rose despite both."
  },
  {
-  "when": "23 Dec 10:18 SAST",
-  "source": "\u2014",
+  "when": "23 Dec 23:55 SAST",
+  "source": "Stocktwits via TradingView",
+  "headline": "SpaceX shorts lose about $700M after the Starship double catch and a report of a $250B Nvidia chip buy",
+  "moves": "SPCX +3.03% to 154.91, 1.03 ATR above its 147.60 breakout. The chip report (NYT, as reported) also fed NVDA's +4.36%."
+ },
+ {
+  "when": "—",
+  "source": "—",
   "headline": "No specific headline found",
-  "moves": "Since the close: USDZAR +0.56% to 17.8104 (provisionally above 17.7197 resistance), EURUSD -0.26%, GBPUSD -0.18%, GBPJPY -0.15% and DXY +0.15% (against its 21 Dec bar): a broadly firmer dollar into Core PCE. GBPJPY's drop is about the size of GBPUSD's, so it is pound weakness, not yen strength."
+  "moves": "GBPAUD -0.44% since the close: GBPUSD -0.29% and AUDUSD +0.18%, so roughly 60% pound weakness and 40% Aussie strength during the Sydney holiday. EURUSD -0.23% with Germany shut."
  }
 ]

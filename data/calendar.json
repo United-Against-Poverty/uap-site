@@ -17,7 +17,7 @@
 "impact": "High",
 "forecast": "0.2%",
 "previous": "0.3%",
-"status": "upcoming"
+"status": "past"
 },
 {
 "time": "2026-12-23 15:30 SAST",
@@ -27,7 +27,7 @@
 "impact": "High",
 "forecast": "4.3%",
 "previous": "4.3%",
-"status": "upcoming"
+"status": "past"
 },
 {
 "time": "2026-12-23 15:30 SAST",
@@ -37,17 +37,17 @@
 "impact": "Medium",
 "forecast": "1.9%",
 "previous": "1.9%",
-"status": "upcoming"
+"status": "past"
 },
 {
-"time": "2026-12-24 03:05 SAST",
-"utc": "2026-12-24T01:05:00Z",
+"time": "2026-12-24 05:44 SAST",
+"utc": "2026-12-24T03:44:00Z",
 "ccy": "JPY",
 "event": "BOJ Gov Ueda Speaks",
 "impact": "High",
 "forecast": "",
 "previous": "",
-"status": "upcoming"
+"status": "past"
 },
 {
 "time": "2026-12-24 (all day)",

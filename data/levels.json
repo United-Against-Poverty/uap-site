@@ -1,50 +1,50 @@
 [
 {
-"symbol": "IYT",
-"level": "78.52",
-"meaning": "30 Sep closing low; a close below re-confirms the Dow downtrend",
-"step": "Dow"
-},
-{
-"symbol": "DIA",
-"level": "508.55",
-"meaning": "30 Sep closing low; a close above with IYT holding ends the downtrend",
-"step": "Dow"
-},
-{
 "symbol": "NAS100",
 "level": "27,747.08",
-"meaning": "Resistance and the AR test trigger; a close above puts the breakout back on",
+"meaning": "AR high and breakout level; the open test needs closes above it",
 "step": "Wyckoff"
 },
 {
 "symbol": "NAS100",
 "level": "26,252.68",
-"meaning": "Invalid level of the open AR breakout test",
+"meaning": "The open test's invalid level (16 Dec close)",
+"step": "Decision"
+},
+{
+"symbol": "DIA",
+"level": "508.55",
+"meaning": "30 Sep closing low; a close above, with IYT above 78.52, confirms an upturn",
+"step": "Dow"
+},
+{
+"symbol": "IYT",
+"level": "78.52",
+"meaning": "30 Sep closing low; a close back below puts the averages back in agreement on the downside",
+"step": "Dow"
+},
+{
+"symbol": "SPX500",
+"level": "7,427.36",
+"meaning": "Resistance; a close above would be the cash S&P's breakout",
 "step": "Wyckoff"
 },
 {
-"symbol": "NVDA",
-"level": "124.50",
-"meaning": "Support held by the 11 Dec spring; a close below is markdown",
+"symbol": "DXY",
+"level": "106.65",
+"meaning": "Resistance; a close above extends the dollar uptrend, the one backdrop signal that is on",
+"step": "Macro"
+},
+{
+"symbol": "GBPAUD",
+"level": "1.955",
+"meaning": "Support, 0.0035 below this morning's price in holiday-thin trade",
 "step": "Wyckoff"
 },
 {
-"symbol": "USDZAR",
-"level": "17.7197",
-"meaning": "Resistance; now above it provisionally, needs a close",
-"step": "Wyckoff"
-},
-{
-"symbol": "XAUUSD",
-"level": "3,426.73",
-"meaning": "Spot support; the WEAK trend's next test",
-"step": "Wyckoff"
-},
-{
-"symbol": "USD Core PCE",
-"level": "15:30 SAST",
-"meaning": "Forecast 0.2% m/m, previous 0.3%: moves DXY, US10Y, NAS100, gold, USDZAR",
+"symbol": "US cash",
+"level": "20:00 SAST today",
+"meaning": "Christmas Eve early close (13:00 New York); closed Fri 25 Dec",
 "step": "Macro"
 }
 ]

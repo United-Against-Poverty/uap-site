@@ -1,26 +1,26 @@
 [
 {
 "kind": "Ask yourself",
-"text": "NAS100 fell 1.33% and the Dow 0.04% (cited). If Dow theory reads the industrial economy, is a chip-led selloff a reason to change your Dow view at all, or only your Wyckoff view of NAS100?"
+"text": "NAS100 lost 27,747.08 for one close and then reclaimed it. Is that a back-up that held, or a breakout that still has to prove itself on January volume? Which bar would change your mind?"
 },
 {
 "kind": "Ask yourself",
-"text": "Two headlines line up with 22 Dec's moves: the chip export bill plus S&P's NVIDIA downgrade (NVDA -4.6%, NQH2027 -1.29%), and ANT's first day after Nasdaq 100 inclusion (ANT -7.17%). For ANT, is the drop news, or the familiar pattern of buying into an index addition and selling the effective date? What would tell the two apart?"
+"text": "Spot gold rose 1.41% overnight while DXY moved only -0.03%. If the dollar did not drive it, what did, and does one overnight move in thin holiday trade say anything about a WEAK primary trend?"
+},
+{
+"kind": "Ask yourself",
+"text": "The truce headline lifted NVDA 4.36% and NAS100 1.22%, but GOOGL closed -0.17% and META -0.25%. What does it tell you when a rally is led by a few names?"
 },
 {
 "kind": "Review",
-"text": "NAS100 AR breakout test (logged 17 Dec): triggered 18 Dec at 27,826.76, closed 22 Dec at 27,528.26, at -0.19R; still live until a close under 26,252.68. USDZAR pullback test (19 Nov): still waiting for a close below 16.98; price is 17.7105, so the pullback never came. No new scenario: nothing genuinely new."
+"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): it closed 23 Dec at 27,865.04, +0.02R, back above the trigger after 22 Dec's -0.19R. USDZAR pullback scenario (19 Nov): still open, needs a close below 16.98; the pair closed at 17.7924."
 },
 {
 "kind": "Review",
-"text": "UAP Flex (22 Dec close, no change applied: not a month end and no held pair turned): currency pairs held AUDUSD short (-0.62%), NZDCAD short (0.00%) and ZARJPY short (+0.59%). Strongest currencies USD, CAD, JPY; weakest ZAR, AUD, CHF; the scan would pick USDZAR long, AUDCAD short and CHFJPY short at the 31 Dec rotation. No stock severely drained; no stock swap before 31 Mar 2027. Flex index 104.56 against UAP10 106.09: the currency sleeve (99.99) has lagged."
+"text": "UAP Flex (scan of 23 Dec, applied at the London open): no change. The currency sleeve still holds AUDUSD short (-0.8%), NZDCAD short (-0.17%) and ZARJPY short (+1.11%). The month-end rotation is due on the 31 Dec close, and the scan's current picks are USDZAR long, CADCHF long and EURJPY short. Strongest currencies: USD, CAD, JPY. Weakest: EUR, CHF, ZAR. No stock is severely drained, and the stock sleeve stays the UAP10 through Q1 2027. The Flex index is at 106.32 against 108.41 for the UAP10 since 15 Dec."
 },
 {
 "kind": "Data note",
-"text": "Yahoo left 22 Dec closes empty. Working copy of the engine only: NAS100 (^NDX 27,528.256 at 17:15 New York), DIA, IYT and the UAP10 filled from Yahoo's regularMarketPrice; TradingView's watchlist shows the same UAP10 closes. ^DJI and ^GSPC had no 22 Dec bar at all this run, so US30 and SPX500 trends and levels use the 21 Dec close; AP cites 22 Dec closes of 49,781.23 and 7,318.07 (SPX500 engine close differs by 0.42%, one day's move). DXY has no 22 Dec bar (21 Dec close shown); VIX is FRED's 21 Dec 17.0. YM and ES basis not compared. BLS: the first call hit the shared daily limit; a retry succeeded. Consumer confidence 92.2 is as reported, not checked against the Conference Board."
-},
-{
-"kind": "Data note",
-"text": "This refreshes the 09:04 SAST read of the same 22 Dec close and replaces its journal row. TradingView lists Cryptocurrency before US indices; same 23 symbols, and the desk keeps the engine's order. Spot gold is Twelve Data's UTC-day close, which can differ from TradingView's 17:00 New York close by a few dollars. UAP Flex prices NZDCAD at exactly its entry, so that Yahoo cross may be stale."
+"text": "US30 and SPX500 23 Dec closes match dpa-AFX and Stocktwits (via TradingView). NAS100 (27,865.04) and DXY (106.37) are not web-cited. BLS hit its daily request limit on two tries, so payrolls, unemployment and CPI are missing today. Spot gold is from Twelve Data: its UTC-day close (3,610.49) is about 15 below TradingView's previous close (3,625.64 implied). Yahoo FX daily closes sit near the bar open, so FX 'now' moves can differ from TradingView. TradingView lists Cryptocurrency before US indices; the desk keeps its own order, same 23 symbols. TradingView article previews were readable (signed in)."
 }
 ]
