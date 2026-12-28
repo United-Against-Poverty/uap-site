@@ -5,23 +5,23 @@
 "question": "Do the averages agree on the trend?",
 "verdict": "Not confirmed",
 "tone": "warn",
-"what_happened": "On the 24 Dec close the Industrials (DIA) were 504.53, 0.79% under their 30 Sep closing low of 508.55, while the Transports (IYT) were 80.62, 2.67% above their 78.52 low. US30 rose 0.86% to 50,539.15 on 233.7 million shares, about half the 436.8 million of 23 Dec.",
-"what_it_means": "The averages still disagree: Transports have held, Industrials have not reclaimed their low. No confirmed trend either way, so neither a Dow upturn nor a downturn is in play.",
-"lesson": "Volume confirms the trend. Dow theory asks that volume expand in the direction of the main move; a rally on half volume in a holiday session is a weak vote, whatever the point gain.",
-"watch": "A DIA close above 508.55 with IYT above 78.52 confirms an upturn; an IYT close below 78.52 puts the averages back in agreement on the downside.",
-"asof": "2026-12-24"
+"what_happened": "Live, the Industrials (DIA) are at 503.54, 0.99% under their 30 Sep closing low of 508.55, and the Transports (IYT) are at 80.72, 2.80% above their 78.52 low. IYT is up from 80.62 while DIA is down from 504.53, helped by UNP at +0.88%.",
+"what_it_means": "The averages still disagree and today widens the gap: the goods-movers rise while the Industrials slip. That is a non-confirmation in both directions, so no trend change is in play.",
+"lesson": "Divergence is information, not a signal. When Transports hold up on a day the Industrials fall, the selling is about something narrower than the whole economy; today that is chips.",
+"watch": "A DIA close above 508.55 with IYT above 78.52 confirms an upturn; an IYT close below 78.52 puts both averages back on the downside.",
+"asof": "2026-12-28"
 },
 {
 "step": 2,
 "lens": "Wyckoff",
 "question": "Is supply or demand in control at the key levels?",
-"verdict": "Breakout on trial",
+"verdict": "Breakout on the line",
 "tone": "warn",
-"what_happened": "NAS100 closed 28,003.51, 256.43 above the 27,747.08 AR high, and SPX500 closed 7,430.93, 3.57 above 7,427.36. Since then Trump said he would let the chip-export bill take effect on 1 Jan without signing it (Binance News via TradingView, 04:02 SAST) and Asian shares fell, Kospi -1.2% as reported (CNBC TV18 via TradingView). NQH2027 is down 1.28% to 27,909.50 against -0.23% for YMH2027, so the selling is concentrated in the chip-heavy Nasdaq, and NQ is back below its own 28,095.00 breakout.",
-"what_it_means": "A breakout that slips back below its level on the next full session is an upthrust: supply absorbing the buyers. The overnight futures point that way, but scoring waits for the cash close.",
-"lesson": "The jump across the creek (JAC) must be followed by a back-up that holds above the creek. A close back below the breakout level turns a sign of strength into an upthrust after distribution.",
-"watch": "NAS100 cash close tonight versus 27,747.08; NQH2027 versus 28,095.00.",
-"asof": "2026-12-24"
+"what_happened": "NAS100 opened at 27,814.03, fell to 27,651.71 (under the 27,747.08 breakout) and trades at 27,754.77, 7.69 points above it. SPX500 is 7,391.61, 35.75 under 7,427.36. NQH2027 is 28,028.25, under its own 28,095.00. NVDA fell to 137.71 and is back at 139.79, still -1.44%, after Trump said the chip-export bill will become law unsigned.",
+"what_it_means": "Supply came in at the breakout, as an upthrust would show, but buyers answered under the line, as a successful back-up would show. Both stories are alive; SPX500 and NQ have already slipped back, which tilts the evidence slightly towards supply.",
+"lesson": "A back-up to the creek is meant to look uncomfortable. The test is not whether price dips under the line during the day but where it closes, and whether the selling volume dries up on the dip.",
+"watch": "NAS100 cash close against 27,747.08 at 23:00 SAST; SPX500 against 7,427.36; NQH2027 against 28,095.00.",
+"asof": "2026-12-28"
 },
 {
 "step": 3,
@@ -29,22 +29,22 @@
 "question": "What is the backdrop?",
 "verdict": "Mixed, 1 of 3",
 "tone": "warn",
-"what_happened": "One of three signals is on: DXY closed 106.06 above a rising 50-day line (now 106.383, +0.30%); the 10Y at 5.04% is not rising; the VIX closed 14.82, under 20. The 10Y real yield is 2.87%, up 14bp in 20 days; the 2s10s curve is +19bp. BLS: November payrolls -6k (preliminary), unemployment 4.0%, CPI 3.7% y/y and -0.1% m/m, hourly earnings +3.0% y/y. The high-yield spread is 3.55% (FRED, 23 Dec). Overnight, gold fell 1.09% to 3,597.08 as the dollar firmed, and the yen weakened: GBPJPY is +0.23% on TradingView against GBPUSD -0.30% (Yahoo: +0.68% and +0.06%, from a different cut-off), so on either source the move is yen weakness (yen on intervention watch, Moneycontrol via TradingView).",
-"what_it_means": "Rising real yields and a firm dollar press on gold and the euro; low VIX says equity risk is not yet priced. The backdrop does not lean hard either way, so stock setups need their own evidence.",
-"lesson": "Real yields are the price of holding gold: when the 10Y real yield climbs 14bp in a month, a metal that pays nothing has to fall to compete, which is the pattern gold has followed.",
-"watch": "FOMC minutes Wed 30 Dec 21:00 SAST (no forecast; moves DXY, US10Y, XAUUSD, the indices). Bank holidays: UK today (thin GBP pairs), Japan, Germany and Australia on 31 Dec, and almost every market on 1 Jan.",
-"asof": "2026-12-24"
+"what_happened": "One of three signals is on: DXY 106.397 above a rising 50-day line; the 10Y at 5.019% is not rising; the VIX is 16.34, up from 14.82 but below 20 and off this morning's 17.29 high. The 10Y real yield was 2.87% on 24 Dec, up 14bp in 20 days; 2s10s +19bp. Today's data: the November goods deficit widened to 162.7 billion dollars from 149.7 billion (Census), and the Dallas Fed business index fell to -1.9 from 6.8 while its production index jumped to 20.2 from 4.4 (Dallas Fed). BLS: November payrolls -6k (preliminary), unemployment 4.0%, CPI 3.7% y/y and -0.1% m/m, hourly earnings +3.0% y/y.",
+"what_it_means": "The market took a military strike without panic: volatility rose but is fading, and gold fell. A firm dollar and a high real yield still press on gold and the euro. The mixed Dallas Fed report gives no clean growth signal.",
+"lesson": "A safe haven is judged by behaviour. On a real scare, gold, bonds and the yen should all rise; today bonds are slightly up, gold and the yen are down, and only the dollar is clearly bid. That is dollar strength, not fear.",
+"watch": "FOMC minutes Wed 30 Dec 21:00 SAST (no forecast given; moves DXY, US10Y, XAUUSD and the indices). Bank holidays: UK today (thin GBP pairs); Japan, Germany and Australia on 31 Dec; almost every market on 1 Jan.",
+"asof": "2026-12-28"
 },
 {
 "step": 4,
 "lens": "Decision",
 "question": "What, if anything, to do?",
-"verdict": "Nothing new",
+"verdict": "Nothing to do",
 "tone": "ok",
-"what_happened": "This is the same 24 Dec close as Saturday's read. The NAS100 AR breakout test stays open at +0.11R; the USDZAR pullback scenario waits for a close below 16.98 (close 17.78). No new scenario: nothing genuinely new on a closing basis.",
-"what_it_means": "Nothing to do before tonight's close. The one live question is whether NAS100 holds 27,747.08; a close below it is the upthrust warning, a close below 26,252.68 invalidates the test.",
-"lesson": "A logged scenario is managed on closes, not on overnight futures: the plan already says where it is wrong, so the pre-open drop is information, not an instruction.",
+"what_happened": "The NAS100 AR breakout test (entry 27,826.76, invalid 26,252.68) is at about -0.05R live, from +0.11R on the 24 Dec close. The USDZAR pullback scenario waits for a close below 16.98 (now 17.84). Nothing genuinely new has closed since this morning's read, so no scenario was logged.",
+"what_it_means": "With price 7.69 points from the line and hours left, any decision now would be a guess on a coin toss. A close under 27,747.08 is a warning, not an exit; the plan's exit is a close under 26,252.68.",
+"lesson": "Separate the warning level from the invalidation level. 27,747.08 tells you whether the idea is working; 26,252.68 tells you it is wrong. Mixing them up turns every dip into an exit.",
 "watch": "NAS100 27,747.08 and 26,252.68; SPX500 7,427.36; DIA 508.55.",
-"asof": "2026-12-24"
+"asof": "2026-12-28"
 }
 ]

@@ -20,6 +20,16 @@
 "status": "upcoming"
 },
 {
+"time": "2026-12-28 16:30 SAST",
+"utc": "2026-12-28T14:30:00Z",
+"ccy": "USD",
+"event": "President Trump Speaks",
+"impact": "Medium",
+"forecast": "",
+"previous": "",
+"status": "past"
+},
+{
 "time": "2026-12-30 21:00 SAST",
 "utc": "2026-12-30T19:00:00Z",
 "ccy": "USD",
