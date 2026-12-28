@@ -1,26 +1,22 @@
 [
 {
-"kind": "Ask yourself",
-"text": "Spot gold was 3,661.42 at the London read and is 3,632.35 now, while TradingView shows DXY down 0.26%. If a weaker dollar cannot hold gold up, what is driving the selling, and does it fit the WEAK primary trend?"
-},
-{
-"kind": "Ask yourself",
-"text": "META rose 0.99% on the day a Dutch court halted its glasses sales, and NVDA rose 0.62% despite the Megaspeed charges report. When bad company news does not move a stock, is that strength, or just a thin holiday tape that tests nothing?"
-},
-{
-"kind": "Ask yourself",
-"text": "BTCUSD is up 2.84% and NAS100 only 0.44% on the same truce headline. Which one is telling you more about risk appetite, and how would you check on a normal-volume day?"
+"kind": "Review",
+"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): the 24 Dec close of 28,003.51 puts it at +0.11R, up from +0.02R on 23 Dec. It held through a half day; scored on completed closes only."
 },
 {
 "kind": "Review",
-"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): scored +0.02R on the 23 Dec close; live at about +0.10R (provisional, not scored). USDZAR pullback scenario (19 Nov): still open, needs a close below 16.98; the pair is at 17.7177."
+"text": "UAP Flex (24 Dec close): currency sleeve holds AUDUSD short, NZDCAD short and ZARJPY short since 15 Dec, with no rotation until the 31 Dec month end; the scan's month-end picks are USDZAR long, CADCHF long and EURJPY short. Strongest currencies USD, CAD, JPY; weakest EUR, CHF, ZAR. No UAP10 stock is drained, and no stock swap is due before the 31 Mar 2027 quarter end. Flex index 106.97 against UAP10 109.29: the currency sleeve (100.02) is the drag."
 },
 {
-"kind": "Review",
-"text": "UAP Flex (scan of the 23 Dec close; this US-open run changes nothing): the currency sleeve holds AUDUSD short (-0.8%), NZDCAD short (-0.17%) and ZARJPY short (+1.11%); the month-end rotation is due on the 31 Dec close, and the scan's picks are USDZAR long, CADCHF long and EURJPY short. Strongest currencies USD, CAD, JPY; weakest EUR, CHF, ZAR. No stock is severely drained, no quarter-end swap (the stock sleeve stays the UAP10 through Q1 2027). The Flex index is 106.32 against 108.41 for the UAP10 since 15 Dec."
+"kind": "Ask yourself",
+"text": "The Dow, S&P 500 and Nasdaq all rose on the extended US-China truce (investingLive), then China threatened retaliation over the chip bill (Benzinga via TradingView) while every US market was shut. Which of the two headlines does a breakout made on half volume really rest on?"
+},
+{
+"kind": "Ask yourself",
+"text": "GBPJPY is up 0.46% since the close and GBPUSD 0.36%: if the Tokyo CPI headline were driving the yen, which way should GBPJPY have moved, and what does that tell you about attributing moves on a holiday?"
 },
 {
 "kind": "Data note",
-"text": "US30 (50,106.46) and SPX500 (7,378.44) 23 Dec closes match The Motley Fool; NAS100 (27,865.04) and DXY (106.37) are not web-cited. Yahoo has no live DXY bar, so DXY's live figure is TradingView's (as reported). The Treasury has not published 24 Dec yields, so 5Y, 10Y and 30Y are filled from Cboe. BLS hit its daily request limit, so payrolls, unemployment and CPI are missing. Futures series end on their 23 Dec bar, so no live basis. Spot gold is from Twelve Data (UTC-day bars). Yahoo FX daily changes sit near the bar open, so FX moves are quoted from TradingView where noted. TradingView lists Cryptocurrency before US indices; same 23 symbols, the desk keeps its order. TradingView article previews were readable (signed in)."
+"text": "This run fired at 16:13 SAST Sat 26 Dec, about 24 hours late (it was scheduled for 16:30 SAST Fri 25 Dec, Christmas Day), and no read was published for the 24 Dec close before it. BLS hit its daily request limit twice, so there are no new payrolls, unemployment or CPI figures. US30 and SPX500 closes match AP; NAS100 matches investingLive's 28,011.60 within 0.03%; the DXY close is not web-cited. The engine read the blank Dow-reference highs (0) in levels.json as real levels and called the Dow UP CONFIRMED; the run dropped those fields and rebuilt (NOT CONFIRMED). The engine was not changed. TradingView lists Cryptocurrency before US indices, the same 23 symbols. Yahoo's FX closes are taken at their own cut-off, so 'since the close' FX moves are approximate. Spot gold is Twelve Data (UTC day); Forex Factory's next-week calendar is not out."
 }
 ]

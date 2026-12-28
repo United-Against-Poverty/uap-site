@@ -1,10 +1,44 @@
 [
- {"when": "24 Dec 16:33 SAST", "source": "Seeking Alpha via TradingView", "headline": "LeBron James confirms his lifetime Nike deal and sells out of a rival basketball league", "moves": "NKE 33.04 (+0.08%) live, against NAS100 +0.44%: no lift, just a steadier tape a fraction above its 32.89 support."},
- {"when": "24 Dec 15:37 SAST", "source": "dpa-AFX via TradingView", "headline": "Crypto gains extend as the US-China truce lifts sentiment", "moves": "BTCUSD 48,335.39 (+2.84%) live, about 2.4 points more than NAS100's +0.44%, so most of the move is crypto-specific; dpa-AFX gives a 24-hour range of 46,096 to 48,697 (as reported)."},
- {"when": "24 Dec 15:27 SAST", "source": "Stocktwits via TradingView", "headline": "Dutch court orders Meta to halt smart-glasses sales in the Netherlands", "moves": "META 737.45 (+0.99%) live, more than NAS100's +0.44%: the ruling (penalties from 18 Jan, capped at EUR 10M, as reported) is not moving the stock."},
- {"when": "24 Dec 15:04 SAST", "source": "dpa-AFX via TradingView", "headline": "Mildly positive mood in global markets on the truce; sticky US inflation and chip curbs cap gains", "moves": "US30 +0.39%, SPX500 +0.36%, NAS100 +0.44% live (metrics.json); the 10Y is 5.019% (-0.22%), so lower yields help a little. Provisional until the 20:00 SAST close."},
- {"when": "24 Dec 14:20 SAST", "source": "GuruFocus via TradingView", "headline": "Stifel raises its SpaceX target to 225 from 190 after the Starship double catch", "moves": "SPCX 155.70 (+0.51%) live, only about 0.1 point ahead of NAS100, so the target raise adds little beyond the market today."},
- {"when": "24 Dec 14:02 SAST", "source": "dpa-AFX (citing Bloomberg) via TradingView", "headline": "Goldman Sachs reported to buy a controlling stake in South Korea's Tmap Mobility", "moves": "GS 818.83 (+0.39%) live, exactly the Dow's +0.39%: no stock-specific reaction to the reported deal."},
- {"when": "24 Dec 13:08 SAST", "source": "Stocktwits (citing Reuters) via TradingView", "headline": "Singapore to charge former Nvidia customer Megaspeed in the chip-diversion case", "moves": "NVDA 141.69 (+0.62%) live, ahead of NAS100's +0.44%: no visible damage from the report."},
- {"when": "—", "source": "—", "headline": "No specific headline found", "moves": "XAUUSD 3,632.35, down from 3,661.42 at the London read while DXY is -0.26% (TradingView, 16:36 SAST, as reported), so the dollar does not explain the fade. USDZAR -0.42% against the dollar's -0.26%: about 40% of the rand gain is rand-specific. GBPJPY +0.33% versus GBPUSD +0.29% (TradingView, as reported): nearly all pound against the dollar, the yen is flat."}
+ {
+  "when": "26 Dec 10:00 SAST",
+  "source": "TradingView key facts (summary of TradingView and Binance News) via TradingView",
+  "headline": "ANT joins the Nasdaq-100 and reports $895.4 billion of future commitments, mostly compute",
+  "moves": "ANT closed 24 Dec at 157.05 (+2.71%), the best UAP10 move and 2.43 ATR over its 128.27 breakout; the summary is dated 26 Dec, so the link to the 24 Dec move is likely, not proven. Untested by a session since."
+ },
+ {
+  "when": "26 Dec 04:17 SAST",
+  "source": "Benzinga via TradingView",
+  "headline": "China's commerce ministry warns of supply-chain disruption and vows to retaliate if the US chip export bill takes effect",
+  "moves": "No US market has traded since: NVDA (141.83, +0.72% on 24 Dec), NAS100 (28,003.51) and NQH2027 meet it first on Mon 28 Dec. BTCUSD is +0.41% since the close, so no risk-off yet in what does trade."
+ },
+ {
+  "when": "25 Dec 22:23 SAST",
+  "source": "Bloomingbit (citing Cointelegraph) via TradingView",
+  "headline": "Tokyo core CPI 3.1% y/y, an 18-month high, as reported, lifting odds of another BoJ hike",
+  "moves": "GBPJPY +0.46% since the 24 Dec close, GBPUSD +0.36%: about four fifths of the GBPJPY move is sterling against the dollar, so the yen barely reacted in holiday trade. Figure not checked against Japan's statistics bureau."
+ },
+ {
+  "when": "25 Dec 18:27 SAST",
+  "source": "Bloomingbit (citing Cointelegraph) via TradingView",
+  "headline": "Bitcoin back above $50,000 for the first time in two weeks after a large options expiry",
+  "moves": "BTCUSD closed 24 Dec at 49,187.5 (+4.66%) and is 49,389.3 now (+0.41%), still MIXED in a primary downtrend inside 42,477.93 to 81,079.79."
+ },
+ {
+  "when": "24 Dec after the 20:00 SAST close",
+  "source": "AP via La Nacion",
+  "headline": "US stocks close higher in the Christmas Eve half session",
+  "moves": "US30 50,539.15 (+0.86%), SPX500 7,430.93 (+0.71%), 3.57 points above 7,427.36; NAS100 +0.50% to 28,003.51 (engine). The Dow traded 233.7 million shares, about half of 23 Dec."
+ },
+ {
+  "when": "24 Dec after the close",
+  "source": "investingLive (web)",
+  "headline": "Santa-rally start as the US-China truce is extended six months to 10 Jul 2027, as reported; all 11 S&P sectors rise",
+  "moves": "GOOGL +1.21%, META +0.91%, NVDA +0.72%, TSLA -0.13% (the only Magnificent Seven decliner); the breadth fits a broad relief bid rather than a chip story."
+ },
+ {
+  "when": "—",
+  "source": "—",
+  "headline": "No specific headline found",
+  "moves": "DXY -0.29% to 106.06 on 24 Dec; EURUSD +0.28% and AUDUSD +0.35% since the close; GBPAUD -0.33% on 24 Dec with Australia on holiday; USDZAR -0.26% since the close but still above 17.7197."
+ }
 ]

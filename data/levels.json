@@ -2,14 +2,20 @@
 {
 "symbol": "NAS100",
 "level": 27747.08,
-"meaning": "AR high: a close above keeps the breakout test alive",
+"meaning": "AR high: a close below turns the breakout into an upthrust",
 "step": 2
 },
 {
 "symbol": "NAS100",
 "level": 26252.68,
-"meaning": "Invalidation of the AR breakout test (16 Dec close)",
+"meaning": "Invalidation of the AR breakout test",
 "step": 4
+},
+{
+"symbol": "SPX500",
+"level": 7427.36,
+"meaning": "Resistance it closed 3.57 points above: needs a second close",
+"step": 2
 },
 {
 "symbol": "DIA",
@@ -24,27 +30,21 @@
 "step": 1
 },
 {
-"symbol": "SPX500",
-"level": 7427.36,
-"meaning": "Resistance just above the live price",
-"step": 4
-},
-{
-"symbol": "XAUUSD",
-"level": 3426.73,
-"meaning": "Spot gold support of the WEAK range",
-"step": 3
-},
-{
 "symbol": "USDZAR",
 "level": 17.7197,
-"meaning": "Resistance the pair is sitting on",
+"meaning": "Breakout level the pair is just above",
 "step": 3
 },
 {
-"symbol": "US cash close",
-"level": "20:00 SAST",
-"meaning": "Early close on Christmas Eve; the close that scores today",
+"symbol": "GBPUSD",
+"level": 1.2723,
+"meaning": "Support 0.0027 under the 24 Dec close",
+"step": 3
+},
+{
+"symbol": "US cash open",
+"level": "Mon 28 Dec 16:30 SAST",
+"meaning": "First full session after Christmas; first test of the chip-bill news",
 "step": 4
 }
 ]
