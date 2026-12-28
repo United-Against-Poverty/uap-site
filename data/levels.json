@@ -12,6 +12,12 @@
 "step": 4
 },
 {
+"symbol": "NQH2027",
+"level": 28095.0,
+"meaning": "Futures breakout level, already lost overnight (provisional)",
+"step": 2
+},
+{
 "symbol": "SPX500",
 "level": 7427.36,
 "meaning": "Resistance it closed 3.57 points above: needs a second close",
@@ -24,27 +30,21 @@
 "step": 1
 },
 {
-"symbol": "IYT",
-"level": 78.52,
-"meaning": "30 Sep closing low: a close below puts the averages back in agreement on the downside",
-"step": 1
+"symbol": "XAUUSD",
+"level": 3426.73,
+"meaning": "Spot support under a falling gold, now 3,597.08",
+"step": 3
 },
 {
 "symbol": "USDZAR",
 "level": 17.7197,
-"meaning": "Breakout level the pair is just above",
+"meaning": "Breakout level the pair trades above",
 "step": 3
 },
 {
-"symbol": "GBPUSD",
-"level": 1.2723,
-"meaning": "Support 0.0027 under the 24 Dec close",
+"symbol": "FOMC minutes",
+"level": "Wed 30 Dec 21:00 SAST",
+"meaning": "First Fed read of the week; moves DXY, US10Y and gold",
 "step": 3
-},
-{
-"symbol": "US cash open",
-"level": "Mon 28 Dec 16:30 SAST",
-"meaning": "First full session after Christmas; first test of the chip-bill news",
-"step": 4
 }
 ]

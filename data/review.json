@@ -1,22 +1,22 @@
 [
 {
 "kind": "Review",
-"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): the 24 Dec close of 28,003.51 puts it at +0.11R, up from +0.02R on 23 Dec. It held through a half day; scored on completed closes only."
+"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): still +0.11R on the 24 Dec close of 28,003.51, the last completed close. NQH2027 is 1.28% lower this morning, but scoring uses completed cash closes only; tonight's close is the first full-session test. USDZAR pullback (logged 19 Nov) is still waiting for a close below 16.98."
 },
 {
 "kind": "Review",
-"text": "UAP Flex (24 Dec close): currency sleeve holds AUDUSD short, NZDCAD short and ZARJPY short since 15 Dec, with no rotation until the 31 Dec month end; the scan's month-end picks are USDZAR long, CADCHF long and EURJPY short. Strongest currencies USD, CAD, JPY; weakest EUR, CHF, ZAR. No UAP10 stock is drained, and no stock swap is due before the 31 Mar 2027 quarter end. Flex index 106.97 against UAP10 109.29: the currency sleeve (100.02) is the drag."
+"text": "UAP Flex (24 Dec close, scan re-run): the currency sleeve holds AUDUSD short (-0.77%), NZDCAD short (-0.10%) and ZARJPY short (+0.93%) since 15 Dec; none turned against us enough for an early rotation, so the next rotation is the 31 Dec month end, where the scan picks USDZAR long, CADCHF long and EURJPY short. Strongest currencies USD, CAD, JPY; weakest ZAR, CHF, EUR. No UAP10 stock is drained and no swap is due before the 31 Mar 2027 quarter end. Flex index 106.97 against UAP10 109.29: the currency sleeve (100.02) is the drag."
 },
 {
 "kind": "Ask yourself",
-"text": "The Dow, S&P 500 and Nasdaq all rose on the extended US-China truce (investingLive), then China threatened retaliation over the chip bill (Benzinga via TradingView) while every US market was shut. Which of the two headlines does a breakout made on half volume really rest on?"
+"text": "NQH2027 is down 1.28% and YMH2027 only 0.23% since the close: if the chip-export law is the cause, which UAP10 names should feel it most tonight, and what would it mean if NVDA held 141.83 anyway?"
 },
 {
 "kind": "Ask yourself",
-"text": "GBPJPY is up 0.46% since the close and GBPUSD 0.36%: if the Tokyo CPI headline were driving the yen, which way should GBPJPY have moved, and what does that tell you about attributing moves on a holiday?"
+"text": "GBPJPY is up 0.68% since the close while GBPUSD is up 0.06%, on a London holiday: is that a yen story or a thin-market story, and what would you need to see after Tokyo's 31 Dec holiday to tell?"
 },
 {
 "kind": "Data note",
-"text": "This run fired at 16:13 SAST Sat 26 Dec, about 24 hours late (it was scheduled for 16:30 SAST Fri 25 Dec, Christmas Day), and no read was published for the 24 Dec close before it. BLS hit its daily request limit twice, so there are no new payrolls, unemployment or CPI figures. US30 and SPX500 closes match AP; NAS100 matches investingLive's 28,011.60 within 0.03%; the DXY close is not web-cited. The engine read the blank Dow-reference highs (0) in levels.json as real levels and called the Dow UP CONFIRMED; the run dropped those fields and rebuilt (NOT CONFIRMED). The engine was not changed. TradingView lists Cryptocurrency before US indices, the same 23 symbols. Yahoo's FX closes are taken at their own cut-off, so 'since the close' FX moves are approximate. Spot gold is Twelve Data (UTC day); Forex Factory's next-week calendar is not out."
+"text": "Same 24 Dec close as the Sat 26 Dec read; no new scenario. BLS's first call hit the shared daily limit; the retry succeeded (November figures). US30 50,539.15 and SPX500 7,430.93 match cited closes (Financefeeds, Kalkine); NAS100 and DXY closes are the engine's Yahoo closes, not web-cited exactly. TradingView lists Cryptocurrency before US indices; the same 23 symbols. Yahoo FX closes are taken at their own cut-off, so 'since the close' FX moves are approximate; Moneycontrol's EURUSD 1.0705 is as reported and above Yahoo's 1.0679. Spot gold is Twelve Data (UTC day); live spot gold-api.com 3,597.08 agrees with Swissquote 3,600.49. TradingView news previews were readable; Forex Factory's next-week calendar is not out; FOMC minutes carry no forecast. Running the public step a second time (for BLS) replaced the Yahoo VIX file with FRED's, which ends 23 Dec (15.68); the run pinned the Yahoo ^VIX 24 Dec close of 14.82 in levels.json and rebuilt."
 }
 ]

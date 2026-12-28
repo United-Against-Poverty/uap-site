@@ -1,67 +1,7 @@
 [
 {
-"time": "2026-12-22 17:00 SAST",
-"utc": "2026-12-22T15:00:00Z",
-"ccy": "USD",
-"event": "CB Consumer Confidence",
-"impact": "Medium",
-"forecast": "101.6",
-"previous": "103.3",
-"status": "past"
-},
-{
-"time": "2026-12-23 15:30 SAST",
-"utc": "2026-12-23T13:30:00Z",
-"ccy": "USD",
-"event": "Core PCE Price Index m/m",
-"impact": "High",
-"forecast": "0.2%",
-"previous": "0.3%",
-"status": "past"
-},
-{
-"time": "2026-12-23 15:30 SAST",
-"utc": "2026-12-23T13:30:00Z",
-"ccy": "USD",
-"event": "Final GDP q/q",
-"impact": "High",
-"forecast": "4.3%",
-"previous": "4.3%",
-"status": "past"
-},
-{
-"time": "2026-12-23 15:30 SAST",
-"utc": "2026-12-23T13:30:00Z",
-"ccy": "USD",
-"event": "Final GDP Price Index q/q",
-"impact": "Medium",
-"forecast": "1.9%",
-"previous": "1.9%",
-"status": "past"
-},
-{
-"time": "2026-12-24 05:44 SAST",
-"utc": "2026-12-24T03:44:00Z",
-"ccy": "JPY",
-"event": "BOJ Gov Ueda Speaks",
-"impact": "High",
-"forecast": "",
-"previous": "",
-"status": "past"
-},
-{
-"time": "2026-12-24 (all day)",
-"utc": "2026-12-24T07:02:00Z",
-"ccy": "EUR",
-"event": "German Bank Holiday",
-"impact": "Holiday",
-"forecast": "",
-"previous": "",
-"status": "past"
-},
-{
-"time": "2026-12-24 (all day)",
-"utc": "2026-12-24T21:00:00Z",
+"time": "2026-12-27 (all day)",
+"utc": "2026-12-27T21:00:00Z",
 "ccy": "AUD",
 "event": "Bank Holiday",
 "impact": "Holiday",
@@ -70,53 +10,123 @@
 "status": "past"
 },
 {
-"time": "2026-12-25 (all day)",
-"utc": "2026-12-25T07:01:00Z",
-"ccy": "EUR",
-"event": "French Bank Holiday",
-"impact": "Holiday",
-"forecast": "",
-"previous": "",
-"status": "past"
-},
-{
-"time": "2026-12-25 (all day)",
-"utc": "2026-12-25T07:02:00Z",
-"ccy": "EUR",
-"event": "German Bank Holiday",
-"impact": "Holiday",
-"forecast": "",
-"previous": "",
-"status": "past"
-},
-{
-"time": "2026-12-25 (all day)",
-"utc": "2026-12-25T07:03:00Z",
-"ccy": "EUR",
-"event": "Italian Bank Holiday",
-"impact": "Holiday",
-"forecast": "",
-"previous": "",
-"status": "past"
-},
-{
-"time": "2026-12-25 (all day)",
-"utc": "2026-12-25T08:00:00Z",
+"time": "2026-12-28 (all day)",
+"utc": "2026-12-28T08:00:00Z",
 "ccy": "GBP",
 "event": "Bank Holiday",
 "impact": "Holiday",
 "forecast": "",
 "previous": "",
-"status": "past"
+"status": "upcoming"
 },
 {
-"time": "2026-12-25 (all day)",
-"utc": "2026-12-25T13:00:00Z",
+"time": "2026-12-30 21:00 SAST",
+"utc": "2026-12-30T19:00:00Z",
+"ccy": "USD",
+"event": "FOMC Meeting Minutes",
+"impact": "High",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2026-12-31 (all day)",
+"utc": "2026-12-31T00:00:00Z",
+"ccy": "JPY",
+"event": "Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2026-12-31 (all day)",
+"utc": "2026-12-31T07:02:00Z",
+"ccy": "EUR",
+"event": "German Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2026-12-31 (all day)",
+"utc": "2026-12-31T21:00:00Z",
+"ccy": "AUD",
+"event": "Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2027-01-01 (all day)",
+"utc": "2027-01-01T00:00:00Z",
+"ccy": "JPY",
+"event": "Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2027-01-01 (all day)",
+"utc": "2027-01-01T00:01:00Z",
+"ccy": "CNY",
+"event": "Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2027-01-01 (all day)",
+"utc": "2027-01-01T07:01:00Z",
+"ccy": "EUR",
+"event": "French Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2027-01-01 (all day)",
+"utc": "2027-01-01T07:02:00Z",
+"ccy": "EUR",
+"event": "German Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2027-01-01 (all day)",
+"utc": "2027-01-01T07:03:00Z",
+"ccy": "EUR",
+"event": "Italian Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2027-01-01 (all day)",
+"utc": "2027-01-01T08:00:00Z",
+"ccy": "GBP",
+"event": "Bank Holiday",
+"impact": "Holiday",
+"forecast": "",
+"previous": "",
+"status": "upcoming"
+},
+{
+"time": "2027-01-01 (all day)",
+"utc": "2027-01-01T13:00:00Z",
 "ccy": "USD",
 "event": "Bank Holiday",
 "impact": "Holiday",
 "forecast": "",
 "previous": "",
-"status": "past"
+"status": "upcoming"
 }
 ]

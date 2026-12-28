@@ -1,21 +1,21 @@
 [
 {
 "asof": "2026-12-24",
-"headline": "US open run, fired late at 16:13 SAST Sat 26 Dec (it was due on Christmas Day, when US markets were shut): London and New York are closed for the weekend and only FX and crypto trade, thinly, so this is the close-based read of the Thu 24 Dec early close. That close kept NAS100 above its 27,747.08 breakout at 28,003.51 and lifted SPX500 a hair over 7,427.36, but the backdrop stays MIXED and the Dow signal NOT CONFIRMED; next US session Mon 28 Dec.",
+"headline": "London open read, 10:14 SAST Mon 28 Dec: London is shut for the UK Boxing Day substitute bank holiday, Europe and Asia are trading, and the US cash session is closed (it opens at 16:30 SAST); read of the Thu 24 Dec early close. That close left NAS100 256.43 points above its 27,747.08 breakout and SPX500 3.57 points above 7,427.36, but the backdrop is MIXED, the Dow signal NOT CONFIRMED, and Nasdaq futures are 1.28% lower since then after Trump let the chip-export bill become law without his signature.",
 "backdrop": "MIXED",
 "vix": 14.82,
 "dollar_up": true,
 "yield10_up": false,
 "vix_above_20": false,
 "dow": "NOT CONFIRMED",
-"prepared": "2026-12-26 16:13 SAST",
-"generated": "2026-12-26 16:13 SAST",
+"prepared": "2026-12-28 10:18 SAST",
+"generated": "2026-12-28 10:18 SAST",
 "us_cash": "closed",
 "last_close": "2026-12-24",
-"basis": "last cash close 2026-12-24 (biggest weight); 'now' shows moves since, as of 2026-12-26 16:13 SAST",
-"lesson": "A breakout on a half-day close is a vote cast by a small room: NAS100 held 27,747.08 on Christmas Eve on about half the Dow's normal volume (233.7 million shares vs 436.8 million the day before), so Monday's full session is the real test.",
-"top_setup": "nothing new: the NAS100 AR breakout test (entry 27,826.76, invalid 26,252.68) stays open at +0.11R on the 24 Dec close of 28,003.51; nothing else lines up the backdrop, the primary trend and risk.",
-"biggest_risk": "China says it will retaliate if the US chip export bill takes effect (Benzinga via TradingView, 26 Dec); no US market has traded since, so NVDA, NAS100 and the 27,747.08 breakout meet that news for the first time on Monday.",
+"basis": "last cash close 2026-12-24 (biggest weight); 'now' shows moves since, as of 2026-12-28 10:18 SAST",
+"lesson": "A breakout is only as good as the next full session: NAS100 closed 256.43 points above 27,747.08 on a half day, Nasdaq futures are already 1.28% lower on the chip-export law, and tonight's cash close decides whether 24 Dec was a breakout or an upthrust.",
+"top_setup": "nothing new: the NAS100 AR breakout test (entry 27,826.76, invalid 26,252.68) stays open at +0.11R on the 24 Dec close of 28,003.51; tonight's close against 27,747.08 is the test.",
+"biggest_risk": "The Export Controls Modernization Act takes effect on 1 Jan after Trump declined to sign or veto it (Binance News via TradingView, 04:02 SAST), and China has threatened countermeasures (Stocktwits via TradingView); NVDA and NAS100 meet that in a full session for the first time tonight.",
 "us_holiday": "",
 "us_early_close": "",
 "us_next_holiday": "2027-01-01",
@@ -23,6 +23,6 @@
 "test_phase": "practice",
 "test_session": null,
 "test_sessions": 251,
-"test_days_to_start": 6
+"test_days_to_start": 4
 }
 ]
