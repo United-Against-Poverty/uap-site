@@ -1,10 +1,50 @@
 [
-{"when":"2026-12-28 10:08 SAST","source":"Seeking Alpha via TradingView","headline":"Singapore charges Megaspeed in Nvidia chip-smuggling case","moves":"NVDA has not traded since its 141.83 close; with the chip-export law, a second China-related headline for tonight's open. NQH2027 -1.28% since the close."},
-{"when":"2026-12-28 09:01 SAST","source":"The Block via TradingView","headline":"Mt. Gox moves about 34,358 BTC to new wallets after a six-month pause (as reported)","moves":"BTCUSD 47,934.31, -2.55% since the 49,187.50 close; the transfers came after most of the slide, so a likely added weight, not the main cause."},
-{"when":"2026-12-28 05:28 SAST","source":"Cointelegraph via TradingView","headline":"Bitcoin slips back from 50,000 as the Christmas rally fades","moves":"BTCUSD -2.55% since the close; the post-Christmas dip is a seasonal pattern the article cites, on thin holiday volume."},
-{"when":"2026-12-28 05:26 SAST","source":"Stocktwits via TradingView","headline":"US stock futures slip after Trump lets the tighter chip-export bill pass without his signature","moves":"NQH2027 -1.28%, ESH2027 -0.58%, YMH2027 -0.23% since the close: the Nasdaq contract fell about five times as much as the Dow contract, so the selling is concentrated in chip-heavy names. NQ back below its 28,095.00 breakout (provisional)."},
-{"when":"2026-12-28 04:51 SAST","source":"Moneycontrol via TradingView","headline":"Euro heads for its worst year since 2015; yen on intervention watch","moves":"GBPJPY +0.68% since the close while GBPUSD is +0.06%, so about nine tenths of the GBPJPY move is yen weakness. EURUSD +0.04% (1.0679 on Yahoo; 1.0705 as reported)."},
-{"when":"2026-12-28 04:48 SAST","source":"Bloomingbit via TradingView","headline":"Gold extends its decline despite Middle East tensions, down about 16% on the year (as reported)","moves":"XAUUSD 3,597.08, -1.09% since the 3,636.86 close, GOLDG2027 -1.05%, with DXY +0.30% and the 10Y real yield up 14bp in 20 days: rates and the dollar, not safe-haven demand, are leading."},
-{"when":"2026-12-28 04:02 SAST","source":"Binance News via TradingView; Stocktwits, investingLive","headline":"Trump declines to sign the Export Controls Modernization Act but will not veto it; it takes effect on 1 Jan","moves":"The likely cause of the overnight index-futures drop (NQH2027 -1.28%); TradingView's US 100 CFD -1.05% as reported (TradingView, 10:10 SAST). Asian shares fell, Kospi -1.2% as reported (CNBC TV18 via TradingView)."},
-{"when":"2026-12-28 10:14 SAST","source":"—","headline":"No specific headline found","moves":"USDZAR +0.58% (17.8839) and AUDUSD -0.29% since the close: broad dollar firmness (DXY +0.30%) fits, but no pair-specific headline was found."}
+ {
+  "when": "2026-12-28 10:08 SAST",
+  "source": "Seeking Alpha via TradingView",
+  "headline": "Singapore charges Megaspeed in Nvidia chip-smuggling case",
+  "moves": "NVDA has not traded since its 141.83 close; with the chip-export law, a second China-related headline for tonight's open. NQH2027 -1.28% since the close."
+ },
+ {
+  "when": "2026-12-28 09:01 SAST",
+  "source": "The Block via TradingView",
+  "headline": "Mt. Gox moves about 34,358 BTC to new wallets after a six-month pause (as reported)",
+  "moves": "BTCUSD 47,934.31, -2.55% since the 49,187.50 close; the transfers came after most of the slide, so a likely added weight, not the main cause."
+ },
+ {
+  "when": "2026-12-28 05:28 SAST",
+  "source": "Cointelegraph via TradingView",
+  "headline": "Bitcoin slips back from 50,000 as the Christmas rally fades",
+  "moves": "BTCUSD -2.55% since the close; the post-Christmas dip is a seasonal pattern the article cites, on thin holiday volume."
+ },
+ {
+  "when": "2026-12-28 05:26 SAST",
+  "source": "Stocktwits via TradingView",
+  "headline": "US stock futures slip after Trump lets the tighter chip-export bill pass without his signature",
+  "moves": "NQH2027 -1.28%, ESH2027 -0.58%, YMH2027 -0.23% since the close: the Nasdaq contract fell about five times as much as the Dow contract, so the selling is concentrated in chip-heavy names. NQ back below its 28,095.00 breakout (provisional)."
+ },
+ {
+  "when": "2026-12-28 04:51 SAST",
+  "source": "Moneycontrol via TradingView",
+  "headline": "Euro heads for its worst year since 2015; yen on intervention watch",
+  "moves": "GBPJPY +0.23% on TradingView (+0.68% on Yahoo, different cut-off) while GBPUSD is -0.30% (+0.06% on Yahoo): on both sources the GBPJPY move is yen weakness. EURUSD -0.34% on TradingView (+0.04% on Yahoo); 1.0705 as reported."
+ },
+ {
+  "when": "2026-12-28 04:48 SAST",
+  "source": "Bloomingbit via TradingView",
+  "headline": "Gold extends its decline despite Middle East tensions, down about 16% on the year (as reported)",
+  "moves": "XAUUSD 3,597.08, -1.09% since the 3,636.86 close, GOLDG2027 -1.05%, with DXY +0.30% and the 10Y real yield up 14bp in 20 days: rates and the dollar, not safe-haven demand, are leading."
+ },
+ {
+  "when": "2026-12-28 04:02 SAST",
+  "source": "Binance News via TradingView; Stocktwits, investingLive",
+  "headline": "Trump declines to sign the Export Controls Modernization Act but will not veto it; it takes effect on 1 Jan",
+  "moves": "The likely cause of the overnight index-futures drop (NQH2027 -1.28%); TradingView's US 100 CFD -1.05% as reported (TradingView, 10:10 SAST). Asian shares fell, Kospi -1.2% as reported (CNBC TV18 via TradingView)."
+ },
+ {
+  "when": "2026-12-28 10:14 SAST",
+  "source": "—",
+  "headline": "No specific headline found",
+  "moves": "USDZAR +0.83% on TradingView (+0.58% on Yahoo) and AUDUSD -0.54% (-0.29% on Yahoo) since the close: broad dollar firmness (DXY +0.30%) fits, but no pair-specific headline was found."
+ }
 ]

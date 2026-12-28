@@ -49,7 +49,7 @@
 "live": false,
 "as_of_time": "close 2026-12-24",
 "now": "Now 09:59 SAST: 106.38 (+0.30% since the close)",
-"read": "Now 09:59 SAST: 106.38 (+0.30% since the close). Closed 106.06, CONSTRUCTIVE (primary and secondary UP) between 104.44 and 106.65; now 106.383 (+0.30%), closing in on resistance. It is the one backdrop signal switched on."
+"read": "Now 09:59 SAST: 106.38 (+0.30% since the close). Closed 106.06 (confirmed by the Fed Up Report), CONSTRUCTIVE (primary and secondary UP) between 104.44 and 106.65. Now 106.383 (+0.30%), closing in on resistance; it is the one backdrop signal switched on."
 },
 {
 "order": 3,
@@ -79,6 +79,32 @@
 },
 {
 "order": 4,
+"group": "Cryptocurrency",
+"symbol": "BTCUSD",
+"name": "Bitcoin",
+"close": 49187.5,
+"chg_pct": 4.66,
+"asof": "2026-12-24",
+"source": "Yahoo Finance BTC-USD",
+"primary": "DOWN",
+"secondary": "MIXED",
+"status": "MIXED",
+"basis": "weekly",
+"level_state": "inside",
+"level": "",
+"support": 42477.93,
+"resistance": 81079.79,
+"atr14": 2320.589286,
+"next_support": null,
+"next_resistance": null,
+"reward_risk": 4.75,
+"live": false,
+"as_of_time": "close 2026-12-24",
+"now": "Now 10:09 SAST: 47,934.31 (-2.55% since the close)",
+"read": "Now 10:09 SAST: 47,934.31 (-2.55% since the close). Closed 49,187.50 on 24 Dec (+4.66%), now 47,934.31 (-2.55%). Cointelegraph via TradingView notes the Christmas push above 50,000 faded; MIXED (primary DOWN), support 42,477.93 far below."
+},
+{
+"order": 5,
 "group": "US indices",
 "symbol": "US30",
 "name": "Dow Jones 30",
@@ -104,7 +130,7 @@
 "read": "Closed 50,539.15 (+0.86%), still WEAK (primary and secondary DOWN) under 51,429.33 resistance; support 47,513.97. The Dow led the half day, but its own trend has not turned."
 },
 {
-"order": 5,
+"order": 6,
 "group": "US indices",
 "symbol": "NAS100",
 "name": "Nasdaq 100",
@@ -127,10 +153,10 @@
 "live": false,
 "as_of_time": "close 2026-12-24",
 "now": "",
-"read": "BREAKOUT over 27,747.08 (0.4 ATR above): holding above confirms; next resistance 31,361.37. Closed 28,003.51, a breakout 256.43 above the 27,747.08 AR high (+0.43 ATR). TradingView's US 100 CFD reads 27,682.4 this morning, under that line, but a CFD is not a close: only tonight's cash close counts."
+"read": "BREAKOUT over 27,747.08 (0.4 ATR above): holding above confirms; next resistance 31,361.37. Closed 28,003.51 (confirmed by aktiencheck.de and the Fed Up Report), a breakout 256.43 above the 27,747.08 AR high (+0.43 ATR). TradingView's US 100 CFD reads 27,682.4 this morning, under that line, but a CFD is not a close: only tonight's cash close counts."
 },
 {
-"order": 6,
+"order": 7,
 "group": "US indices",
 "symbol": "SPX500",
 "name": "S&P 500",
@@ -154,32 +180,6 @@
 "as_of_time": "close 2026-12-24",
 "now": "",
 "read": "BREAKOUT over 7,427.36 (0.0 ATR above): holding above confirms; next resistance 7,844.52. Closed 7,430.93, 3.57 points above 7,427.36 resistance (+0.03 ATR), MIXED (primary MIXED, secondary UP). A margin that thin needs a second close to mean anything."
-},
-{
-"order": 7,
-"group": "Cryptocurrency",
-"symbol": "BTCUSD",
-"name": "Bitcoin",
-"close": 49187.5,
-"chg_pct": 4.66,
-"asof": "2026-12-24",
-"source": "Yahoo Finance BTC-USD",
-"primary": "DOWN",
-"secondary": "MIXED",
-"status": "MIXED",
-"basis": "weekly",
-"level_state": "inside",
-"level": "",
-"support": 42477.93,
-"resistance": 81079.79,
-"atr14": 2320.589286,
-"next_support": null,
-"next_resistance": null,
-"reward_risk": 4.75,
-"live": false,
-"as_of_time": "close 2026-12-24",
-"now": "Now 10:09 SAST: 47,934.31 (-2.55% since the close)",
-"read": "Now 10:09 SAST: 47,934.31 (-2.55% since the close). Closed 49,187.50 on 24 Dec (+4.66%), now 47,934.31 (-2.55%). Cointelegraph via TradingView notes the Christmas push above 50,000 faded; MIXED (primary DOWN), support 42,477.93 far below."
 },
 {
 "order": 8,
@@ -465,7 +465,7 @@
 "live": false,
 "as_of_time": "close 2026-12-24",
 "now": "Now 10:10 SAST: 207.68 (+0.68% since the close)",
-"read": "Now 10:10 SAST: 207.68 (+0.68% since the close). Closed 206.269 (-0.25%), WEAK; now 207.677 (+0.68%) while GBPUSD is only +0.06%, so almost all of the move is yen weakness, consistent with the yen-intervention-watch headline (Moneycontrol via TradingView)."
+"read": "Now 10:10 SAST: 207.68 (+0.68% since the close). Closed 206.269 on Yahoo's 24 Dec bar (-0.25%), WEAK. TradingView's prior close is 207.17, 0.44% higher (different cut-off), so the close is not web-confirmed. Since then: +0.68% on Yahoo, +0.23% on TradingView, while GBPUSD is +0.06% and -0.30%. On both measures the move is yen weakness, which fits the yen-intervention-watch headline (Moneycontrol via TradingView)."
 },
 {
 "order": 19,
@@ -491,7 +491,7 @@
 "live": false,
 "as_of_time": "close 2026-12-24",
 "now": "Now 10:10 SAST: 17.88 (+0.58% since the close)",
-"read": "BREAKOUT over 17.72 (0.3 ATR above): holding above confirms; next resistance none (new high). Now 10:10 SAST: 17.88 (+0.58% since the close). Closed 17.78, CONSTRUCTIVE above its 17.7197 breakout; now 17.8839 (+0.58%) with the dollar firm. The open pullback scenario only triggers on a close below 16.98."
+"read": "BREAKOUT over 17.72 (0.3 ATR above): holding above confirms; next resistance none (new high). Now 10:10 SAST: 17.88 (+0.58% since the close). Closed 17.78 on Yahoo (TradingView prior close 17.72413), CONSTRUCTIVE above its 17.7197 breakout. Now 17.8839 (+0.58%) on Yahoo and 17.87121 (+0.83%) on TradingView; the dollar is firm. The open pullback scenario only triggers on a close below 16.98."
 },
 {
 "order": 20,
@@ -517,7 +517,7 @@
 "live": false,
 "as_of_time": "close 2026-12-24",
 "now": "Now 10:10 SAST: 1.9682 (+0.39% since the close)",
-"read": "Now 10:10 SAST: 1.9682 (+0.39% since the close). Closed 1.96051, MIXED (secondary UP), just 0.00551 above 1.955 support; now 1.9682 (+0.39%), mostly Aussie weakness (AUDUSD -0.29%)."
+"read": "Now 10:10 SAST: 1.9682 (+0.39% since the close). Closed 1.96051, which TradingView confirms (prior close 1.96038). MIXED (secondary UP), just 0.00551 above 1.955 support. Now 1.96802 (+0.39%) on TradingView, mostly Aussie weakness."
 },
 {
 "order": 21,
@@ -543,7 +543,7 @@
 "live": false,
 "as_of_time": "close 2026-12-24",
 "now": "",
-"read": "Closed 1.275022, WEAK, only 0.0027 above 1.2723 support; now 1.2758 (+0.06%). London's holiday keeps it thin today."
+"read": "Closed 1.275022 on Yahoo, WEAK, 0.0027 above 1.2723 support; TradingView's prior close is 1.2795 (0.35% higher), so the close is not web-confirmed and the support margin depends on the source. Now 1.27569: +0.06% on Yahoo, -0.30% on TradingView. London's holiday keeps it thin."
 },
 {
 "order": 22,
@@ -569,7 +569,7 @@
 "live": false,
 "as_of_time": "close 2026-12-24",
 "now": "",
-"read": "SUPPORT BROKEN 1.111 (6.3 ATR below): reclaim it to repair; next support none (new low). Closed 1.067464, WEAK and far below broken support 1.111 (6.31 ATR); now 1.0679 (+0.04%). Moneycontrol via TradingView reports the euro on course for its worst year since 2015 (1.0705 as reported, above Yahoo's 1.0679)."
+"read": "SUPPORT BROKEN 1.111 (6.3 ATR below): reclaim it to repair; next support none (new low). Closed 1.067464 on Yahoo (TradingView prior close 1.07127), WEAK and far below broken support 1.111 (6.31 ATR). Now 1.06767: +0.04% on Yahoo, -0.34% on TradingView. Moneycontrol via TradingView reports the euro on course for its worst year since 2015 (1.0705 as reported)."
 },
 {
 "order": 23,
@@ -595,7 +595,7 @@
 "live": false,
 "as_of_time": "close 2026-12-24",
 "now": "Now 10:09 SAST: 0.6484 (-0.29% since the close)",
-"read": "Now 10:09 SAST: 0.6484 (-0.29% since the close). Closed 0.6503134, WEAK inside 0.6377 to 0.7068; now 0.6484 (-0.29%), the weakest of the majors this morning."
+"read": "Now 10:09 SAST: 0.6484 (-0.29% since the close). Closed 0.6503134 on Yahoo (TradingView prior close 0.65172), WEAK inside 0.6377 to 0.7068. Now 0.64821: -0.29% on Yahoo, -0.54% on TradingView; the weakest major on both."
 },
 {
 "order": 24,
