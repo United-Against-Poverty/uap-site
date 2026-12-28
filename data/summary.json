@@ -1,21 +1,21 @@
 [
 {
 "asof": "2026-12-28",
-"headline": "US open read, live at 18:02 SAST Mon 28 Dec (the run fired about 90 minutes late): New York is in session and the US cash session is live, London is shut for the Boxing Day substitute holiday; levels are provisional until the 23:00 SAST close; last close Thu 24 Dec. NAS100 is down 0.89% at 27,754.77, only 7.69 points above its 27,747.08 breakout after trading under it earlier, and SPX500 is back below 7,427.36. The chip-export law and a US strike on Cuba are the headlines; the backdrop stays MIXED and the Dow signal NOT CONFIRMED.",
+"headline": "US close read, 00:04 SAST Tue 29 Dec: New York has closed, London and Asia are not yet open; read of the Mon 28 Dec close. NAS100 closed at 27,924.63, 177.55 points above its 27,747.08 breakout after trading under it early on, so the breakout passed its first full session. SPX500 did not: 7,418.97 is 8.39 points back under 7,427.36. The backdrop stays MIXED and the Dow signal NOT CONFIRMED.",
 "backdrop": "MIXED",
-"vix": 16.34,
+"vix": 15.43,
 "dollar_up": true,
 "yield10_up": false,
 "vix_above_20": false,
 "dow": "NOT CONFIRMED",
-"prepared": "2026-12-28 18:02 SAST",
-"generated": "2026-12-28 18:02 SAST",
-"us_cash": "open",
-"last_close": "2026-12-24",
-"basis": "LIVE intraday, prices as of 2026-12-28 18:02 SAST",
-"lesson": "Check the clock before you blame the headline: Nasdaq futures were already 0.73% down just before Trump announced the Cuba strike at 09:08 SAST, fell to 1.46% down by about 09:50, and are now 0.86% down, so most of what is left of today's fall was there before the strike.",
-"top_setup": "nothing to do: the NAS100 AR breakout test (entry 27,826.76, invalid 26,252.68) is live at about -0.05R at 27,754.77, but it is scored only on the 23:00 SAST close, and no symbol lines up the backdrop, the primary trend and risk.",
-"biggest_risk": "A NAS100 close under 27,747.08 tonight would turn the breakout into an upthrust; Cuban retaliation (Trump has threatened a larger response) or Chinese countermeasures to the chip law would hit a thin holiday market.",
+"prepared": "2026-12-29 00:04 SAST",
+"generated": "2026-12-29 00:04 SAST",
+"us_cash": "closed",
+"last_close": "2026-12-28",
+"basis": "last cash close 2026-12-28 (biggest weight); 'now' shows moves since, as of 2026-12-29 00:04 SAST",
+"lesson": "Wait for the close: NAS100 traded at 27,651.71, under its 27,747.08 breakout, in the first part of the session and finished near the top of the day's range at 27,924.63, so acting on the dip would have meant leaving a test that held.",
+"top_setup": "nothing new: the NAS100 AR breakout test (entry 27,826.76, invalid 26,252.68) stays open at +0.06R on the 28 Dec close of 27,924.63.",
+"biggest_risk": "SPX500 closed back under 7,427.36 while NAS100 held, so the two breakouts disagree; a retaliation headline from Cuba or China, or hawkish FOMC minutes on Wed 30 Dec at 21:00 SAST, could settle it the wrong way in thin trade.",
 "us_holiday": "",
 "us_early_close": "",
 "us_next_holiday": "2027-01-01",
@@ -23,6 +23,6 @@
 "test_phase": "practice",
 "test_session": null,
 "test_sessions": 251,
-"test_days_to_start": 4
+"test_days_to_start": 3
 }
 ]

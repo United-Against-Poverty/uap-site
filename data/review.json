@@ -1,22 +1,22 @@
 [
 {
 "kind": "Review",
-"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): about -0.05R live at 27,754.77, but the scorecard keeps +0.11R from the 24 Dec close until tonight's close is complete. USDZAR pullback (logged 19 Nov) still waits for a close below 16.98."
+"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): +0.06R on the 28 Dec close of 27,924.63. It was about -0.05R during the 18:02 SAST live read, so the live picture and the scored one ended on opposite sides of zero. USDZAR pullback (logged 19 Nov) still waits for a close below 16.98."
 },
 {
 "kind": "Review",
-"text": "UAP Flex (scan on the 24 Dec close; the US-open run changes nothing): the currency sleeve holds AUDUSD short (-0.77%), NZDCAD short (-0.10%) and ZARJPY short (+0.93%), no early rotation; at the 31 Dec month end the scan currently picks USDZAR long, CADCHF long and EURJPY short. Strongest currencies USD, CAD, JPY; weakest ZAR, CHF, EUR. No stock is severely drained and no swap can come before the 31 Mar 2027 quarter end. Flex index 106.97 against UAP10 109.29: the currency sleeve (100.02) is the drag."
+"text": "UAP Flex (scan on the 28 Dec close; this run changes nothing): the currency sleeve holds AUDUSD short (-0.91%), NZDCAD short (flat) and ZARJPY short (+0.67%). At the 31 Dec month end the scan now picks USDZAR long, EURCAD short and CHFJPY short. Strongest currencies USD, CAD, JPY; weakest ZAR, EUR, CHF. No stock is severely drained and no swap can come before the 31 Mar 2027 quarter end. Flex index 106.63 against UAP10 108.87; the currency sleeve is at 99.92."
 },
 {
 "kind": "Ask yourself",
-"text": "Nasdaq futures were 0.73% down before the 09:08 SAST Cuba announcement, 1.46% down at the 09:50 low and 0.86% down now. Many headlines tonight blame Cuba. How much of the move would you give to the strike, how much to the chip law, and would your answer have been different at 09:50?"
+"text": "NAS100 held its breakout and SPX500 lost its own by 8.39 points on the same day. Which one would you trust, and does it change your answer that NVDA alone went from 137.71 back to 141.85?"
 },
 {
 "kind": "Ask yourself",
-"text": "NAS100 traded as low as 27,651.71, under its 27,747.08 breakout, then came back. If it closes at 27,750 tonight, is that a successful back-up or just noise? Decide what volume and what second close you would need before you see it."
+"text": "At 18:02 SAST price was 7.69 points above the line. What did you expect the close to be, and what did you base it on? Write it down next time before the close."
 },
 {
 "kind": "Data note",
-"text": "This run was due at 16:30 SAST and fired at 17:59; prices are as of 18:02 SAST. Correction: the Cuba strike was announced at 09:08 SAST (Fox 4), before this morning's London read was published, and that read missed it: its 1.28% fall in NQH2027 was put down to the chip law alone, when 0.55 points of it came after the strike was announced. Prior closes checked on the web: US30 50,539.15 and SPX500 7,430.93 (AP via La Nacion, Tapeboard, aktiencheck.de), NAS100 28,003.51 (aktiencheck.de), DXY 106.06 and VIX 14.82 (Tapeboard). All ten UAP10 closes equal TradingView's prior closes, spot gold is within 0.01%, BTCUSD within 0.03%, GBPAUD within 0.01%. Not matching: Yahoo's 24 Dec closes differ from TradingView's by 0.44% in GBPJPY (206.269 and 207.17), 0.36% in EURUSD, 0.35% in GBPUSD, 0.32% in USDZAR and 0.22% in AUDUSD, so both moves are given. TradingView's DXY prior close is 106.123, a different cut-off. The DIA and IYT closes and the futures closes are not web-confirmed. The Treasury has not published today's curve, so today's yields are Cboe's. The first BLS call hit the daily limit and the retry worked. Forex Factory's next-week calendar is not out. The TradingView watchlist matches the desk's 23 symbols and order."
+"text": "Extra read on the 28 Dec close, run on request at 00:04 SAST. Closes checked on the web: US30 50,481.92 and SPX500 7,418.97 (dpa-AFX, Yahoo Finance, The Company Chronicle), NAS100 27,924.64 (The Company Chronicle; the engine has 27,924.63), VIX 15.43 (Yahoo Finance; TheStreet has 15.44). DXY 106.432 is within 0.004 of TradingView's 106.428, taken after the close. UAP10: six closes equal TradingView's; four differ by up to 0.06 because of late prints (GS 817.37 and 817.31, UNP 292.92 and 292.95, GOOGL 290.16 and 290.12, NVDA 141.85 and 141.89). FX closes differ from TradingView's by up to 0.10% (USDZAR) and the daily moves differ more, because the 24 Dec closes did; both are given. Not web-confirmed: the spot gold close (the live quotes agree at about 3,594), the DIA, IYT and futures closes, and the Dow's share volume, which can still be revised. The auction results are as reported. BLS hit its daily limit, so the November figures are from the retry earlier in the day; no newer release is out. The TradingView gold and Alphabet articles did not load and were left unread."
 }
 ]

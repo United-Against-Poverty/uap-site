@@ -1,56 +1,38 @@
 [
  {
-  "when": "2026-12-28 17:53 SAST",
-  "source": "Seeking Alpha via TradingView",
-  "headline": "Bitcoin falls back from the 50,000 area; Cuba strike and chip-export law blamed",
-  "moves": "BTCUSD 48,455.88, -1.59% since Sunday's close. It was 48,416 just before the 09:08 Cuba announcement, fell to about 47,683 and has recovered, so the strike did not start the slide and has left no lasting mark. The piece also cites futures pricing an 85% chance of a January Fed hike (as reported)."
+  "when": "2026-12-28 23:32 SAST",
+  "source": "dpa-AFX and Seeking Alpha via TradingView",
+  "headline": "US stocks close slightly lower, well off the day's lows, after the Cuba strike and the chip-export law",
+  "moves": "NAS100 -0.28%, SPX500 -0.16%, US30 -0.11%. NAS100 recovered 272.92 points from its 27,651.71 low. Communication services were the weakest sector (META -1.06%, GOOGL -0.94%) and energy the strongest (XOM +0.77%)."
  },
  {
-  "when": "2026-12-28 17:30 SAST",
-  "source": "Dallas Fed (official release)",
-  "headline": "Texas factory survey splits: business activity drops to -1.9 from 6.8, production jumps to 20.2 from 4.4",
-  "moves": "Little reaction: DXY went from 106.41 just before to 106.37 five minutes after, and US10Y is 5.019%."
+  "when": "2026-12-28 23:00 SAST",
+  "source": "The Company Chronicle",
+  "headline": "Chip index finishes higher despite the export curbs; rare-earth stocks jump",
+  "moves": "NVDA +0.01% at 141.85, from a 137.71 low. The Philadelphia chip index rose 0.84% (as reported), so the chip-law selling was fully absorbed by the close."
  },
  {
-  "when": "2026-12-28 17:11 SAST",
-  "source": "Stocktwits via TradingView; Eurasia Business News",
-  "headline": "US stocks open lower as Trump lets the chip-export bill become law unsigned; it takes effect on 1 January",
-  "moves": "NAS100 -0.89% against US30 -0.24%: the Nasdaq fell nearly four times as much, so the selling sits in technology and chips (NVDA -1.44%, GOOGL -1.61%, META -1.60%). Live and provisional until the close."
+  "when": "2026-12-28 20:58 SAST",
+  "source": "dpa-AFX via TradingView (headline only)",
+  "headline": "Gold falls as the dollar gains",
+  "moves": "XAUUSD -1.26% since 24 Dec and GOLDG2027 -1.09%, with DXY +0.35% and the 10Y unchanged at 5.04%: the dollar is the likelier cause, not yields."
  },
  {
-  "when": "2026-12-28 16:47 SAST",
-  "source": "GuruFocus via TradingView",
-  "headline": "Nvidia's forecast already assumed no China data-centre sales, which the new law would block",
-  "moves": "NVDA 139.79, -1.44%, recovered from a 137.71 low; a likely reason the fall is smaller than the 2.50% premarket drop (as reported). China-based customers were still 9.5% of revenue last quarter (as reported)."
+  "when": "2026-12-28 20:04 SAST",
+  "source": "Mace News via TradingView; The Daily Letter",
+  "headline": "Treasury sells 2-year notes at 4.864% and 5-year notes at 4.888% to thinner demand",
+  "moves": "US10Y closed unchanged at 5.04% on the Treasury curve, so the soft auctions did not spread to longer yields. Results as reported."
  },
  {
-  "when": "2026-12-28 15:30 SAST",
-  "source": "US Census Bureau (official release)",
-  "headline": "November goods deficit widens to 162.7 billion dollars from 149.7 billion; wholesale inventories +0.2%, retail -0.1%",
-  "moves": "Forecasts were 145.6 to 150.0 billion (as reported by Yahoo Finance and Mace News). DXY barely moved: 106.379 just before, 106.389 five minutes after."
+  "when": "2026-12-28 18:43 SAST",
+  "source": "Cointelegraph via TradingView (headline only)",
+  "headline": "Bitcoin steadies near 48,500 as the Cuba strike weighs on stocks",
+  "moves": "BTCUSD 48,598.94, -1.19% since 24 Dec, little changed from 48,455.88 at 18:02 SAST."
  },
  {
-  "when": "2026-12-28 15:05 SAST",
-  "source": "dpa-AFX via TradingView; Quartz",
-  "headline": "Yen weakens to a five-month low against the dollar as traders watch for Japanese intervention",
-  "moves": "GBPJPY +0.69% on Yahoo with GBPUSD +0.20%: about 70% of the move is yen weakness. On TradingView GBPJPY is +0.25% and GBPUSD -0.15%, so all of it is. USDJPY 162.90 as reported (Quartz)."
- },
- {
-  "when": "2026-12-28 13:15 SAST",
-  "source": "Seeking Alpha via TradingView",
-  "headline": "Trump calls the Federal Reserve the country's biggest threat and demands the world's lowest rates",
-  "moves": "No sign of it in prices: DXY is +0.32% and US10Y 5.019%, near its 24 Dec level. A story to hold against Wednesday's FOMC minutes."
- },
- {
-  "when": "2026-12-28 09:08 SAST",
-  "source": "Fox 4; Eurasia Business News; Yahoo Finance",
-  "headline": "US strikes a military site and naval shipyard in Havana; Trump warns Cuba not to retaliate",
-  "moves": "NQH2027 was 28,066 (-0.73%) just before, fell to 27,861 (-1.46%) by about 09:50 SAST and is 28,028.25 (-0.86%) now: about 80% of the strike drop has been won back. VIX 16.34, below this morning's 17.29 high. Gold did not gain: XAUUSD -1.09% since 24 Dec."
- },
- {
-  "when": "2026-12-28 18:02 SAST",
+  "when": "2026-12-29 00:04 SAST",
   "source": "—",
   "headline": "No specific headline found",
-  "moves": "TSLA -2.75%, the largest UAP10 fall (delivery previews were positive), UNP +0.88%, and USDZAR +0.34% (Yahoo) or +0.70% (TradingView), which fits a firm dollar but has no rand headline."
+  "moves": "TSLA -1.95%, ANT -1.84%, NKE +1.20% and UNP +0.97% on the close; USDZAR +0.29% (Yahoo) or +0.70% (TradingView), which fits a firm dollar but has no rand headline."
  }
 ]
