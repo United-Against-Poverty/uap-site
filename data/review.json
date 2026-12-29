@@ -1,26 +1,30 @@
 [
 {
 "kind": "Review",
-"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): +0.06R on the 28 Dec close of 27,924.63, unchanged from the 00:04 read because the close is the same. USDZAR pullback (logged 19 Nov) still waits for a close below 16.98."
+"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): +0.06R on the 28 Dec close of 27,924.63, unchanged since the London-open read because no new close exists. USDZAR pullback (logged 19 Nov) still waits for a close below 16.98."
 },
 {
 "kind": "Review",
-"text": "UAP Flex (rules applied on the 28 Dec close; no change due): the currency sleeve holds AUDUSD short (-0.87%), NZDCAD short (-0.21%) and ZARJPY short (+0.61%). The next rotation is the 31 Dec month end, when the scan would now pick USDZAR long, EURCAD short and CHFJPY short. Strongest currencies USD, CAD, JPY; weakest ZAR, EUR, CHF. No stock is severely drained and no swap can come before the 31 Mar 2027 quarter end. Flex index 106.61 against UAP10 108.87; the currency sleeve is at 99.84."
+"text": "UAP Flex (scanned on the 28 Dec close; the US-open run never changes holdings): the currency sleeve holds AUDUSD short (-0.87%), NZDCAD short (-0.21%) and ZARJPY short (+0.61%). The next rotation is the 31 Dec month end, when the scan would now pick USDZAR long, EURCAD short and CHFJPY short. Strongest currencies USD, CAD, JPY; weakest ZAR, EUR, CHF. No stock is severely drained and no swap can come before the 31 Mar 2027 quarter end. Flex index 106.61 against UAP10 108.87; the currency sleeve is at 99.84."
 },
 {
 "kind": "Ask yourself",
-"text": "USDZAR is a breakout on one Monday close and not on the other. Which cut-off will you use in the 2027 test, and will you stick to it when it goes against you?"
+"text": "Gold fell with a flat dollar and higher yields. If the 10Y closes above 5.08 tonight, would you expect 3,567.61 to hold, and what would you need to see to change your mind?"
 },
 {
 "kind": "Ask yourself",
-"text": "The yen, not sterling, did the work in GBPJPY on Monday: USDJPY rose about 0.55% (as reported) after weak Japanese output and retail data. If Tokyo intervened near 163, which way would GBPJPY jump, and would your stop survive it?"
+"text": "Bonds, gold and Bitcoin are lower and stocks are flat. Is that strength in stocks, or a market that has not reacted yet because half the desks are on holiday?"
 },
 {
 "kind": "Data note",
-"text": "FX closes: Yahoo's 28 Dec closes sit near that day's opening prices and differ from TradingView's New York closes: USDZAR 17.7089 and 17.8482 (0.79%), GBPJPY 207.007 and 207.849 (0.41%), EURUSD 1.0698 and 1.0669 (0.27%), GBPUSD 1.2786 and 1.2773 (0.10%), GBPAUD 1.9640 and 1.9620 (0.10%), AUDUSD 0.6510 and 0.6511 (0.02%). The board keeps Yahoo's, so its 'since the close' moves for these pairs are partly cut-off. UAP Flex uses the same Yahoo closes. The 00:04 read showed other FX figures (USDZAR 17.8312) because Yahoo had not finalised its bars; the scenario log keeps that 17.8312 as USDZAR's last scored price, and no trigger is affected."
+"text": "Live prices are 16:39 SAST; DXY and the four futures are about ten minutes older. FX: Yahoo's 28 Dec closes sit near that day's opening prices and differ from TradingView's: USDZAR 17.7089 and 17.8482, GBPJPY 207.007 and 207.849, EURUSD 1.0698 and 1.0669, GBPUSD 1.2786 and 1.2773, GBPAUD 1.9640 and 1.9620, AUDUSD 0.6510 and 0.6511. The board keeps Yahoo's, so its FX percentage moves are partly cut-off."
 },
 {
 "kind": "Data note",
-"text": "Confirmed on the web: US30 50,481.92 and SPX500 7,418.97 (AP, Portfolio Terminal), NAS100 27,924.63 (Nasdaq's own index page), VIX 15.43 (Portfolio Terminal, TechFlow; TradingView 15.44), DXY 106.40 (Portfolio Terminal; TradingView 106.42, TechFlow 106.41). All ten UAP10 closes, DIA and IYT equal TradingView's. Small differences: spot gold 3,590.87 and 3,594.39 on TradingView; US10Y 5.04% (Treasury) and 5.03% on TradingView; BTCUSD 48,965.03 and 48,969. Not web-confirmed: the exact closes of the four futures contracts (Feb gold is 3,603.10 here and 3,607 at TechFlow). The BLS feed was at its daily limit, so the November figures were taken from BLS's own release pages. The TradingView list matches the desk's 23 symbols. CNBC, MarketAlleys and The Company Chronicle refused the reader, Nasdaq.com news was rate-limited, and CNBC TV18's gold article was cut off at the paywall."
+"text": "28 Dec closes confirmed on the web: US30 50,481.92 and SPX500 7,418.97 (Investrade, Portfolio Terminal), NAS100 27,924.63 (Yahoo's quote page this run, Nasdaq's index page this morning), VIX 15.43 and DXY 106.40 (Portfolio Terminal; TradingView has DXY at 106.42). All ten UAP10 closes equal TradingView's. Small differences: spot gold 3,590.87 and 3,594.39 on TradingView; BTCUSD 48,965.03 and 48,969; US10Y 5.04% (Treasury) and about 5.03% on TradingView. Not web-confirmed: the exact closes of the four futures contracts. Today's 10Y is Cboe's figure until the Treasury publishes."
+},
+{
+"kind": "Data note",
+"text": "The BLS feed was at its daily limit twice, so the November figures come from BLS's own release pages. The FHFA page did not yet show October, so its -0.6% m/m is as reported by Mace News, and Case-Shiller is as reported by TokenPost and Mace News. No result was found for South Africa's November trade and budget data due today. CNBC, Mining.com and Newstimes refused the reader. Benzinga and dpa-AFX items on TradingView were read as previews only. The TradingView list matches the desk's 23 symbols."
 }
 ]

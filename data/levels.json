@@ -1,8 +1,20 @@
 [
 {
+"symbol": "US10Y",
+"level": 5.08,
+"meaning": "Resistance, crossed before the open (as reported) and lost again: a close above says yields are breaking up",
+"step": 3
+},
+{
+"symbol": "XAUUSD",
+"level": 3567.61,
+"meaning": "22 Dec low, the nearest spot support, 14.86 below; a close under it reopens the downtrend",
+"step": 2
+},
+{
 "symbol": "NAS100",
 "level": 27747.08,
-"meaning": "Breakout line, held on 28 Dec: a close below turns it into an upthrust",
+"meaning": "Breakout line: a close below turns it into an upthrust",
 "step": 2
 },
 {
@@ -14,7 +26,7 @@
 {
 "symbol": "SPX500",
 "level": 7427.36,
-"meaning": "Resistance 8.39 points overhead: a close above puts it back in step with NAS100",
+"meaning": "Resistance 10.94 overhead: a close above puts it back in step with NAS100",
 "step": 2
 },
 {
@@ -24,22 +36,10 @@
 "step": 1
 },
 {
-"symbol": "DXY",
-"level": 106.65,
-"meaning": "Resistance just overhead; a close above extends the dollar's uptrend",
-"step": 3
-},
-{
 "symbol": "USDZAR",
 "level": 17.7197,
-"meaning": "Breakout line: under it on Yahoo's Monday close, above it on TradingView's and now",
+"meaning": "Breakout line: above it on both clocks now; the close decides",
 "step": 2
-},
-{
-"symbol": "XAUUSD",
-"level": 3426.73,
-"meaning": "Spot support; last close 3,590.87",
-"step": 3
 },
 {
 "symbol": "FOMC minutes",

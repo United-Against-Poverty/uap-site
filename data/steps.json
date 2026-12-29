@@ -5,23 +5,23 @@
 "question": "Do the averages agree on the trend?",
 "verdict": "Not confirmed",
 "tone": "warn",
-"what_happened": "The Industrials (DIA) closed at 504.08, 0.88% under their 30 Sep closing low of 508.55. The Transports (IYT) closed at 80.83, 2.94% above their 78.52 low and up from 80.62, helped by UNP at +0.97%.",
-"what_it_means": "One average is above its old low and the other is still below it. Dow theory needs both, so there is no confirmed trend change in either direction.",
-"lesson": "Old lows become tests from below. DIA broke 508.55 on the way down, so that same price is now where sellers may return. Reclaiming it on a close says they were absorbed.",
-"watch": "A DIA close above 508.55 with IYT still above 78.52. DIA needs 4.47 points, about 0.9%.",
-"asof": "2026-12-28"
+"what_happened": "Live, the Industrials (DIA) are at 504.13, 0.87% under their 30 Sep closing low of 508.55. The Transports (IYT) are at 80.61, 2.66% above their 78.52 low and down from 80.83, with UNP -0.29%.",
+"what_it_means": "The two averages still sit on opposite sides of their old lows, so there is no confirmed trend in either direction. Nine minutes of trade cannot change that; only tonight's close can.",
+"lesson": "Thin prints prove little. IYT had traded only 2,535 shares when this was read, so its price is a handful of orders, not a verdict from the transports. Dow theory uses closes partly for that reason.",
+"watch": "A DIA close above 508.55 with IYT still above 78.52. DIA needs 4.42 points, about 0.9%.",
+"asof": "2026-12-29"
 },
 {
 "step": 2,
 "lens": "Wyckoff",
 "question": "Is supply or demand in control at the key levels?",
-"verdict": "Back-up held, unconfirmed",
+"verdict": "Holding, still untested",
 "tone": "warn",
-"what_happened": "NAS100 dipped to 27,651.71 on Monday, under its 27,747.08 breakout, and closed at 27,924.63, near the top of the day's range. NQH2027 closed at 28,184.75 against its 28,095.00 line and is at 28,211.25 now. SPX500 closed at 7,418.97, under 7,427.36. About 14.76 billion US shares traded against a 20-day average of 18.75 billion (as reported).",
-"what_it_means": "Buyers defended the Nasdaq breakout, and nothing overnight has challenged it. But volume was about a fifth below normal and SPX500 has not joined in, so this is a pass with a question mark.",
-"lesson": "Volume is the witness. A back-up to a broken level should be quiet, because sellers have gone, and the next push up should be loud. Holiday trade makes the first look easy and leaves the second untested.",
-"watch": "A NAS100 close above Monday's 27,949.28 high with SPX500 back over 7,427.36 is the push. A NAS100 close below 27,747.08 makes the breakout an upthrust.",
-"asof": "2026-12-28"
+"what_happened": "NAS100 opened at 27,864.54, has not traded below 27,860.71 and is at 27,938.76, above its 27,747.08 breakout. NQH2027 is 28,087.25, 7.75 under its own 28,095.00 line. SPX500 at 7,416.42 has not reached 7,427.36.",
+"what_it_means": "Higher yields gave sellers a reason to press and the cash index has not given way, which is a point for demand. But the futures have dipped under their line and SPX500 has not joined, so the breakout is held, not proven.",
+"lesson": "Effort against result. Bad news that fails to push price down says supply is thin. It becomes evidence only when price then rises on more volume; until that happens it is a clue.",
+"watch": "A NAS100 close above Monday's 27,949.28 high with SPX500 above 7,427.36 would be the push. A NAS100 close below 27,747.08 makes the breakout an upthrust.",
+"asof": "2026-12-29"
 },
 {
 "step": 3,
@@ -29,11 +29,11 @@
 "question": "What is the backdrop?",
 "verdict": "Mixed, 1 of 3",
 "tone": "warn",
-"what_happened": "One of three signals is on: DXY 106.40 is above a rising 50-day line; the 10Y at 5.04% is not in an uptrend by the rule; the VIX closed at 15.43. The 10Y real yield is 2.87%, up 8bp in 20 days; the 2s10s curve is +19bp. Brent rose to 90.56 in early Asian trade after two tankers were hit near Oman (Reuters). BLS: November payrolls -6k (preliminary), unemployment 4.0%, CPI 3.7% y/y and -0.1% m/m, hourly earnings +3.0% y/y.",
-"what_it_means": "Markets treated the Cuba strike as a one-day event. The steadier pressure is the dollar near a 21-month high and a Fed that may hike again in January, which weighs on gold and the euro more than on stocks.",
-"lesson": "Separate the headline from the driver. A strike moves prices for hours; the expected path of interest rates moves them for months. Ask which one your level depends on.",
-"watch": "FOMC minutes Wed 30 Dec 21:00 SAST (no forecast; can move DXY, US10Y, XAUUSD and the indices). A 7-year Treasury auction is due today about 20:00 SAST (as reported). Bank holidays: Japan, Germany and Australia on 31 Dec, almost everywhere on 1 Jan.",
-"asof": "2026-12-28"
+"what_happened": "One of three signals is on. DXY 106.363 is above a rising 50-day line. The 10Y at 5.062% is above its 50-day average of 4.99%, but that average is falling, so the rule leaves the signal off. The VIX is 15.70. The 10Y real yield closed at 2.87%, up 8bp in 20 days; the 2s10s curve is +19bp. Monday's 2-year and 5-year auctions cleared at higher yields than expected (Quartz). Case-Shiller's 20-city index rose 2.4% y/y in October (as reported). BLS: November payrolls -6k (preliminary), unemployment 4.0%, CPI 3.7% y/y and -0.1% m/m, hourly earnings +3.0% y/y.",
+"what_it_means": "The bond market is today's story. Buyers want more yield before a 44 billion dollar 7-year sale and the Fed minutes. Stocks are ignoring it so far; gold and Bitcoin are not.",
+"lesson": "A signal has two parts: price above its average, and the average rising. The 10Y passes the first and fails the second. If it stays above 5% the average will turn up, and the backdrop would then read RISK-OFF at two of three.",
+"watch": "7-year Treasury auction today 20:00 SAST. FOMC minutes Wed 30 Dec 21:00 SAST (no forecast), which can move DXY, US10Y, XAUUSD and the indices. Bank holidays: Japan, Germany and Australia on 31 Dec, almost everywhere on 1 Jan, when US markets are shut.",
+"asof": "2026-12-29"
 },
 {
 "step": 4,
@@ -41,10 +41,10 @@
 "question": "What, if anything, to do?",
 "verdict": "Nothing new",
 "tone": "ok",
-"what_happened": "The NAS100 AR breakout test is at +0.06R on the 28 Dec close. The USDZAR pullback scenario still waits for a close below 16.98 (17.7089 on Yahoo). No new scenario was logged.",
-"what_it_means": "No symbol lines up the backdrop, the primary trend and the risk. The two breakouts disagree, and three thin sessions remain before the test starts.",
-"lesson": "Use quiet days to rehearse. The 2027 test begins on Friday, a market holiday, so Monday 4 January is its first US session. Write down today what would make you act then.",
-"watch": "NAS100 27,747.08 and 26,252.68; SPX500 7,427.36; DIA 508.55.",
-"asof": "2026-12-28"
+"what_happened": "The NAS100 AR breakout test stays open at +0.06R on the 28 Dec close. The USDZAR pullback scenario still waits for a close below 16.98; the pair is at 17.8576. No new scenario was logged.",
+"what_it_means": "No symbol lines up the backdrop, the primary trend and the risk. Gold is close to support at 3,567.61, but its primary trend is DOWN and yields are rising, so nearness to a level is not a reason on its own.",
+"lesson": "The first minutes of a session are for looking, not deciding. Your triggers are closing levels, so the honest answer at 16:39 is to write down what would count tonight and wait.",
+"watch": "NAS100 27,747.08 and 26,252.68; SPX500 7,427.36; US10Y 5.08; XAUUSD 3,567.61.",
+"asof": "2026-12-29"
 }
 ]
