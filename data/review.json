@@ -1,22 +1,26 @@
 [
 {
 "kind": "Review",
-"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): +0.06R on the 28 Dec close of 27,924.63. It was about -0.05R during the 18:02 SAST live read, so the live picture and the scored one ended on opposite sides of zero. USDZAR pullback (logged 19 Nov) still waits for a close below 16.98."
+"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): +0.06R on the 28 Dec close of 27,924.63, unchanged from the 00:04 read because the close is the same. USDZAR pullback (logged 19 Nov) still waits for a close below 16.98."
 },
 {
 "kind": "Review",
-"text": "UAP Flex (scan on the 28 Dec close; this run changes nothing): the currency sleeve holds AUDUSD short (-0.91%), NZDCAD short (flat) and ZARJPY short (+0.67%). At the 31 Dec month end the scan now picks USDZAR long, EURCAD short and CHFJPY short. Strongest currencies USD, CAD, JPY; weakest ZAR, EUR, CHF. No stock is severely drained and no swap can come before the 31 Mar 2027 quarter end. Flex index 106.63 against UAP10 108.87; the currency sleeve is at 99.92."
+"text": "UAP Flex (rules applied on the 28 Dec close; no change due): the currency sleeve holds AUDUSD short (-0.87%), NZDCAD short (-0.21%) and ZARJPY short (+0.61%). The next rotation is the 31 Dec month end, when the scan would now pick USDZAR long, EURCAD short and CHFJPY short. Strongest currencies USD, CAD, JPY; weakest ZAR, EUR, CHF. No stock is severely drained and no swap can come before the 31 Mar 2027 quarter end. Flex index 106.61 against UAP10 108.87; the currency sleeve is at 99.84."
 },
 {
 "kind": "Ask yourself",
-"text": "NAS100 held its breakout and SPX500 lost its own by 8.39 points on the same day. Which one would you trust, and does it change your answer that NVDA alone went from 137.71 back to 141.85?"
+"text": "USDZAR is a breakout on one Monday close and not on the other. Which cut-off will you use in the 2027 test, and will you stick to it when it goes against you?"
 },
 {
 "kind": "Ask yourself",
-"text": "At 18:02 SAST price was 7.69 points above the line. What did you expect the close to be, and what did you base it on? Write it down next time before the close."
+"text": "The yen, not sterling, did the work in GBPJPY on Monday: USDJPY rose about 0.55% (as reported) after weak Japanese output and retail data. If Tokyo intervened near 163, which way would GBPJPY jump, and would your stop survive it?"
 },
 {
 "kind": "Data note",
-"text": "Extra read on the 28 Dec close, run on request at 00:04 SAST. Closes checked on the web: US30 50,481.92 and SPX500 7,418.97 (dpa-AFX, Yahoo Finance, The Company Chronicle), NAS100 27,924.64 (The Company Chronicle; the engine has 27,924.63), VIX 15.43 (Yahoo Finance; TheStreet has 15.44). DXY 106.432 is within 0.004 of TradingView's 106.428, taken after the close. UAP10: six closes equal TradingView's; four differ by up to 0.06 because of late prints (GS 817.37 and 817.31, UNP 292.92 and 292.95, GOOGL 290.16 and 290.12, NVDA 141.85 and 141.89). FX closes differ from TradingView's by up to 0.10% (USDZAR) and the daily moves differ more, because the 24 Dec closes did; both are given. Not web-confirmed: the spot gold close (the live quotes agree at about 3,594), the DIA, IYT and futures closes, and the Dow's share volume, which can still be revised. The auction results are as reported. BLS hit its daily limit, so the November figures are from the retry earlier in the day; no newer release is out. The TradingView gold and Alphabet articles did not load and were left unread."
+"text": "FX closes: Yahoo's 28 Dec closes sit near that day's opening prices and differ from TradingView's New York closes: USDZAR 17.7089 and 17.8482 (0.79%), GBPJPY 207.007 and 207.849 (0.41%), EURUSD 1.0698 and 1.0669 (0.27%), GBPUSD 1.2786 and 1.2773 (0.10%), GBPAUD 1.9640 and 1.9620 (0.10%), AUDUSD 0.6510 and 0.6511 (0.02%). The board keeps Yahoo's, so its 'since the close' moves for these pairs are partly cut-off. UAP Flex uses the same Yahoo closes. The 00:04 read showed other FX figures (USDZAR 17.8312) because Yahoo had not finalised its bars; the scenario log keeps that 17.8312 as USDZAR's last scored price, and no trigger is affected."
+},
+{
+"kind": "Data note",
+"text": "Confirmed on the web: US30 50,481.92 and SPX500 7,418.97 (AP, Portfolio Terminal), NAS100 27,924.63 (Nasdaq's own index page), VIX 15.43 (Portfolio Terminal, TechFlow; TradingView 15.44), DXY 106.40 (Portfolio Terminal; TradingView 106.42, TechFlow 106.41). All ten UAP10 closes, DIA and IYT equal TradingView's. Small differences: spot gold 3,590.87 and 3,594.39 on TradingView; US10Y 5.04% (Treasury) and 5.03% on TradingView; BTCUSD 48,965.03 and 48,969. Not web-confirmed: the exact closes of the four futures contracts (Feb gold is 3,603.10 here and 3,607 at TechFlow). The BLS feed was at its daily limit, so the November figures were taken from BLS's own release pages. The TradingView list matches the desk's 23 symbols. CNBC, MarketAlleys and The Company Chronicle refused the reader, Nasdaq.com news was rate-limited, and CNBC TV18's gold article was cut off at the paywall."
 }
 ]

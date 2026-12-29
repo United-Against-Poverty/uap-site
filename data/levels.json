@@ -2,7 +2,7 @@
 {
 "symbol": "NAS100",
 "level": 27747.08,
-"meaning": "AR high, held on 28 Dec: a close below turns the breakout into an upthrust",
+"meaning": "Breakout line, held on 28 Dec: a close below turns it into an upthrust",
 "step": 2
 },
 {
@@ -14,13 +14,7 @@
 {
 "symbol": "SPX500",
 "level": 7427.36,
-"meaning": "Resistance lost again by 8.39 points: a close above puts it back in step with NAS100",
-"step": 2
-},
-{
-"symbol": "NQH2027",
-"level": 28095.0,
-"meaning": "Futures breakout level, held on the close",
+"meaning": "Resistance 8.39 points overhead: a close above puts it back in step with NAS100",
 "step": 2
 },
 {
@@ -36,9 +30,15 @@
 "step": 3
 },
 {
+"symbol": "USDZAR",
+"level": 17.7197,
+"meaning": "Breakout line: under it on Yahoo's Monday close, above it on TradingView's and now",
+"step": 2
+},
+{
 "symbol": "XAUUSD",
 "level": 3426.73,
-"meaning": "Spot support under a falling gold, last close 3,590.87",
+"meaning": "Spot support; last close 3,590.87",
 "step": 3
 },
 {
