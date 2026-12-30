@@ -1,56 +1,56 @@
 [
  {
-  "when": "2026-12-29 16:39 SAST",
-  "source": "TradingView; Yahoo Finance",
-  "headline": "New York opens flat in thin holiday trade",
-  "moves": "US30 +0.02%, NAS100 +0.05%, SPX500 -0.03% (provisional until the close). Among the UAP10, ANT +1.93% and TSLA +0.74% offset META -0.60% and GOOGL -0.39%."
+  "when": "2026-12-30 09:57 SAST",
+  "source": "dpa-AFX via TradingView; Investing.com",
+  "headline": "Yen firms in Asia as traders weigh the risk of Japanese intervention",
+  "moves": "GBPJPY 206.647. That is -0.28% since the close with GBPUSD -0.10%, so roughly two thirds of the fall is yen strength and the rest is sterling."
  },
  {
-  "when": "2026-12-29 16:13 SAST",
-  "source": "TokenPost",
-  "headline": "Bitcoin slips toward 48,000 as bond yields jump",
-  "moves": "BTCUSD 48,217.40, -1.53% since the close, the biggest fall on the board. DXY is flat, so the likelier cause is the same rise in yields that hit gold. US spot Bitcoin ETFs lost 1.55 billion dollars in December (Cointelegraph via TradingView, as reported)."
+  "when": "2026-12-30 09:52 SAST",
+  "source": "Investing.com",
+  "headline": "Oil slides as an industry survey points to a large rise in US crude stocks",
+  "moves": "Brent 88.15, -1.4%, after an estimated 8.5 million barrel build (as reported). XOM closed at 162.84, +0.89%, before this, so its nine-day run meets lower crude at tonight's open."
  },
  {
-  "when": "2026-12-29 16:02 SAST",
-  "source": "Mace News via TradingView; TokenPost",
-  "headline": "US house prices send a mixed message for October",
-  "moves": "Case-Shiller's 20-city index rose 0.2% m/m and 2.4% y/y; the FHFA index fell 0.6% m/m (as reported). US10Y stayed near 5.06%, so the data did not drive the bond move, which came earlier."
+  "when": "2026-12-30 09:41 SAST",
+  "source": "Stocktwits, citing Reuters, via TradingView",
+  "headline": "Beijing says US chip limits would hurt Taiwan's own supply chain",
+  "moves": "NVDA was about 0.3% higher overnight (as reported) after closing at 140.11, -1.23%. NQH2027 is +0.22% since its close, so there is no fresh selling."
  },
  {
-  "when": "2026-12-29 15:58 SAST",
-  "source": "Seeking Alpha via TradingView",
-  "headline": "Anthropic withdraws a fraud-prevention test in its desktop app after privacy complaints",
-  "moves": "ANT 157.14, +1.93%, the best of the UAP10. The shares rose despite the story, so it does not explain the move; no other cause was found."
+  "when": "2026-12-30 08:59 SAST",
+  "source": "TradingView; Investing.com",
+  "headline": "The dollar stays near a 22-month high before the Fed minutes",
+  "moves": "DXY 106.78, -0.03% since a 106.81 close that broke 106.65. Traders price about an 84% chance of a January hike (as reported). GBPUSD is 1.2720, just above 1.2717 support."
  },
  {
-  "when": "2026-12-29 15:40 SAST",
-  "source": "Quartz; Invezz via TradingView",
-  "headline": "Treasury yields climb before a 44 billion dollar 7-year sale and the Fed minutes",
-  "moves": "US10Y touched 5.10% (as reported) and is 5.062%, against a 5.04% close. Spot gold went from 3,623.32 to 3,582.47 while DXY moved only -0.03%, so yields are the likelier cause than the dollar. Traders price about an 83% chance of a January hike (as reported)."
+  "when": "2026-12-30 03:30 SAST",
+  "source": "Reuters via SRN News",
+  "headline": "Asian shares slip as the US technology selloff spreads",
+  "moves": "The Kospi fell 1.3% and the Nikkei 0.23% early on (as reported). AUDUSD, which follows Asian risk, is 0.6487, 0.14% under its close."
  },
  {
-  "when": "2026-12-29 15:34 SAST",
-  "source": "Reuters via Yahoo Finance",
-  "headline": "Chip-export limits and doubts about AI spending weigh on chip stocks before the open",
-  "moves": "AMD, Intel and Qualcomm fell 1% or more before the bell (as reported). NVDA did not follow: 142.05, +0.14%. NAS100 is +0.05%, so the worry has not reached the index."
+  "when": "2026-12-29 23:00 SAST",
+  "source": "AP via Pittsburgh Post-Gazette; TradingView",
+  "headline": "Alphabet falls after disclosing that an attacker copied code from two Gemini models",
+  "moves": "GOOGL -1.59% and NVDA -1.23%; NAS100 lost 0.60% against 0.05% for US30, which holds less big tech. Chip stocks had their own worry: a US law on sales to China that starts on Friday (as reported)."
  },
  {
-  "when": "2026-12-29 15:20 SAST",
-  "source": "Reuters via Denver Gazette",
-  "headline": "Oil gives back its gains despite new tanker incidents near Hormuz",
-  "moves": "Brent 89.92, -0.3%, after being more than 1% higher (as reported). XOM is still +0.32% at 161.92, so little of its rise can be put down to crude at this price."
+  "when": "2026-12-29 20:30 SAST",
+  "source": "The Company Chronicle, citing Reuters and Kitco",
+  "headline": "Gold's morning bounce fades as the dollar and yields climb",
+  "moves": "XAUUSD went from a 3,623.32 high to a 3,542.38 close, -1.35%. DXY gained 0.39% and the 10Y real yield 2bp, so the dollar is the larger likely cause."
  },
  {
-  "when": "2026-12-29 14:23 SAST",
-  "source": "dpa-AFX via TradingView",
-  "headline": "Sterling firms across the board in European trade",
-  "moves": "TradingView has GBPUSD +0.16% and GBPJPY +0.13% on its own closes, so all of the GBPJPY rise is sterling; the yen was steady. That is the reverse of Monday, when the yen did the work."
+  "when": "2026-12-29 20:00 SAST",
+  "source": "Helious; Saxo",
+  "headline": "The last US note sale of 2026 draws weak demand",
+  "moves": "The 7-year cleared at 4.985%, 1.5bp above the pre-sale level, with a bid-to-cover of 2.30. US10Y closed at 5.07%, +3bp, while the 2-year stayed at 4.85%. Most of the 10Y's rise came before the sale: it had touched 5.10% that morning (as reported)."
  },
  {
-  "when": "2026-12-29 16:39 SAST",
+  "when": "2026-12-30 10:12 SAST",
   "source": "—",
   "headline": "No specific headline found",
-  "moves": "META -0.60%, GOOGL -0.39% and SPCX -0.35%. TSLA's +0.74% came despite a wider US door-handle probe (as reported)."
+  "moves": "ANT -2.48%: Anthropic apologised for an undisclosed device check in its Claude apps, but the shares had risen on the same story earlier in the day, so it is not a clear cause. SPCX gave back a rise to 159.05 and closed +0.02%; META -0.97% and NKE -0.80% also have no clear cause."
  }
 ]

@@ -2,19 +2,19 @@
 {
 "key": "real10",
 "label": "10Y real yield (TIPS)",
-"value": 2.87,
+"value": 2.89,
 "unit": "%",
-"date": "2026-12-28",
-"change": 8,
+"date": "2026-12-29",
+"change": 11,
 "change_unit": "bp over 20 days",
 "source": "US Treasury real (TIPS) par yield curve"
 },
 {
 "key": "curve",
 "label": "2s10s curve",
-"value": 19,
+"value": 22,
 "unit": "bp",
-"date": "2026-12-28",
+"date": "2026-12-29",
 "change": null,
 "change_unit": "",
 "source": "US Treasury par yields"
@@ -22,9 +22,9 @@
 {
 "key": "breakeven",
 "label": "10Y breakeven (approx.)",
-"value": 2.17,
+"value": 2.18,
 "unit": "%",
-"date": "2026-12-28",
+"date": "2026-12-29",
 "change": null,
 "change_unit": "",
 "source": "US Treasury (nominal minus real)"
@@ -82,10 +82,10 @@
 {
 "key": "BAMLH0A0HYM2",
 "label": "US high-yield credit spread (%)",
-"value": 3.53,
+"value": 3.52,
 "unit": "",
-"date": "2026-12-24",
-"change": -0.24,
+"date": "2026-12-28",
+"change": -0.16,
 "change_unit": "over 20 observations",
 "source": "FRED BAMLH0A0HYM2"
 },
@@ -102,10 +102,10 @@
 {
 "key": "T10YIE",
 "label": "10Y breakeven inflation (%)",
-"value": 2.17,
+"value": 2.18,
 "unit": "",
-"date": "2026-12-28",
-"change": 0.02,
+"date": "2026-12-29",
+"change": 0.03,
 "change_unit": "over 20 observations",
 "source": "FRED T10YIE"
 },
@@ -114,8 +114,8 @@
 "label": "10Y real yield, TIPS (%)",
 "value": 2.87,
 "unit": "",
-"date": "2026-12-24",
-"change": 0.14,
+"date": "2026-12-28",
+"change": 0.08,
 "change_unit": "over 20 observations",
 "source": "FRED DFII10"
 }

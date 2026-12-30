@@ -1,21 +1,21 @@
 [
 {
 "asof": "2026-12-29",
-"headline": "US open read, live at 16:39 SAST Tue 29 Dec: London and New York in session; levels provisional until the close; last close Mon 28 Dec. New York opened quietly while bond yields did the moving: the 10Y touched 5.10% before the bell (as reported) and is 5.06% now, against a 5.04% close. NAS100 holds its 27,747.08 breakout at 27,938.76, SPX500 is still 10.94 points under 7,427.36, and gold is down 0.23%. The backdrop is MIXED and the Dow signal NOT CONFIRMED.",
+"headline": "London open read, 10:12 SAST Wed 30 Dec, FX rows corrected at 11:05: London in session, US cash closed; read of the Tue 29 Dec close. NAS100 closed at 27,755.77, only 8.69 points above its 27,747.08 breakout, after a weak 7-year Treasury sale and a code theft at Alphabet. DXY broke out over 106.65 to 106.81, and spot gold lost 3,567.61 to close at 3,542.38, its lowest close since 20 Nov. The backdrop is MIXED and the Dow signal NOT CONFIRMED, with the Fed minutes at 21:00 SAST.",
 "backdrop": "MIXED",
-"vix": 15.7,
+"vix": 15.55,
 "dollar_up": true,
 "yield10_up": false,
 "vix_above_20": false,
 "dow": "NOT CONFIRMED",
-"prepared": "2026-12-29 16:39 SAST",
-"generated": "2026-12-29 16:39 SAST",
-"us_cash": "open",
-"last_close": "2026-12-28",
-"basis": "LIVE intraday, prices as of 2026-12-29 16:39 SAST",
-"lesson": "Ask which driver moved, not just which price: the dollar is flat today, so gold's slide from 3,623.32 to 3,582.47 fits the jump in yields far better than it fits the currency.",
-"top_setup": "nothing new: the NAS100 AR breakout test (entry 27,826.76, invalid 26,252.68) stays open, scored at +0.06R on the 28 Dec close; today's live price does not count.",
-"biggest_risk": "The 10Y yield closing above 5.08% after today's 44 billion dollar 7-year auction (20:00 SAST) or Wednesday's FOMC minutes (21:00 SAST): rising yields would press gold first and the Nasdaq breakout next.",
+"prepared": "2026-12-30 10:59 SAST",
+"generated": "2026-12-30 10:59 SAST",
+"us_cash": "closed",
+"last_close": "2026-12-29",
+"basis": "last cash close 2026-12-29 (biggest weight); 'now' shows moves since, as of 2026-12-30 10:59 SAST",
+"lesson": "A breakout that survives by 8.69 points has not been rejected, but it has not been proven either: count distance in ATRs, and NAS100's cushion is 0.02 of one, so tonight's close carries more information than last night's.",
+"top_setup": "nothing new: the NAS100 AR breakout test (entry 27,826.76, invalid 26,252.68) stays open at -0.05R on the 29 Dec close of 27,755.77.",
+"biggest_risk": "The FOMC minutes today at 21:00 SAST: a hawkish text could close the 10Y yield above 5.08% and NAS100 back under 27,747.08 on the same evening, in thin trade.",
 "us_holiday": "",
 "us_early_close": "",
 "us_next_holiday": "2027-01-01",
@@ -23,6 +23,6 @@
 "test_phase": "practice",
 "test_session": null,
 "test_sessions": 251,
-"test_days_to_start": 3
+"test_days_to_start": 2
 }
 ]

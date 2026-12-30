@@ -5,22 +5,22 @@
 "question": "Do the averages agree on the trend?",
 "verdict": "Not confirmed",
 "tone": "warn",
-"what_happened": "Live, the Industrials (DIA) are at 504.13, 0.87% under their 30 Sep closing low of 508.55. The Transports (IYT) are at 80.61, 2.66% above their 78.52 low and down from 80.83, with UNP -0.29%.",
-"what_it_means": "The two averages still sit on opposite sides of their old lows, so there is no confirmed trend in either direction. Nine minutes of trade cannot change that; only tonight's close can.",
-"lesson": "Thin prints prove little. IYT had traded only 2,535 shares when this was read, so its price is a handful of orders, not a verdict from the transports. Dow theory uses closes partly for that reason.",
-"watch": "A DIA close above 508.55 with IYT still above 78.52. DIA needs 4.42 points, about 0.9%.",
+"what_happened": "The Industrials (DIA) closed at 503.80, 0.93% under their 30 Sep closing low of 508.55. The Transports (IYT) closed at 80.35, down 0.59% but still 2.33% above their 78.52 low. UNP rose 0.19%.",
+"what_it_means": "The two averages stay on opposite sides of their old lows, so there is no confirmed trend. The Transports took the bigger loss, which narrows their lead; airlines fell after the US strike in Cuba (AP).",
+"lesson": "Dow theory asks two groups the same question. The Industrials make goods and the Transports move them, so agreement means the economy itself is behind the trend. When they disagree, you have two opinions, not one signal.",
+"watch": "A DIA close above 508.55 with IYT above 78.52 would confirm an upturn; DIA needs 4.75 points. An IYT close below 78.52 would confirm the downturn.",
 "asof": "2026-12-29"
 },
 {
 "step": 2,
 "lens": "Wyckoff",
 "question": "Is supply or demand in control at the key levels?",
-"verdict": "Holding, still untested",
+"verdict": "Breakout on a thread",
 "tone": "warn",
-"what_happened": "NAS100 opened at 27,864.54, has not traded below 27,860.71 and is at 27,938.76, above its 27,747.08 breakout. NQH2027 is 28,087.25, 7.75 under its own 28,095.00 line. SPX500 at 7,416.42 has not reached 7,427.36.",
-"what_it_means": "Higher yields gave sellers a reason to press and the cash index has not given way, which is a point for demand. But the futures have dipped under their line and SPX500 has not joined, so the breakout is held, not proven.",
-"lesson": "Effort against result. Bad news that fails to push price down says supply is thin. It becomes evidence only when price then rises on more volume; until that happens it is a clue.",
-"watch": "A NAS100 close above Monday's 27,949.28 high with SPX500 above 7,427.36 would be the push. A NAS100 close below 27,747.08 makes the breakout an upthrust.",
+"what_happened": "NAS100 fell to 27,697.76, under its 27,747.08 breakout, and closed at 27,755.77, 8.69 points above it. Volume was 7.44 billion against a 20-day average of 9.33 billion. NQH2027 reached 28,262.25 and closed at 28,020.75, under its 28,095.00 line. Spot gold closed at 3,542.38, under its 22 Dec low.",
+"what_it_means": "Sellers pushed the index through the line but not with much volume, and it closed back above, so this counts as a test that just passed. The futures failed theirs, and SPX500 is 33.96 under its own line. In gold, supply won: the late-December floor is gone.",
+"lesson": "A test is judged on volume as well as price. A dip under a breakout line on light volume says few sellers are left; the same dip on heavy volume says they are arriving. In a holiday week all volume is light, so give this clue less weight than usual.",
+"watch": "A NAS100 close below 27,747.08 makes the breakout an upthrust. A close above 27,949.28, Monday's high, would show demand. For gold, a close below 3,532.85 would break the November closing low.",
 "asof": "2026-12-29"
 },
 {
@@ -29,10 +29,10 @@
 "question": "What is the backdrop?",
 "verdict": "Mixed, 1 of 3",
 "tone": "warn",
-"what_happened": "One of three signals is on. DXY 106.363 is above a rising 50-day line. The 10Y at 5.062% is above its 50-day average of 4.99%, but that average is falling, so the rule leaves the signal off. The VIX is 15.70. The 10Y real yield closed at 2.87%, up 8bp in 20 days; the 2s10s curve is +19bp. Monday's 2-year and 5-year auctions cleared at higher yields than expected (Quartz). Case-Shiller's 20-city index rose 2.4% y/y in October (as reported). BLS: November payrolls -6k (preliminary), unemployment 4.0%, CPI 3.7% y/y and -0.1% m/m, hourly earnings +3.0% y/y.",
-"what_it_means": "The bond market is today's story. Buyers want more yield before a 44 billion dollar 7-year sale and the Fed minutes. Stocks are ignoring it so far; gold and Bitcoin are not.",
-"lesson": "A signal has two parts: price above its average, and the average rising. The 10Y passes the first and fails the second. If it stays above 5% the average will turn up, and the backdrop would then read RISK-OFF at two of three.",
-"watch": "7-year Treasury auction today 20:00 SAST. FOMC minutes Wed 30 Dec 21:00 SAST (no forecast), which can move DXY, US10Y, XAUUSD and the indices. Bank holidays: Japan, Germany and Australia on 31 Dec, almost everywhere on 1 Jan, when US markets are shut.",
+"what_happened": "One of three signals is on. DXY closed at 106.81, above a rising 50-day average. The 10Y closed at 5.07%, above its 50-day average of 4.99%, but that average is still falling, so the signal stays off. The VIX closed at 15.55. The 44 billion dollar 7-year sale cleared at 4.985%, 1.5bp above the pre-sale level, with 2.30 bids per note offered. The 10Y real yield is 2.89%, up 11bp in 20 days; the 2s10s curve is +22bp. BLS: November payrolls -6k, unemployment 4.0%, CPI 3.7% y/y and -0.1% m/m, hourly earnings +3.0% y/y.",
+"what_it_means": "The dollar and real yields rose together, which is the hardest mix for gold and Bitcoin, and both fell. The 2-year yield did not move (4.85%), so the rise was in longer bonds: buyers want more pay for lending long, more than they fear the next hike.",
+"lesson": "Look at which part of the curve moves. When the 2-year leads, the market is repricing the Fed. When the 10-year leads and the 2-year stands still, it is repricing supply, inflation or risk further out. Yesterday was the second kind, a steepening.",
+"watch": "FOMC minutes of the 8-9 Dec meeting today at 21:00 SAST (no forecast): they can move DXY, US10Y, XAUUSD and the indices. Traders price about an 84% chance of a January hike (as reported). Bank holidays: Japan, Germany and Australia on 31 Dec, and most markets on 1 Jan, when the US is shut.",
 "asof": "2026-12-29"
 },
 {
@@ -41,10 +41,10 @@
 "question": "What, if anything, to do?",
 "verdict": "Nothing new",
 "tone": "ok",
-"what_happened": "The NAS100 AR breakout test stays open at +0.06R on the 28 Dec close. The USDZAR pullback scenario still waits for a close below 16.98; the pair is at 17.8576. No new scenario was logged.",
-"what_it_means": "No symbol lines up the backdrop, the primary trend and the risk. Gold is close to support at 3,567.61, but its primary trend is DOWN and yields are rising, so nearness to a level is not a reason on its own.",
-"lesson": "The first minutes of a session are for looking, not deciding. Your triggers are closing levels, so the honest answer at 16:39 is to write down what would count tonight and wait.",
-"watch": "NAS100 27,747.08 and 26,252.68; SPX500 7,427.36; US10Y 5.08; XAUUSD 3,567.61.",
+"what_happened": "The NAS100 AR breakout test is still open at -0.05R on the 29 Dec close, down from +0.06R. The USDZAR pullback scenario waits for a close below 16.98; the pair closed at 17.9089. No new scenario was logged.",
+"what_it_means": "Gold is the nearest thing to a new idea: its primary trend is DOWN, it broke a low, and the dollar and real yields agree. But the backdrop is MIXED rather than RISK-OFF, price has already bounced to 3,564.39, and the Fed minutes land tonight. The layers do not all line up.",
+"lesson": "A scenario needs its invalidation before its target. Yours for NAS100 is 26,252.68, not 27,747.08: losing the breakout line would weaken the idea, but the test ends only where you said it would when you were calm.",
+"watch": "NAS100 27,747.08 and 26,252.68; SPX500 7,427.36; US10Y 5.08; DXY 106.65; XAUUSD 3,532.85.",
 "asof": "2026-12-29"
 }
 ]
