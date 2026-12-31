@@ -2,7 +2,7 @@
 {
 "symbol": "NAS100",
 "level": 27747.08,
-"meaning": "Breakout line, 8.69 below the close: a close under it turns the breakout into an upthrust",
+"meaning": "Lost breakout line, 191.90 above the close: a close back over it repairs the breakout",
 "step": 2
 },
 {
@@ -12,39 +12,39 @@
 "step": 4
 },
 {
-"symbol": "SPX500",
-"level": 7427.36,
-"meaning": "Resistance 33.96 overhead: a close above puts it back in step with NAS100",
-"step": 2
+"symbol": "IYT",
+"level": 78.52,
+"meaning": "30 Sep closing low, 1.35 below: a close under it confirms the Dow downturn",
+"step": 1
 },
 {
 "symbol": "US10Y",
 "level": 5.08,
-"meaning": "Resistance 1bp above the close: a close above says yields are breaking up",
-"step": 3
-},
-{
-"symbol": "DXY",
-"level": 106.65,
-"meaning": "New breakout line: closes above it keep pressure on gold, the euro and sterling",
+"meaning": "Resistance, crossed overnight on TradingView: a Treasury close above says yields are breaking up",
 "step": 3
 },
 {
 "symbol": "XAUUSD",
 "level": 3532.85,
-"meaning": "20 Nov closing low: a close below leaves 3,426.73 as the next support",
+"meaning": "Broken 20 Nov closing low: a close back above makes the break a spring candidate",
 "step": 2
 },
 {
-"symbol": "GBPUSD",
-"level": 1.2717,
-"meaning": "Support, 0.0003 under the 1.2720 price this morning: a close below breaks it",
+"symbol": "XAUUSD",
+"level": 3426.73,
+"meaning": "Next support if gold stays under 3,532.85",
 "step": 2
 },
 {
-"symbol": "FOMC minutes",
-"level": "Wed 30 Dec 21:00 SAST",
-"meaning": "High-impact event: moves DXY, US10Y, gold and the indices",
+"symbol": "BTCUSD",
+"level": 50651.16,
+"meaning": "Resistance, crossed this morning: needs a close above",
+"step": 2
+},
+{
+"symbol": "US jobless claims",
+"level": "Thu 31 Dec 15:30 SAST",
+"meaning": "Forecast 190k, previous 181k (as reported): moves DXY, US10Y, gold and the indices",
 "step": 3
 }
 ]

@@ -1,21 +1,21 @@
 [
 {
-"asof": "2026-12-29",
-"headline": "London open read, 10:12 SAST Wed 30 Dec, FX rows corrected at 11:05: London in session, US cash closed; read of the Tue 29 Dec close. NAS100 closed at 27,755.77, only 8.69 points above its 27,747.08 breakout, after a weak 7-year Treasury sale and a code theft at Alphabet. DXY broke out over 106.65 to 106.81, and spot gold lost 3,567.61 to close at 3,542.38, its lowest close since 20 Nov. The backdrop is MIXED and the Dow signal NOT CONFIRMED, with the Fed minutes at 21:00 SAST.",
+"asof": "2026-12-30",
+"headline": "London open read, 10:17 SAST Thu 31 Dec: London in session, US cash closed; read of the Wed 30 Dec close. NAS100 closed at 27,555.18, back under its 27,747.08 breakout line, as Wall Street fell for a third day and US30 lost 50,000. Gold closed at 3,521.12, its lowest since 1 September 2025, and sterling broke 1.2717. Overnight a report that Washington is weighing new strikes on Iran lifted oil, gold and bond yields together. The backdrop is MIXED and the Dow signal NOT CONFIRMED.",
 "backdrop": "MIXED",
-"vix": 15.55,
+"vix": 16.82,
 "dollar_up": true,
 "yield10_up": false,
 "vix_above_20": false,
 "dow": "NOT CONFIRMED",
-"prepared": "2026-12-30 10:59 SAST",
-"generated": "2026-12-30 10:59 SAST",
+"prepared": "2026-12-31 10:17 SAST",
+"generated": "2026-12-31 10:17 SAST",
 "us_cash": "closed",
-"last_close": "2026-12-29",
-"basis": "last cash close 2026-12-29 (biggest weight); 'now' shows moves since, as of 2026-12-30 10:59 SAST",
-"lesson": "A breakout that survives by 8.69 points has not been rejected, but it has not been proven either: count distance in ATRs, and NAS100's cushion is 0.02 of one, so tonight's close carries more information than last night's.",
-"top_setup": "nothing new: the NAS100 AR breakout test (entry 27,826.76, invalid 26,252.68) stays open at -0.05R on the 29 Dec close of 27,755.77.",
-"biggest_risk": "The FOMC minutes today at 21:00 SAST: a hawkish text could close the 10Y yield above 5.08% and NAS100 back under 27,747.08 on the same evening, in thin trade.",
+"last_close": "2026-12-30",
+"basis": "last cash close 2026-12-30 (biggest weight); 'now' shows moves since, as of 2026-12-31 10:17 SAST",
+"lesson": "A breakout is judged by where the closes settle, not by the day it breaks: NAS100 has now closed back under 27,747.08 twice since 18 December, so that price is still a line being argued over, not a floor.",
+"top_setup": "nothing new: the NAS100 AR breakout test (entry 27,826.76, invalid 26,252.68) stays open at -0.17R on the 30 Dec close of 27,555.18.",
+"biggest_risk": "A decision on strikes against Iran while markets are thin: the 10Y yield is already 5.138% on TradingView, above 5.08% resistance, and a Treasury close up there would add a rates problem to an index that has just lost its breakout.",
 "us_holiday": "",
 "us_early_close": "",
 "us_next_holiday": "2027-01-01",
@@ -23,6 +23,6 @@
 "test_phase": "practice",
 "test_session": null,
 "test_sessions": 251,
-"test_days_to_start": 2
+"test_days_to_start": 1
 }
 ]
