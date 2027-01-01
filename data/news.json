@@ -1,56 +1,56 @@
 [
  {
-  "when": "2026-12-31 09:36 SAST",
-  "source": "TradingView; Global-View",
-  "headline": "Sterling falls to its lowest since March 2025 and the euro slips under 1.06",
-  "moves": "GBPUSD 1.2679, -0.16% since the close, and EURUSD 1.0571, -0.24%, while DXY is +0.23% at 107.25. GBPJPY is down only 0.10%, so this is dollar strength more than sterling weakness."
+  "when": "2027-01-01 08:04 SAST",
+  "source": "Benzinga via TradingView; StockAnalysis; FinanceFeeds",
+  "headline": "Anthropic says Claude chat titles were shared with a fraud-prevention firm by mistake",
+  "moves": "ANT fell 5.65% to 144.70 on Thursday, about 4.6 points worse than NAS100, so most of the fall was its own. The claims were public before the close; the company's confirmation came late on Thursday, so it has not had a full session of trading. Chip weakness and the 5 January share release (up to 303 million shares, as reported) are also cited."
  },
  {
-  "when": "2026-12-31 06:20 SAST",
-  "source": "Reuters via Business Recorder, citing the New York Times; FinancialJuice",
-  "headline": "Oil jumps on a report that Trump is weighing new strikes on Iran",
-  "moves": "WTI +3.8% to 79.28 and Brent +3.7% to 87.43 (as reported). No decision has been made. XAUUSD is +1.13% since the close at 3,560.79 even with DXY +0.23%, so safety buying and short-covering are the likelier causes. The 10Y is 5.138% on TradingView, about 6bp higher. ESH2027 -0.39%."
+  "when": "2027-01-01, overnight",
+  "source": "Seoul Economic Daily, citing Reuters; The National",
+  "headline": "Trump says nothing is imminent on Iran; Tehran says it is ready for war",
+  "moves": "Little to see so far, because most markets are closed: XAUUSD 3,577.63 (+0.03% since the close), USDZAR 18.0255 (-0.09%) and GBPJPY 206.305 (-0.11%). US futures are shut. The first real reaction comes when trading resumes."
  },
  {
-  "when": "2026-12-31 04:14 SAST",
-  "source": "Cointelegraph and BeInCrypto via TradingView",
-  "headline": "Bitcoin tops 51,000 as bets against it are forced to close",
-  "moves": "BTCUSD closed +3.97% and is another 2.16% higher at 51,015.59. About 350 million dollars of short positions were wiped out (as reported), after developers moved closer to agreeing on protection against quantum computers. Stocks fell, so this was Bitcoin's own story."
+  "when": "2026-12-31 23:00 SAST",
+  "source": "AP via Yahoo Finance; Binance News via TradingView",
+  "headline": "Wall Street ends 2026 with a fourth straight fall",
+  "moves": "US30 -0.88%, SPX500 -0.90%, NAS100 -1.06%. The falls are nearly equal, so this was the whole market and not only technology. For the year SPX500 gained 6.1% and US30 3.0% (AP). TSLA (+0.63%), XOM (+1.19%) and SPCX (+0.89%) were the only UAP10 stocks to rise."
  },
  {
-  "when": "2026-12-31 03:30 SAST",
-  "source": "Newsquawk; dpa-AFX via TradingView",
-  "headline": "China's factory survey edges up to 49.5; the Australian dollar firms",
-  "moves": "The December reading matched the forecast after 49.4 (as reported), still under 50, which means contraction. AUDUSD is +0.17% since the close and GBPAUD -0.32%. A surge in copper on a new US tariff (as reported) is another likely help for the Aussie."
+  "when": "2026-12-31, after the US close",
+  "source": "Barchart and dpa-AFX via TradingView; Pomegra",
+  "headline": "Dollar and Treasury yields jump as traders price a January Fed rise",
+  "moves": "US10Y +15bp to 5.21%: about 11bp real yield and 4bp expected inflation. DXY +0.41% to 107.44; EURUSD, the largest part of that index, fell 0.48% and GBPUSD 0.19%. Futures put a January rise at 85% to 87% (as reported)."
  },
  {
-  "when": "2026-12-30 23:41 SAST",
-  "source": "dpa-AFX via TradingView; Finance In Time, citing AP",
-  "headline": "Wall Street falls a third day and the Dow closes under 50,000",
-  "moves": "US30 -0.98%, SPX500 -0.84%, NAS100 -0.72%. NVDA -2.46%, META -2.34% and GOOGL -1.23% did much of the damage, ahead of a US law on chip sales to China that starts on Friday (as reported). The S&P 500 was already 0.9% lower before the Fed minutes."
+  "when": "2026-12-31, oil settlement",
+  "source": "Reuters via bdnews24",
+  "headline": "Oil surges as Washington weighs new strikes on Iran",
+  "moves": "WTI settled up 5.9% at 80.87 and Brent at 90.33 (as reported). XOM +1.19% is the clearest gain on the board, but small beside crude: the stock follows expected oil prices over years, not one day's. IYT, whose companies burn fuel, fell 1.05%."
  },
  {
-  "when": "2026-12-30 21:00 SAST",
-  "source": "Federal Reserve",
-  "headline": "Fed minutes: almost all officials see further rate rises as likely",
-  "moves": "The bond market barely moved: the 10Y closed at 5.06%, down 1bp. DXY closed +0.18% at 107.00 and XAUUSD -0.60%. Traders price about an 85% chance of a January rise (as reported, CME)."
+  "when": "2026-12-31, US session",
+  "source": "Al Jazeera; The Motley Fool",
+  "headline": "A surprise 15% US tariff on refined copper sends copper sharply higher",
+  "moves": "US copper rose as much as 19% before settling back to about 10% (as reported). AUDUSD +0.11% was the only currency here to beat the dollar, and Australia exports copper, so the two may be linked. GBPAUD -0.30%: about two thirds weaker sterling, one third firmer Australian dollar."
  },
  {
-  "when": "2026-12-30 18:23 SAST",
-  "source": "Yahoo Finance and dpa-AFX, citing the New York Times",
-  "headline": "SpaceX engineers reportedly used Anthropic's models to help train Grok",
-  "moves": "SPCX -2.27% to 151.00, after falling more than 3% during the day (as reported); ANT +2.02% to 153.37. ANT was already higher before the US open, so the story fits SPCX better than ANT. Elon Musk disputes the account and says he ended the access himself."
+  "when": "2026-12-31, US session",
+  "source": "dpa-AFX via TradingView",
+  "headline": "Gold rebounds as buyers step in after the dip",
+  "moves": "XAUUSD +1.58% to 3,576.69 even though the dollar and real yields rose, both of which usually weigh on it. Safety buying over Iran is the likelier force. The close is 43.84 over the 3,532.85 line lost on Wednesday."
  },
  {
-  "when": "2026-12-30 17:30 SAST",
-  "source": "Mace News via TradingView; Seeking Alpha",
-  "headline": "US crude stocks rise by 5.0 million barrels, ten times the forecast",
-  "moves": "WTI settled 3.3% lower at 76.36 (as reported) and XOM fell 0.63% to 161.81, ending nine straight gains. The overnight jump has since reversed all of that fall in crude."
+  "when": "2026-12-31, US session",
+  "source": "Seeking Alpha via TradingView",
+  "headline": "SpaceX releases its Grok 5 model in beta",
+  "moves": "SPCX +0.89% to 152.34 against NAS100 -1.06%, so about two points of its own strength. It has now won back a little over a third of Wednesday's 2.27% fall."
  },
  {
-  "when": "2026-12-31 10:17 SAST",
+  "when": "2027-01-01 10:12 SAST",
   "source": "—",
   "headline": "No specific headline found",
-  "moves": "NKE -2.84%, the weakest on the board; GS -1.28%; TSLA +0.86% against the market."
+  "moves": "BTCUSD -1.23%, after failing above 50,651.16. NVDA -1.33%, close to the fall in chip stocks. UNP -0.83% and GS -0.77%, both close to the market. NKE -0.09%."
  }
 ]

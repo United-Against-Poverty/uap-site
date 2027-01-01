@@ -1,8 +1,26 @@
 [
 {
+"symbol": "IYT",
+"level": 78.52,
+"meaning": "30 Sep closing low, 0.51 below the 31 Dec close: a close under it confirms the Dow downturn",
+"step": 1
+},
+{
+"symbol": "XAUUSD",
+"level": 3532.85,
+"meaning": "Reclaimed line: a quiet dip that holds it completes a spring, a close below cancels it",
+"step": 2
+},
+{
+"symbol": "BTCUSD",
+"level": 50651.16,
+"meaning": "Resistance that turned Thursday's rally back: a close above cancels the upthrust",
+"step": 2
+},
+{
 "symbol": "NAS100",
 "level": 27747.08,
-"meaning": "Lost breakout line, 191.90 above the close: a close back over it repairs the breakout",
+"meaning": "Lost breakout line, 482.72 above the close: a close back over it repairs the breakout",
 "step": 2
 },
 {
@@ -12,39 +30,21 @@
 "step": 4
 },
 {
-"symbol": "IYT",
-"level": 78.52,
-"meaning": "30 Sep closing low, 1.35 below: a close under it confirms the Dow downturn",
-"step": 1
-},
-{
 "symbol": "US10Y",
 "level": 5.08,
-"meaning": "Resistance, crossed overnight on TradingView: a Treasury close above says yields are breaking up",
+"meaning": "Broken resistance: yields are breaking up while Treasury closes stay above it",
 "step": 3
 },
 {
-"symbol": "XAUUSD",
-"level": 3532.85,
-"meaning": "Broken 20 Nov closing low: a close back above makes the break a spring candidate",
+"symbol": "GBPAUD",
+"level": 1.9548,
+"meaning": "Support, 0.0023 below the close and already tested on Thursday",
 "step": 2
 },
 {
-"symbol": "XAUUSD",
-"level": 3426.73,
-"meaning": "Next support if gold stays under 3,532.85",
-"step": 2
-},
-{
-"symbol": "BTCUSD",
-"level": 50651.16,
-"meaning": "Resistance, crossed this morning: needs a close above",
-"step": 2
-},
-{
-"symbol": "US jobless claims",
-"level": "Thu 31 Dec 15:30 SAST",
-"meaning": "Forecast 190k, previous 181k (as reported): moves DXY, US10Y, gold and the indices",
-"step": 3
+"symbol": "US open",
+"level": "Mon 4 Jan 16:30 SAST",
+"meaning": "First New York session of the 2027 test",
+"step": 4
 }
 ]

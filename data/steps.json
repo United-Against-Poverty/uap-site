@@ -5,23 +5,23 @@
 "question": "Do the averages agree on the trend?",
 "verdict": "Not confirmed",
 "tone": "warn",
-"what_happened": "The Industrials (DIA) closed at 498.80, down 0.99% and 1.92% under their 30 Sep closing low of 508.55. The Transports (IYT) closed at 79.87, down 0.60% and 1.72% above their 78.52 low. Both have a DOWN secondary trend.",
-"what_it_means": "One average is under its old low and the other is not, so there is no signal. But both fell together and the room is shrinking: IYT is now 1.35 points from confirming the downturn, and DIA is 9.75 points from repairing it.",
-"lesson": "Dow theorists watch the direction of both averages before they watch the signal. Two averages falling together do not confirm a downtrend until both closing lows are gone, but they tell you which confirmation is nearer. Today that is the lower one.",
-"watch": "An IYT close below 78.52 with DIA below 508.55 confirms the downturn. A DIA close above 508.55 with IYT above 78.52 confirms an upturn.",
-"asof": "2026-12-30"
+"what_happened": "The Industrials (DIA) closed at 494.26, 2.81% under their 30 Sep closing low of 508.55. The Transports (IYT) closed at 79.03, 0.65% above their 78.52 low, after trading down to 78.61. TradingView's last after-hours quote for IYT was 78.49. Both have a DOWN secondary trend.",
+"what_it_means": "One average is under its line and the other is not, so there is no signal. The room in IYT shrank from 1.35 to 0.51 in one session. IYT has been under this line before: it closed below it from 15 to 18 December, then recovered. A second failure so soon would say that the recovery was only a pause.",
+"lesson": "Only closes count. Dow theory ignores prices inside the day and after hours because few people trade at them and nobody has to hold them overnight. The 78.49 quote is a hint about Monday. It is not a break.",
+"watch": "Monday 4 January: an IYT close below 78.52, with DIA below 508.55, confirms the downturn. A DIA close above 508.55 with IYT above 78.52 confirms an upturn.",
+"asof": "2026-12-31"
 },
 {
 "step": 2,
 "lens": "Wyckoff",
 "question": "Is supply or demand in control at the key levels?",
-"verdict": "Breakout lost",
-"tone": "bad",
-"what_happened": "NAS100 closed at 27,555.18, 191.90 under its 27,747.08 breakout. SPX500 stayed under 7,427.36. Gold closed at 3,521.12, under its 3,532.85 November closing low, and GBPUSD closed at 1.2699, under 1.2717. NAS100, gold and sterling had all been undecided when New York opened.",
-"what_it_means": "Sellers won all three of those tests on the close. The weakness in the NAS100 case is volume: about 14% below its 21-day average, in a holiday week. The move counts, but it carries less weight than the same close in a normal week. Gold is trying to undo its break this morning.",
-"lesson": "An upthrust is a move above resistance that cannot stay there: buyers are drawn in, supply meets them, and price falls back into the range. NAS100 also closed under this line on 22 December and recovered the next day, so the proof is not the first close back inside. It is whether the next rally stalls below the line.",
-"watch": "NAS100: a close back above 27,747.08 repairs the breakout; a rally that fails under it completes the upthrust. Gold: a close back above 3,532.85 would make Wednesday's break a spring candidate; if not, 3,426.73 is next.",
-"asof": "2026-12-30"
+"verdict": "Supply, gold reclaims",
+"tone": "warn",
+"what_happened": "NAS100 closed at 27,264.36, its fourth fall in a row, 482.72 under the 27,747.08 line. Gold closed at 3,576.69, back over 3,532.85 after one close below it. Bitcoin did the reverse: it traded up to 51,629.13, over 50,651.16, and closed at 49,323.19. GBPUSD closed under 1.2717 for a second day.",
+"what_it_means": "Gold's sellers could not hold their break and Bitcoin's buyers could not hold theirs. In stocks the sellers still lead, but Thursday's volume in NAS100 was lighter than Wednesday's and all three indices closed above their lows. That is pressure, not panic.",
+"lesson": "A spring and an upthrust are the same event in mirror image. In a spring, price dips under support and climbs back; in an upthrust (UT), it pokes over resistance and falls back. Thursday gave one of each. Neither is complete until price returns to the line, on a quieter day, and turns away from it again.",
+"watch": "XAUUSD: a quiet dip that holds 3,532.85 on the close is the second part of a spring; a close below it cancels the idea. BTCUSD: a close above 50,651.16 cancels the upthrust. NAS100: 27,747.08 above, 26,252.68 below.",
+"asof": "2026-12-31"
 },
 {
 "step": 3,
@@ -29,22 +29,22 @@
 "question": "What is the backdrop?",
 "verdict": "Mixed, 1 of 3",
 "tone": "warn",
-"what_happened": "One of three signals is on. DXY closed at 107.00, above a rising 50-day average. The 10Y closed at 5.06%; its 50-day average is not rising, so that signal is off. The VIX rose 8.17% to 16.82, still under 20. The 10Y real yield is 2.90%, up 2bp in 20 days, and the 2s10s curve is +23bp. In the Fed's minutes almost all participants judged further increases would likely be appropriate, and a couple saw some merit in a half-point move in December (Federal Reserve). BLS: November payrolls -6k, unemployment 4.0%, CPI 3.7% y/y and -0.1% m/m, hourly earnings +3.0% y/y.",
-"what_it_means": "Bonds seem to have expected the minutes: the 10Y ended the day 1bp lower. The likelier mover of yields is oil. WTI rose 3.8% overnight to 79.28 on the Iran report, and the 10Y went to 5.138% on TradingView. Dearer oil feeds inflation, and inflation is what the Fed says it is worried about.",
-"lesson": "Gold, the dollar and bond yields are all up this morning. Usually a stronger dollar and higher yields push gold down. When all three rise, look for a cause that reaches each by a different road: war risk brings safety buying to gold and the dollar, while dearer oil lifts yields.",
-"watch": "US jobless claims at 15:30 SAST (forecast 190k, previous 181k, as reported): DXY, US10Y, gold and the indices. US bonds are advised to close early at 21:00 SAST; US stocks trade a full session to 23:00. Bank holidays in Japan and Germany thin EURUSD and GBPJPY. The US and most markets are shut on Friday.",
-"asof": "2026-12-30"
+"what_happened": "One of three signals is on. DXY closed at 107.44, above a rising 50-day average. The 10Y closed at 5.21%, up 15bp, but its 50-day average is not rising, so that signal is off. The VIX closed at 17.69, after touching 19.47, and is under 20. The 10Y real yield rose 11bp to 3.01%, up 10bp in 20 days. The 2s10s curve stayed at +23bp. BLS: November payrolls -6k, unemployment 4.0%, CPI 3.7% y/y, hourly earnings +3.0% y/y.",
+"what_it_means": "Oil was the trigger: WTI settled 5.9% higher at 80.87 (Reuters) on the Iran reports. But look at the split. Of the 15bp, about 11bp was the real yield and only 4bp was expected inflation. The bond market mostly priced a tougher Fed: futures put the chance of a rise on 26-27 January at about 85% (as reported). Higher real yields usually hurt gold, which makes its rise on Thursday more notable.",
+"lesson": "Split a yield before you explain it. A nominal yield is a real yield plus expected inflation (the breakeven). When breakevens lead, investors fear prices. When the real yield leads, they expect dearer money, which weighs on expensive stocks.",
+"watch": "Tue 5 Jan 17:00 SAST: job openings (BLS) and ISM manufacturing (forecast 55.0, previous 55.4, as reported). Fri 8 Jan 15:30: December payrolls (forecast +70k, previous -6k) and unemployment (forecast 4.1%, previous 4.0%), for US10Y, DXY, gold and the indices. Wed 13 Jan 15:30: CPI. Bank holidays today in the US, UK, Japan, China, France, Germany and Italy make currency quotes thin.",
+"asof": "2026-12-31"
 },
 {
 "step": 4,
 "lens": "Decision",
 "question": "What, if anything, to do?",
-"verdict": "Nothing new",
+"verdict": "Nothing to do",
 "tone": "ok",
-"what_happened": "The NAS100 AR breakout test stays open at -0.17R; its invalidation, 26,252.68, is 1,302.50 points lower. The USDZAR pullback scenario still waits for a close below 16.98, with the pair at 17.9962. No new scenario was logged.",
-"what_it_means": "The backdrop is MIXED, the Dow signal is split and the best long pattern on the board has just lost its line. Short ideas do not line up either: the volume was thin, and the dollar pairs have already moved a long way from their broken levels.",
-"lesson": "The invalidation was written on 17 December, before the result was known, and it is a close below 26,252.68. Losing the breakout line weakens the idea but does not end it. Changing the exit now, in either direction, would be judging the rule by how the trade feels.",
-"watch": "NAS100 27,747.08 and 26,252.68; SPX500 7,427.36; US10Y 5.08; XAUUSD 3,532.85; BTCUSD 50,651.16; IYT 78.52. The 2027 time test starts tomorrow; its first New York session is Monday 4 January.",
-"asof": "2026-12-30"
+"what_happened": "US markets are closed and nothing new was logged. The NAS100 AR breakout test was scored at -0.36R on the 31 Dec close, from -0.17R; its invalidation, 26,252.68, is 1,011.68 away. The USDZAR pullback still waits for a close below 16.98, with the pair at 18.0419. Both date from the practice phase, so they do not count towards the 2027 result.",
+"what_it_means": "Gold is the one new pattern, and it is half-finished. It has a close back over the line, but its primary trend is DOWN, the dollar trend is up and the retest has not happened. That is one layer of evidence, not three. The backdrop is MIXED and the Dow is split.",
+"lesson": "A test starts with written rules, not with a position. From today the method is frozen: the same three signals, the same levels, the same scoring for 251 sessions. The first entry in the record should be there because a rule fired, and not because the year is new.",
+"watch": "Monday's first closes of the test: IYT 78.52; XAUUSD 3,532.85; GBPAUD 1.9548; NAS100 27,747.08 and 26,252.68; BTCUSD 50,651.16.",
+"asof": "2026-12-31"
 }
 ]

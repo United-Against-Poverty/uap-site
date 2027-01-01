@@ -1,26 +1,26 @@
 [
 {
 "kind": "Review",
-"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): -0.17R on the 30 Dec close of 27,555.18, from -0.05R. It is under its trigger line but 1,302.50 points above its invalidation, so it stays open. The USDZAR pullback (logged 19 Nov) still waits for a close below 16.98 and is 1.02 away."
+"text": "NAS100 AR breakout test (logged 17 Dec, triggered 18 Dec at 27,826.76): still open, -0.36R on the 31 Dec close of 27,264.36, from -0.17R. The USDZAR pullback (logged 19 Nov) still waits for a close below 16.98. Practice ended with two scenarios open; neither counts towards the 2027 result."
 },
 {
 "kind": "Review",
-"text": "UAP Flex on the 30 Dec close: no change applied. The currency sleeve holds AUDUSD short (-0.39%), NZDCAD short (+0.21%) and ZARJPY short (+1.74%), and no pair met the early-exit rule. The month-end rotation uses tonight's close and is applied in the next London-open run; on Wednesday's close the scan would pick USDZAR long, AUDCAD short and EURJPY short. Strongest currencies USD, CAD, JPY; weakest ZAR, AUD, EUR. Alphabet is severely drained; the rule would swap it for APP, but no stock swap can come before the 31 Mar 2027 quarter end. Flex index 105.33 against UAP10 106.94."
+"text": "UAP Flex, on the 31 Dec close: the month-end rotation replaced all three currency pairs. Out: AUDUSD short (-0.50%), NZDCAD short (+0.48%) and ZARJPY short (+1.66%). In: USDZAR long at 18.0419, AUDCAD short at 0.9366 and EURJPY short at 171.84. Strongest currencies USD, CAD, JPY; weakest ZAR, AUD, EUR. The quarter end also set the sleeves back to 75% stocks and 25% currencies. Alphabet is severely drained, and the rule would swap it for APP, but no stock swap can come before the 31 Mar 2027 quarter end. Flex index 104.76 against UAP10 106.16."
 },
 {
 "kind": "Ask yourself",
-"text": "The S&P 500 was already down 0.9% half an hour before the Fed minutes came out, and it closed down 0.84%. How much of Wednesday's fall can you honestly give to the minutes, and what would you have written if you had only seen the closing headline?"
+"text": "The reports blamed oil and inflation for Thursday's jump in yields, yet about 11 of the 15bp was the real yield. If Iran drops out of the news next week, how much of the 5.21% would you expect to go with it?"
 },
 {
 "kind": "Ask yourself",
-"text": "Bitcoin rose 3.97% on a day when NAS100 fell 0.72%. Is it a different kind of asset today, or was it mostly traders who had bet against it being forced to buy back?"
+"text": "UAP Flex is now long USDZAR at 18.04, while the desk's own scenario waits to buy the same pair below 16.98. Both follow written rules. What does each rule assume about a strong trend, and how would you tell in a month which one read it better?"
 },
 {
 "kind": "Data note",
-"text": "30 Dec closes confirmed on the web: US30 49,962.51 and SPX500 7,331.44 (dpa-AFX, Eurasia Business News, Motley Fool), NAS100 27,555.18 (Nasdaq, TradingView), VIX 16.82 (The Fed Up Report, Vista Partners), DXY 107.00 (106.99 in The Fed Up Report, 106.98 on TradingView). All ten UAP10 closes, DIA and IYT match TradingView's symbol pages or list. Bitcoin, the six currency pairs and all four futures closes match TradingView within tolerance, including YM, ES and NQ, which Wednesday's reads could not confirm."
+"text": "31 Dec closes confirmed on the web: US30 49,520.78 and SPX500 7,265.61 (AP via Yahoo Finance, Portfolio Terminal), NAS100 27,264.36 (Nasdaq, Yahoo Finance), VIX 17.69 (Portfolio Terminal) and DXY 107.44 (TradingView 107.445, Portfolio Terminal 107.47). All ten UAP10 closes, DIA, IYT, spot gold, Bitcoin, the six currency pairs and the four futures match TradingView. One differs by more than 0.10%: the 10Y is 5.21% at the Treasury and 5.200% on TradingView and Portfolio Terminal, both above 5.08%. The TradingView list matches the desk's 23 symbols."
 },
 {
 "kind": "Data note",
-"text": "Two closes differ by more than 0.10% because of cut-off times. Spot gold is 3,521.12 on Twelve Data and about 3,526.6 on TradingView; both are under 3,532.85. The 10Y is 5.06% at the Treasury and about 5.076% on TradingView; both are under 5.08%. TradingView's list page shows META, GOOGL, SPCX and NKE a few cents away from the official closes, which its own symbol pages confirm. The jobless claims forecast is as reported (Global-View), as are the oil prices (Reuters) and the rand's low. investingLive, Swingfolio and MarketAlleys could not be read, and several TradingView stories were previews only. The TradingView list matches the desk's 23 symbols."
+"text": "Yahoo repeats Wednesday's volume on Thursday's futures bars, so this read draws nothing from futures volume. Oil prices, rate odds, the copper move, the share release and the ISM and payrolls forecasts are as reported; next week's calendar is not on the desk's feed yet, so its dates come from the BLS schedule and Admiral Markets. CNBC and Schaeffer's could not be read, and some TradingView stories were previews only."
 }
 ]
